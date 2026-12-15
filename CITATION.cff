@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this dataset collection in academic research, please cite it using the metadata below."
+title: "Historical Statistics of the People's Republic of Bulgaria and Socialist-to-Post-Socialist Transition (1943–1991)"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: CC-BY-4.0
+keywords:
+  - Bulgaria
+  - People's Republic of Bulgaria
+  - State Socialism
+  - Planned Economy
+  - CMEA
+  - 1943-1991
+  - Historical Statistics
+  - Historical Sociology
+  - Economic History
+  - Historical Demography
+  - Net Material Product
+  - Household Budgets
+  - Collectivization
+  - Post-Socialist Transition
+  - Open Research Data
+authors:
+  - family-names: "Valovski"
+    given-names: "Vladimir"
+    affiliation: 'Sofia University "St. Kliment Ohridski"'
+    orcid: "https://orcid.org/0009-0000-6215-0707"
+references:
+  - type: book
+    title: "Статистически годишник на Народна република България / Statistical Yearbook of the People's Republic of Bulgaria (1943–1992) and Official Censuses & Thematic Surveys"
+    authors:
+      - name: "Central Statistical Office (Централно статистическо управление) / National Statistical Institute of Bulgaria (НСИ)"
+    publisher:
+      name: "Central Statistical Office / NSI, Sofia"
+    url: "https://statlib.nsi.bg/bg"
