@@ -1,0 +1,27 @@
+{
+  "title": "Statistical Archive of the People's Republic of Bulgaria (1943–1991)",
+  "upload_type": "dataset",
+  "version": "0.9.0-rc1",
+  "description": "RELEASE CANDIDATE (v0.9.0-rc1): All 26 primary CSV tables were visually transcribed (0% raw OCR for numbers) from 63 official archival volumes of the Central Statistical Office (TsSU) / National Statistical Institute of Bulgaria (NSI Digital Library, statlib.nsi.bg) and passed 2,163 deterministic arithmetic/checksum checks (verify_all.py, 0 errors) plus automated cross-artifact integrity verification (audit_integrity.py, 0 errors). Documentation is currently AI-drafted and undergoing the curator's stratified blind visual audit (n = 300, seed = 2026) and manual rewrite ahead of the frozen v1.0.0 release.\n\nOrganized by unit of analysis into 4 layers: (01) 14 national annual time series + 49x117 Master Panel (demography, life tables/TFR, MPS NMP & 1980-91 SNA GDP bridge, industry, agriculture/collectivization, CMEA/USSR/OECD foreign trade, employment/wages/unemployment, female employment & pensions, consumption/durables/savings, education, healthcare/morbidity, culture/media, 1944-1991 criminal justice incl. political offenses & death sentences, elections & mass organizations); (02) 5 censuses & surveys (1946-1985 censuses, 1965-1990 household budgets by social group, 1956-1985 housing censuses, 1989 wage/income inequality, 'Town and Village - 86' sociological survey); (03) 4 regional tables (13->28 Okruzi->9 Oblasti crosswalk, 28 Okruzi 1960-1986 panel, 9 Oblasti 1987-1991 panel, 52 major cities 1946-1991); (04) 2 comparative CMEA/OECD international review tables. Includes 26 SPSS .sav files, 4 Excel workbooks, Frictionless datapackage.json, Python/R loaders, and zero redistributed third-party NSI scans.",
+  "creators": [
+    {
+      "name": "Valovski, Vladimir",
+      "affiliation": "Sofia University 'St. Kliment Ohridski'",
+      "orcid": "0009-0000-6215-0707"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Bulgaria",
+    "People's Republic of Bulgaria",
+    "State Socialism",
+    "Historical Statistics",
+    "Demography",
+    "Economic History",
+    "Sociology",
+    "CMEA",
+    "Population Censuses",
+    "NSI"
+  ],
+  "language": "eng"
+}

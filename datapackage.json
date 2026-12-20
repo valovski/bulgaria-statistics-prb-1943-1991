@@ -1,0 +1,3676 @@
+{
+  "profile": "tabular-data-package",
+  "name": "bulgaria-statistics-prb-1943-1991",
+  "title": "Statistical Archive of the People's Republic of Bulgaria (1943-1991)",
+  "version": "0.9.0-rc1",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Vladimir Valovski",
+      "role": "author",
+      "organization": "Sofia University 'St. Kliment Ohridski'",
+      "path": "https://orcid.org/0009-0000-6215-0707"
+    }
+  ],
+  "total_resources": 26,
+  "resources": [
+    {
+      "name": "prb_master_panel_1943_1991",
+      "path": "datasets/01_national_time_series/prb_master_panel_1943_1991.csv",
+      "title": "PRB Master National Panel: Macro, Demography, Living Standards & Society (1943-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 49,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "flag_currency_regime",
+            "type": "integer",
+            "description": "1=Pre-May 1952 lev (1943-1951), 2=1952-1961 reform lev, 3=Post-Jan 1962 10:1 redenominated lev (1962-1991); NSI retrospective series are generally scaled to post-1962 leva (code (1/2/3))"
+          },
+          {
+            "name": "flag_accounting_regime",
+            "type": "string",
+            "description": "pre_mps_transition (1943-47), mps_nmp (1948-79), mps_nmp_plus_sna_gdp_bridge (1980-91) (regime code)"
+          },
+          {
+            "name": "pop_end_total",
+            "type": "integer",
+            "description": "End-of-year total population (31 Dec) (persons)"
+          },
+          {
+            "name": "pop_end_urban",
+            "type": "integer",
+            "description": "End-of-year urban population (persons)"
+          },
+          {
+            "name": "pop_end_rural",
+            "type": "integer",
+            "description": "End-of-year rural population (persons)"
+          },
+          {
+            "name": "urban_share_pct",
+            "type": "number",
+            "description": "Urban share of total population (%)"
+          },
+          {
+            "name": "marriages",
+            "type": "integer",
+            "description": "Total registered marriages"
+          },
+          {
+            "name": "live_births",
+            "type": "integer",
+            "description": "Total live births"
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Deaths (numeric value)"
+          },
+          {
+            "name": "natural_increase",
+            "type": "integer",
+            "description": "Natural population increase (live births minus deaths) (persons)"
+          },
+          {
+            "name": "divorces",
+            "type": "number",
+            "description": "Total registered divorces"
+          },
+          {
+            "name": "birth_rate_per1000",
+            "type": "number",
+            "description": "Crude birth rate (per 1,000 mid-year population) (per 1,000 pop.)"
+          },
+          {
+            "name": "death_rate_per1000",
+            "type": "number",
+            "description": "Crude death rate (per 1,000 mid-year population) (per 1,000 pop.)"
+          },
+          {
+            "name": "nat_increase_rate_per1000",
+            "type": "number",
+            "description": "Crude natural increase rate (per 1,000 population) (per 1,000 pop.)"
+          },
+          {
+            "name": "imr_per1000_live_births",
+            "type": "number",
+            "description": "Infant mortality rate under age 1 (per 1,000 live births)"
+          },
+          {
+            "name": "divorce_rate_per1000",
+            "type": "number",
+            "description": "Crude divorce rate (per 1,000 population) (per 1,000 pop.)"
+          },
+          {
+            "name": "tfr",
+            "type": "number",
+            "description": "Total Fertility Rate (average children per woman) (children/woman)"
+          },
+          {
+            "name": "nrr",
+            "type": "number",
+            "description": "Net Reproduction Rate (5-decimal NSI series) (daughters/woman)"
+          },
+          {
+            "name": "gsp_curr_mln_leva",
+            "type": "number",
+            "description": "Gross Social Product at current prices (MPS) (million leva)"
+          },
+          {
+            "name": "nmp_curr_mln_leva",
+            "type": "number",
+            "description": "Net Material Product (National Income) at current prices (MPS) (million leva)"
+          },
+          {
+            "name": "nmp_pc_curr_leva",
+            "type": "number",
+            "description": "Net Material Product per capita at current prices (leva/capita)"
+          },
+          {
+            "name": "nmp_real_idx_1939",
+            "type": "number",
+            "description": "Real Net Material Product index (1939=100)"
+          },
+          {
+            "name": "nmp_share_industry_pct",
+            "type": "number",
+            "description": "Industry share of Net Material Product (%)"
+          },
+          {
+            "name": "nmp_share_agriculture_pct",
+            "type": "number",
+            "description": "Agriculture share of Net Material Product (%)"
+          },
+          {
+            "name": "nmp_use_consumption_pct",
+            "type": "number",
+            "description": "Consumption fund share of used NMP (%)"
+          },
+          {
+            "name": "nmp_use_accumulation_pct",
+            "type": "number",
+            "description": "Accumulation (investment) fund share of used NMP (%)"
+          },
+          {
+            "name": "gdp_curr_mln_leva",
+            "type": "number",
+            "description": "Gross Domestic Product at current prices (SNA bridge, 1980-1991) (million leva)"
+          },
+          {
+            "name": "gdp_pc_curr_leva",
+            "type": "number",
+            "description": "GDP per capita at current prices (SNA bridge, 1980-1991) (leva/capita)"
+          },
+          {
+            "name": "gdp_real_growth_prev_yr_pct",
+            "type": "number",
+            "description": "Real GDP annual growth rate vs previous year (%)"
+          },
+          {
+            "name": "capital_investments_mln_leva",
+            "type": "number",
+            "description": "Total capital investments (comparable/current NSI series) (million leva)"
+          },
+          {
+            "name": "ind_gross_output_idx_1939",
+            "type": "number",
+            "description": "Gross industrial output volume index (1939=100)"
+          },
+          {
+            "name": "ind_group_a_means_prod_pct",
+            "type": "number",
+            "description": "Group A (means of production) share of industrial output (%)"
+          },
+          {
+            "name": "ind_group_b_consumer_goods_pct",
+            "type": "number",
+            "description": "Group B (consumer goods) share of industrial output (%)"
+          },
+          {
+            "name": "electricity_mln_kwh",
+            "type": "number",
+            "description": "Total electricity generation (million kWh)"
+          },
+          {
+            "name": "coal_total_ths_t",
+            "type": "number",
+            "description": "Total coal extraction (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "crude_steel_ths_t",
+            "type": "number",
+            "description": "Crude steel output (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "cement_ths_t",
+            "type": "number",
+            "description": "Cement output (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "cotton_fabrics_mln_m",
+            "type": "number",
+            "description": "Cotton fabrics production (million meters)"
+          },
+          {
+            "name": "sugar_ths_t",
+            "type": "number",
+            "description": "Refined sugar output (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "tobacco_products_ths_t",
+            "type": "number",
+            "description": "Tobacco products output (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "tkzs_count",
+            "type": "number",
+            "description": "Number of cooperative farms (TKZS)"
+          },
+          {
+            "name": "tkzs_collectivization_degree_pct",
+            "type": "number",
+            "description": "Collectivization degree (% of eligible peasant land/households in TKZS)"
+          },
+          {
+            "name": "socialist_sector_arable_land_pct",
+            "type": "number",
+            "description": "Socialist sector share of total arable land (%)"
+          },
+          {
+            "name": "personal_private_plots_arable_land_pct",
+            "type": "number",
+            "description": "Personal auxiliary & private plots share of arable land (%)"
+          },
+          {
+            "name": "arable_land_ths_ha",
+            "type": "number",
+            "description": "Total arable agricultural land (thousand hectares) (thousand ha)"
+          },
+          {
+            "name": "wheat_prod_ths_t",
+            "type": "number",
+            "description": "Wheat production (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "wheat_yield_kg_ha",
+            "type": "number",
+            "description": "Wheat yield (kg per hectare) (kg/ha)"
+          },
+          {
+            "name": "maize_prod_ths_t",
+            "type": "number",
+            "description": "Maize production (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "cattle_ths",
+            "type": "number",
+            "description": "Cattle livestock inventory (thousand head)"
+          },
+          {
+            "name": "tractors_physical_n",
+            "type": "number",
+            "description": "Agricultural tractors in physical units"
+          },
+          {
+            "name": "trade_turnover_mln_valuta_leva",
+            "type": "number",
+            "description": "Total foreign trade turnover (million valuta leva)"
+          },
+          {
+            "name": "exports_mln_valuta_leva",
+            "type": "number",
+            "description": "Total exports (million valuta leva)"
+          },
+          {
+            "name": "imports_mln_valuta_leva",
+            "type": "number",
+            "description": "Total imports (million valuta leva)"
+          },
+          {
+            "name": "trade_balance_mln_valuta_leva",
+            "type": "number",
+            "description": "Foreign trade balance: exports minus imports (million valuta leva)"
+          },
+          {
+            "name": "share_socialist_bloc_pct",
+            "type": "number",
+            "description": "Socialist countries share of foreign trade (%)"
+          },
+          {
+            "name": "share_cmea_pct",
+            "type": "number",
+            "description": "CMEA (COMECON) share of foreign trade (%)"
+          },
+          {
+            "name": "share_ussr_pct",
+            "type": "number",
+            "description": "USSR share of foreign trade (%)"
+          },
+          {
+            "name": "share_developed_capitalist_pct",
+            "type": "number",
+            "description": "Developed capitalist (OECD/West) share of foreign trade (%)"
+          },
+          {
+            "name": "share_developing_countries_pct",
+            "type": "number",
+            "description": "Developing countries share of foreign trade (%)"
+          },
+          {
+            "name": "employed_total_ths",
+            "type": "number",
+            "description": "Total employed population in the national economy (thousands) (thousand persons)"
+          },
+          {
+            "name": "material_sphere_share_pct",
+            "type": "number",
+            "description": "Material-production sphere share of total employment (%)"
+          },
+          {
+            "name": "workers_employees_total_ths",
+            "type": "number",
+            "description": "State & cooperative workers and employees (thousands) (thousand persons)"
+          },
+          {
+            "name": "female_emp_total_pct",
+            "type": "number",
+            "description": "Female share of workers and employees (%)"
+          },
+          {
+            "name": "female_emp_industry_pct",
+            "type": "number",
+            "description": "Female share of industrial workers and employees (%)"
+          },
+          {
+            "name": "emp_industry_persons",
+            "type": "number",
+            "description": "Average annual workers and employees in industry (persons)"
+          },
+          {
+            "name": "emp_agriculture_persons",
+            "type": "number",
+            "description": "Average annual workers and employees in agriculture (persons)"
+          },
+          {
+            "name": "avg_annual_wage_total_leva",
+            "type": "number",
+            "description": "Average annual nominal wage of workers & employees (leva) (leva/year)"
+          },
+          {
+            "name": "wage_industry_leva",
+            "type": "number",
+            "description": "Average annual nominal wage in industry (leva) (leva/year)"
+          },
+          {
+            "name": "wage_agriculture_leva",
+            "type": "number",
+            "description": "Average annual nominal wage in agriculture (leva) (leva/year)"
+          },
+          {
+            "name": "real_wage_idx_1952",
+            "type": "number",
+            "description": "Official real wage index (1952=100)"
+          },
+          {
+            "name": "unemployed_registered_end_yr",
+            "type": "number",
+            "description": "Registered unemployed persons at year-end (1990-1991)"
+          },
+          {
+            "name": "unemployment_rate_pct",
+            "type": "number",
+            "description": "Registered unemployment rate (1990-1991, %)"
+          },
+          {
+            "name": "total_pensions_ths",
+            "type": "number",
+            "description": "Total pensions paid at year-end (thousands) (thousand pensions)"
+          },
+          {
+            "name": "total_pension_expenditure_mln_leva",
+            "type": "number",
+            "description": "Total annual pension expenditure (million leva, post-1962 scale)"
+          },
+          {
+            "name": "avg_annual_pension_leva",
+            "type": "number",
+            "description": "Average annual pension per pensioner (leva) (leva/year)"
+          },
+          {
+            "name": "real_income_pc_idx_1952",
+            "type": "number",
+            "description": "Official real income per capita index (1952=100)"
+          },
+          {
+            "name": "cons_meat_kg",
+            "type": "number",
+            "description": "Annual per-capita consumption of meat and meat products (kg) (kg/capita)"
+          },
+          {
+            "name": "cons_milk_liters",
+            "type": "number",
+            "description": "Annual per-capita consumption of milk and dairy (liters) (liters/capita)"
+          },
+          {
+            "name": "cons_eggs_n",
+            "type": "number",
+            "description": "Annual per-capita consumption of eggs (count) (eggs/capita)"
+          },
+          {
+            "name": "cons_sugar_kg",
+            "type": "number",
+            "description": "Annual per-capita consumption of sugar (kg) (kg/capita)"
+          },
+          {
+            "name": "cons_bread_flour_kg",
+            "type": "number",
+            "description": "Annual per-capita consumption of bread and flour products (kg) (kg/capita)"
+          },
+          {
+            "name": "durables_tvs_per100hh",
+            "type": "number",
+            "description": "Television sets per 100 households"
+          },
+          {
+            "name": "durables_washers_per100hh",
+            "type": "number",
+            "description": "Washing machines per 100 households"
+          },
+          {
+            "name": "durables_fridges_per100hh",
+            "type": "number",
+            "description": "Refrigerators per 100 households"
+          },
+          {
+            "name": "durables_cars_per100hh",
+            "type": "number",
+            "description": "Passenger cars per 100 households"
+          },
+          {
+            "name": "savings_deposits_ths_n",
+            "type": "number",
+            "description": "State Savings Bank (DSK) savings deposit accounts (thousands) (thousand accounts)"
+          },
+          {
+            "name": "savings_total_mln_leva",
+            "type": "number",
+            "description": "Total household savings deposits in DSK (million leva)"
+          },
+          {
+            "name": "kindergarten_children_n",
+            "type": "number",
+            "description": "Children enrolled in kindergartens (children)"
+          },
+          {
+            "name": "general_students_n",
+            "type": "number",
+            "description": "Students in general education schools (students)"
+          },
+          {
+            "name": "vocational_tech_students_n",
+            "type": "number",
+            "description": "Students in vocational-technical schools (PTU/SPTU) (students)"
+          },
+          {
+            "name": "technicum_art_students_n",
+            "type": "number",
+            "description": "Students in technicums and art schools (students)"
+          },
+          {
+            "name": "higher_edu_students_total",
+            "type": "number",
+            "description": "Total university / higher-education students"
+          },
+          {
+            "name": "higher_edu_graduates_total",
+            "type": "number",
+            "description": "Annual higher-education graduates (excl. abroad)"
+          },
+          {
+            "name": "total_students_all_levels",
+            "type": "number",
+            "description": "Total enrolled students across all school levels"
+          },
+          {
+            "name": "hospital_beds_n",
+            "type": "number",
+            "description": "Hospital beds (harmonized bed-fund series)"
+          },
+          {
+            "name": "total_beds_n",
+            "type": "number",
+            "description": "Total hospital and sanatoria beds"
+          },
+          {
+            "name": "beds_per_10k_pop",
+            "type": "number",
+            "description": "Hospital & sanatoria beds per 10,000 population (per 10,000 pop.)"
+          },
+          {
+            "name": "physicians_n",
+            "type": "number",
+            "description": "Total practicing physicians"
+          },
+          {
+            "name": "dentists_n",
+            "type": "number",
+            "description": "Total practicing dentists"
+          },
+          {
+            "name": "pop_per_physician",
+            "type": "number",
+            "description": "Inhabitants per physician (persons/physician)"
+          },
+          {
+            "name": "creches_places_n",
+            "type": "number",
+            "description": "Total creche (nursery) places"
+          },
+          {
+            "name": "cinemas_n",
+            "type": "number",
+            "description": "Cinemas (count) (numeric value)"
+          },
+          {
+            "name": "cinema_attendance_ths",
+            "type": "number",
+            "description": "Annual cinema attendance (thousands) (thousand visits)"
+          },
+          {
+            "name": "chitalishta_n",
+            "type": "number",
+            "description": "Community cultural centers (chitalishta) (institutions)"
+          },
+          {
+            "name": "books_titles_n",
+            "type": "number",
+            "description": "Book and brochure titles published"
+          },
+          {
+            "name": "books_copies_ths",
+            "type": "number",
+            "description": "Total book print run (thousand copies)"
+          },
+          {
+            "name": "newspapers_annual_circ_ths",
+            "type": "number",
+            "description": "Annual newspaper circulation (thousand copies)"
+          },
+          {
+            "name": "radio_subscribers_ths",
+            "type": "number",
+            "description": "Registered radio subscribers (receivers + wired points, thousands) (thousand subscribers)"
+          },
+          {
+            "name": "tv_subscribers_ths",
+            "type": "number",
+            "description": "Registered television subscribers (thousands) (thousand subscribers)"
+          },
+          {
+            "name": "crimes_convicted_total",
+            "type": "number",
+            "description": "Total crimes ending in conviction"
+          },
+          {
+            "name": "persons_convicted_total",
+            "type": "number",
+            "description": "Total persons convicted"
+          },
+          {
+            "name": "convicted_per_100k_total_pop",
+            "type": "number",
+            "description": "Convicted persons per 100,000 total population (per 100,000 pop.)"
+          },
+          {
+            "name": "persons_convicted_juveniles_14_17",
+            "type": "number",
+            "description": "Convicted juveniles aged 14-17 (persons)"
+          },
+          {
+            "name": "crimes_against_republic",
+            "type": "number",
+            "description": "Persons convicted of crimes against the Republic (political offenses) (persons)"
+          },
+          {
+            "name": "prison_sentences",
+            "type": "number",
+            "description": "Imprisonment sentences imposed"
+          },
+          {
+            "name": "death_sentences",
+            "type": "number",
+            "description": "Death sentences imposed (moratorium from 1990)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "agriculture_01_collectivization_yields_1944_1991",
+      "path": "datasets/01_national_time_series/tables/agriculture_01_collectivization_yields_1944_1991.csv",
+      "title": "PRB Agriculture: Collectivization (TKZS), Land Use, Yields & Mechanization (1944-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 39,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "tkzs_count",
+            "type": "number",
+            "description": "Number of cooperative farms (TKZS)"
+          },
+          {
+            "name": "tkzs_households_ths",
+            "type": "number",
+            "description": "Tkzs households (thousands)"
+          },
+          {
+            "name": "tkzs_collectivization_degree_pct",
+            "type": "number",
+            "description": "Collectivization degree (% of eligible peasant land/households in TKZS)"
+          },
+          {
+            "name": "tkzs_share_arable_land_pct",
+            "type": "number",
+            "description": "Tkzs share arable land (%)"
+          },
+          {
+            "name": "socialist_sector_arable_land_pct",
+            "type": "number",
+            "description": "Socialist sector share of total arable land (%)"
+          },
+          {
+            "name": "personal_private_plots_arable_land_pct",
+            "type": "number",
+            "description": "Personal auxiliary & private plots share of arable land (%)"
+          },
+          {
+            "name": "arable_land_ths_ha",
+            "type": "number",
+            "description": "Total arable agricultural land (thousand hectares) (thousand ha)"
+          },
+          {
+            "name": "wheat_prod_ths_t",
+            "type": "number",
+            "description": "Wheat production (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "wheat_yield_kg_ha",
+            "type": "integer",
+            "description": "Wheat yield (kg per hectare) (kg/ha)"
+          },
+          {
+            "name": "maize_prod_ths_t",
+            "type": "number",
+            "description": "Maize production (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "maize_yield_kg_ha",
+            "type": "integer",
+            "description": "Maize yield (kg) (hectares)"
+          },
+          {
+            "name": "sunflower_prod_ths_t",
+            "type": "number",
+            "description": "Sunflower prod (thousands) (metric tonnes)"
+          },
+          {
+            "name": "tobacco_oriental_prod_ths_t",
+            "type": "number",
+            "description": "Tobacco oriental prod (thousands) (metric tonnes)"
+          },
+          {
+            "name": "tomatoes_prod_ths_t",
+            "type": "number",
+            "description": "Tomatoes prod (thousands) (metric tonnes)"
+          },
+          {
+            "name": "cattle_ths",
+            "type": "number",
+            "description": "Cattle livestock inventory (thousand head)"
+          },
+          {
+            "name": "pigs_ths",
+            "type": "number",
+            "description": "Pigs (thousands) (numeric value)"
+          },
+          {
+            "name": "sheep_ths",
+            "type": "number",
+            "description": "Sheep (thousands) (numeric value)"
+          },
+          {
+            "name": "tractors_physical_n",
+            "type": "number",
+            "description": "Agricultural tractors in physical units"
+          },
+          {
+            "name": "tractors_15hp_units_n",
+            "type": "number",
+            "description": "Tractors 15hp units (count)"
+          },
+          {
+            "name": "chem_fertilizers_active_ths_t",
+            "type": "number",
+            "description": "Chem fertilizers active (thousands) (metric tonnes)"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "description": "NSI Digital Library catalog volume identifier (NSI01000xxxx)"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "description": "Exact printed page(s) in the cited NSI publication"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "culture_01_press_books_cinemas_chitalishta_tv_1944_1991",
+      "path": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv",
+      "title": "PRB Culture & Media: Press, Books, Cinemas, Chitalishta, Radio & TV (1944-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 45,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "theaters_n",
+            "type": "integer",
+            "description": "Theaters (count) (numeric value)"
+          },
+          {
+            "name": "theater_attendance_ths",
+            "type": "integer",
+            "description": "Theater attendance (thousands)"
+          },
+          {
+            "name": "cinemas_n",
+            "type": "integer",
+            "description": "Cinemas (count) (numeric value)"
+          },
+          {
+            "name": "cinema_attendance_ths",
+            "type": "integer",
+            "description": "Annual cinema attendance (thousands) (thousand visits)"
+          },
+          {
+            "name": "chitalishta_n",
+            "type": "integer",
+            "description": "Community cultural centers (chitalishta) (institutions)"
+          },
+          {
+            "name": "chitalishta_members_ths",
+            "type": "integer",
+            "description": "Chitalishta members (thousands)"
+          },
+          {
+            "name": "libraries_n",
+            "type": "number",
+            "description": "Libraries (count) (numeric value)"
+          },
+          {
+            "name": "library_volumes_ths",
+            "type": "number",
+            "description": "Library volumes (thousands)"
+          },
+          {
+            "name": "library_holdings_total_ths",
+            "type": "number",
+            "description": "Library holdings total (thousands)"
+          },
+          {
+            "name": "books_titles_n",
+            "type": "integer",
+            "description": "Book and brochure titles published"
+          },
+          {
+            "name": "books_copies_ths",
+            "type": "integer",
+            "description": "Total book print run (thousand copies)"
+          },
+          {
+            "name": "newspapers_titles_n",
+            "type": "integer",
+            "description": "Newspapers titles (count)"
+          },
+          {
+            "name": "newspapers_annual_circ_ths",
+            "type": "number",
+            "description": "Annual newspaper circulation (thousand copies)"
+          },
+          {
+            "name": "magazines_titles_n",
+            "type": "integer",
+            "description": "Magazines titles (count)"
+          },
+          {
+            "name": "magazines_annual_circ_ths",
+            "type": "integer",
+            "description": "Magazines annual circ (thousands)"
+          },
+          {
+            "name": "radio_subscribers_ths",
+            "type": "number",
+            "description": "Registered radio subscribers (receivers + wired points, thousands) (thousand subscribers)"
+          },
+          {
+            "name": "radio_broadcast_hours",
+            "type": "number",
+            "description": "Radio broadcast hours (numeric value)"
+          },
+          {
+            "name": "tv_subscribers_ths",
+            "type": "number",
+            "description": "Registered television subscribers (thousands) (thousand subscribers)"
+          },
+          {
+            "name": "tv_broadcast_hours",
+            "type": "number",
+            "description": "Tv broadcast hours (numeric value)"
+          },
+          {
+            "name": "museums_n",
+            "type": "integer",
+            "description": "Museums (count) (numeric value)"
+          },
+          {
+            "name": "museum_exhibits_ths",
+            "type": "number",
+            "description": "Museum exhibits (thousands)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "demography_01_population_vital_1943_1991",
+      "path": "datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv",
+      "title": "PRB National Population & Vital Statistics (1943-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 49,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "pop_end_total",
+            "type": "integer",
+            "description": "End-of-year total population (31 Dec) (persons)"
+          },
+          {
+            "name": "pop_end_male",
+            "type": "integer",
+            "description": "Population end male (count/value)"
+          },
+          {
+            "name": "pop_end_female",
+            "type": "integer",
+            "description": "Population end female (count/value)"
+          },
+          {
+            "name": "pop_end_urban",
+            "type": "integer",
+            "description": "End-of-year urban population (persons)"
+          },
+          {
+            "name": "pop_end_rural",
+            "type": "integer",
+            "description": "End-of-year rural population (persons)"
+          },
+          {
+            "name": "urban_share_pct",
+            "type": "number",
+            "description": "Urban share of total population (%)"
+          },
+          {
+            "name": "marriages",
+            "type": "integer",
+            "description": "Total registered marriages"
+          },
+          {
+            "name": "live_births",
+            "type": "integer",
+            "description": "Total live births"
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Deaths (numeric value)"
+          },
+          {
+            "name": "natural_increase",
+            "type": "integer",
+            "description": "Natural population increase (live births minus deaths) (persons)"
+          },
+          {
+            "name": "divorces",
+            "type": "number",
+            "description": "Total registered divorces"
+          },
+          {
+            "name": "marriage_rate_per1000",
+            "type": "number",
+            "description": "Marriage rate per1000 (numeric value)"
+          },
+          {
+            "name": "birth_rate_per1000",
+            "type": "number",
+            "description": "Crude birth rate (per 1,000 mid-year population) (per 1,000 pop.)"
+          },
+          {
+            "name": "death_rate_per1000",
+            "type": "number",
+            "description": "Crude death rate (per 1,000 mid-year population) (per 1,000 pop.)"
+          },
+          {
+            "name": "nat_increase_rate_per1000",
+            "type": "number",
+            "description": "Crude natural increase rate (per 1,000 population) (per 1,000 pop.)"
+          },
+          {
+            "name": "infant_deaths_under1",
+            "type": "integer",
+            "description": "Infant deaths under1 (numeric value)"
+          },
+          {
+            "name": "imr_per1000_live_births",
+            "type": "number",
+            "description": "Infant mortality rate under age 1 (per 1,000 live births)"
+          },
+          {
+            "name": "divorce_rate_per1000",
+            "type": "number",
+            "description": "Crude divorce rate (per 1,000 population) (per 1,000 pop.)"
+          },
+          {
+            "name": "life_exp_male_period",
+            "type": "number",
+            "description": "Life exp male period (numeric value)"
+          },
+          {
+            "name": "life_exp_female_period",
+            "type": "number",
+            "description": "Life exp female period (numeric value)"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "description": "NSI Digital Library catalog volume identifier (NSI01000xxxx)"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "description": "Exact printed page(s) in the cited NSI publication"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "demography_02_life_expectancy_fertility_1946_1991",
+      "path": "datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv",
+      "title": "PRB Life Tables, Total Fertility Rate (TFR), NRR & ASFR Schedules (1946-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 65,
+      "schema": {
+        "fields": [
+          {
+            "name": "record_type",
+            "type": "string",
+            "description": "Record panel type (life_table / annual_fertility / asfr)"
+          },
+          {
+            "name": "period_label",
+            "type": "string",
+            "description": "Life-table or statistical reference period"
+          },
+          {
+            "name": "period_midyear",
+            "type": "number",
+            "description": "Midpoint calendar year of reference period (YYYY)"
+          },
+          {
+            "name": "residence",
+            "type": "string",
+            "description": "Settlement residence category (total / urban / rural)"
+          },
+          {
+            "name": "e0_total",
+            "type": "number",
+            "description": "Life expectancy at birth, both sexes (years)"
+          },
+          {
+            "name": "e0_male",
+            "type": "number",
+            "description": "Life expectancy at birth, males (years)"
+          },
+          {
+            "name": "e0_female",
+            "type": "number",
+            "description": "Life expectancy at birth, females (years)"
+          },
+          {
+            "name": "e1_male",
+            "type": "number",
+            "description": "Life expectancy at age 1, males (years)"
+          },
+          {
+            "name": "e1_female",
+            "type": "number",
+            "description": "Life expectancy at age 1, females (years)"
+          },
+          {
+            "name": "e20_male",
+            "type": "number",
+            "description": "Life expectancy at age 20, males (years)"
+          },
+          {
+            "name": "e20_female",
+            "type": "number",
+            "description": "Life expectancy at age 20, females (years)"
+          },
+          {
+            "name": "e60_male",
+            "type": "number",
+            "description": "Life expectancy at age 60, males (years)"
+          },
+          {
+            "name": "e60_female",
+            "type": "number",
+            "description": "Life expectancy at age 60, females (years)"
+          },
+          {
+            "name": "q0_male",
+            "type": "number",
+            "description": "Infant mortality probability q(0), males (per 1,000)"
+          },
+          {
+            "name": "q0_female",
+            "type": "number",
+            "description": "Infant mortality probability q(0), females (per 1,000)"
+          },
+          {
+            "name": "tfr",
+            "type": "number",
+            "description": "Total Fertility Rate (average children per woman) (children/woman)"
+          },
+          {
+            "name": "nrr",
+            "type": "number",
+            "description": "Net Reproduction Rate (5-decimal NSI series) (daughters/woman)"
+          },
+          {
+            "name": "gfr_15_49_per1000",
+            "type": "number",
+            "description": "Gfr 15 49 per1000 (numeric value)"
+          },
+          {
+            "name": "asfr_15_19",
+            "type": "number",
+            "description": "Asfr 15 19 (numeric value)"
+          },
+          {
+            "name": "asfr_20_24",
+            "type": "number",
+            "description": "Asfr 20 24 (numeric value)"
+          },
+          {
+            "name": "asfr_25_29",
+            "type": "number",
+            "description": "Asfr 25 29 (numeric value)"
+          },
+          {
+            "name": "asfr_30_34",
+            "type": "number",
+            "description": "Asfr 30 34 (numeric value)"
+          },
+          {
+            "name": "asfr_35_39",
+            "type": "number",
+            "description": "Asfr 35 39 (numeric value)"
+          },
+          {
+            "name": "asfr_40_44",
+            "type": "number",
+            "description": "Asfr 40 44 (numeric value)"
+          },
+          {
+            "name": "asfr_45_plus",
+            "type": "number",
+            "description": "Asfr 45 plus (numeric value)"
+          },
+          {
+            "name": "mean_age_mother_all",
+            "type": "number",
+            "description": "Mean age mother all (numeric value)"
+          },
+          {
+            "name": "mean_age_mother_first",
+            "type": "number",
+            "description": "Mean age mother first (numeric value)"
+          },
+          {
+            "name": "extramarital_births_pct",
+            "type": "number",
+            "description": "Extramarital births (%)"
+          },
+          {
+            "name": "abortions_per_100_births",
+            "type": "number",
+            "description": "Abortions per 100 births (numeric value)"
+          },
+          {
+            "name": "abortion_rate_per1000",
+            "type": "number",
+            "description": "Abortion rate per1000 (numeric value)"
+          },
+          {
+            "name": "sex_ratio_births_m_per_1000f",
+            "type": "number",
+            "description": "Sex ratio births m per 1000f (numeric value)"
+          },
+          {
+            "name": "sex_ratio_deaths_m_per_1000f",
+            "type": "number",
+            "description": "Sex ratio deaths m per 1000f (numeric value)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "education_01_schools_universities_1944_1991",
+      "path": "datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv",
+      "title": "PRB Education: Kindergartens, Schools, Vocational & Higher Education (1944-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 47,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "school_year",
+            "type": "string",
+            "description": "Academic school year (YYYY/YY)"
+          },
+          {
+            "name": "kindergartens_n",
+            "type": "integer",
+            "description": "Kindergartens (count) (numeric value)"
+          },
+          {
+            "name": "kindergarten_teachers_n",
+            "type": "integer",
+            "description": "Kindergarten teachers (count)"
+          },
+          {
+            "name": "kindergarten_children_n",
+            "type": "integer",
+            "description": "Children enrolled in kindergartens (children)"
+          },
+          {
+            "name": "general_schools_n",
+            "type": "integer",
+            "description": "General schools (count)"
+          },
+          {
+            "name": "general_teachers_n",
+            "type": "integer",
+            "description": "General teachers (count)"
+          },
+          {
+            "name": "general_students_n",
+            "type": "integer",
+            "description": "Students in general education schools (students)"
+          },
+          {
+            "name": "special_schools_n",
+            "type": "number",
+            "description": "Special schools (count)"
+          },
+          {
+            "name": "special_students_n",
+            "type": "number",
+            "description": "Special students (count)"
+          },
+          {
+            "name": "vocational_tech_schools_n",
+            "type": "number",
+            "description": "Vocational tech schools (count)"
+          },
+          {
+            "name": "vocational_tech_students_n",
+            "type": "number",
+            "description": "Students in vocational-technical schools (PTU/SPTU) (students)"
+          },
+          {
+            "name": "technicum_art_schools_n",
+            "type": "number",
+            "description": "Technicum art schools (count)"
+          },
+          {
+            "name": "technicum_art_students_n",
+            "type": "number",
+            "description": "Students in technicums and art schools (students)"
+          },
+          {
+            "name": "semi_higher_institutions_n",
+            "type": "integer",
+            "description": "Semi higher institutions (count)"
+          },
+          {
+            "name": "semi_higher_students_n",
+            "type": "integer",
+            "description": "Semi higher students (count)"
+          },
+          {
+            "name": "higher_edu_institutions_n",
+            "type": "number",
+            "description": "Higher edu institutions (count)"
+          },
+          {
+            "name": "higher_edu_teachers_n",
+            "type": "number",
+            "description": "Higher edu teachers (count)"
+          },
+          {
+            "name": "higher_edu_students_total",
+            "type": "number",
+            "description": "Total university / higher-education students"
+          },
+          {
+            "name": "higher_edu_students_female",
+            "type": "number",
+            "description": "Higher edu students female (numeric value)"
+          },
+          {
+            "name": "higher_edu_graduates_total",
+            "type": "number",
+            "description": "Annual higher-education graduates (excl. abroad)"
+          },
+          {
+            "name": "total_schools_all_levels",
+            "type": "number",
+            "description": "Total schools all levels (numeric value)"
+          },
+          {
+            "name": "total_teachers_all_levels",
+            "type": "number",
+            "description": "Total teachers all levels (numeric value)"
+          },
+          {
+            "name": "total_students_all_levels",
+            "type": "number",
+            "description": "Total enrolled students across all school levels"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "health_01_hospitals_doctors_morbidity_1944_1991",
+      "path": "datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv",
+      "title": "PRB Healthcare: Hospitals, Beds, Physicians, Creches & Infectious Morbidity (1944-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 47,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "hospital_establishments_n",
+            "type": "number",
+            "description": "Hospital establishments (count)"
+          },
+          {
+            "name": "hospital_beds_n",
+            "type": "number",
+            "description": "Hospital beds (harmonized bed-fund series)"
+          },
+          {
+            "name": "sanatoria_beds_n",
+            "type": "number",
+            "description": "Sanatoria beds (count)"
+          },
+          {
+            "name": "total_beds_n",
+            "type": "number",
+            "description": "Total hospital and sanatoria beds"
+          },
+          {
+            "name": "beds_per_10k_pop",
+            "type": "number",
+            "description": "Hospital & sanatoria beds per 10,000 population (per 10,000 pop.)"
+          },
+          {
+            "name": "hospital_beds_per_10k_pop",
+            "type": "number",
+            "description": "Hospital beds per 10k population"
+          },
+          {
+            "name": "sanatoria_beds_per_10k_pop",
+            "type": "number",
+            "description": "Sanatoria beds per 10k population"
+          },
+          {
+            "name": "physicians_n",
+            "type": "number",
+            "description": "Total practicing physicians"
+          },
+          {
+            "name": "dentists_n",
+            "type": "number",
+            "description": "Total practicing dentists"
+          },
+          {
+            "name": "pharmacists_n",
+            "type": "number",
+            "description": "Pharmacists (count) (numeric value)"
+          },
+          {
+            "name": "nurses_n",
+            "type": "number",
+            "description": "Nurses (count) (numeric value)"
+          },
+          {
+            "name": "midwives_n",
+            "type": "number",
+            "description": "Midwives (count) (numeric value)"
+          },
+          {
+            "name": "feldshers_n",
+            "type": "number",
+            "description": "Feldshers (count) (numeric value)"
+          },
+          {
+            "name": "pop_per_physician",
+            "type": "number",
+            "description": "Inhabitants per physician (persons/physician)"
+          },
+          {
+            "name": "creches_places_n",
+            "type": "number",
+            "description": "Total creche (nursery) places"
+          },
+          {
+            "name": "creches_places_permanent_n",
+            "type": "number",
+            "description": "Creches places permanent (count)"
+          },
+          {
+            "name": "diphtheria_cases",
+            "type": "number",
+            "description": "Diphtheria cases (numeric value)"
+          },
+          {
+            "name": "scarlet_fever_cases",
+            "type": "number",
+            "description": "Scarlet fever cases (numeric value)"
+          },
+          {
+            "name": "measles_cases",
+            "type": "number",
+            "description": "Measles cases (numeric value)"
+          },
+          {
+            "name": "whooping_cough_cases",
+            "type": "number",
+            "description": "Whooping cough cases (numeric value)"
+          },
+          {
+            "name": "dysentery_cases",
+            "type": "number",
+            "description": "Dysentery cases (numeric value)"
+          },
+          {
+            "name": "viral_hepatitis_cases",
+            "type": "number",
+            "description": "Viral hepatitis cases (numeric value)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "industry_01_output_energy_physical_1944_1991",
+      "path": "datasets/01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv",
+      "title": "PRB Industry & Energy: Output Indices, Group A/B Shares & Physical Production (1944-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 40,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "ind_gross_output_idx_1939",
+            "type": "number",
+            "description": "Gross industrial output volume index (1939=100)"
+          },
+          {
+            "name": "ind_gross_output_idx_1985",
+            "type": "number",
+            "description": "Ind gross output index 1985"
+          },
+          {
+            "name": "ind_group_a_means_prod_pct",
+            "type": "number",
+            "description": "Group A (means of production) share of industrial output (%)"
+          },
+          {
+            "name": "ind_group_b_consumer_goods_pct",
+            "type": "number",
+            "description": "Group B (consumer goods) share of industrial output (%)"
+          },
+          {
+            "name": "electricity_mln_kwh",
+            "type": "number",
+            "description": "Total electricity generation (million kWh)"
+          },
+          {
+            "name": "coal_total_ths_t",
+            "type": "number",
+            "description": "Total coal extraction (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "crude_steel_ths_t",
+            "type": "number",
+            "description": "Crude steel output (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "rolled_ferrous_metals_ths_t",
+            "type": "number",
+            "description": "Rolled ferrous metals (thousands) (metric tonnes)"
+          },
+          {
+            "name": "cement_ths_t",
+            "type": "number",
+            "description": "Cement output (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "nitrogen_fertilizers_excl_urea_100n_ths_t",
+            "type": "number",
+            "description": "Nitrogen fertilizers excl urea 100n (thousands) (metric tonnes)"
+          },
+          {
+            "name": "phosphate_fertilizers_100p2o5_ths_t",
+            "type": "number",
+            "description": "Phosphate fertilizers 100p2o5 (thousands) (metric tonnes)"
+          },
+          {
+            "name": "cotton_fabrics_mln_m",
+            "type": "number",
+            "description": "Cotton fabrics production (million meters)"
+          },
+          {
+            "name": "wool_fabrics_mln_m",
+            "type": "number",
+            "description": "Wool fabrics (millions) m"
+          },
+          {
+            "name": "sugar_ths_t",
+            "type": "number",
+            "description": "Refined sugar output (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "tobacco_products_ths_t",
+            "type": "number",
+            "description": "Tobacco products output (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "description": "NSI Digital Library catalog volume identifier (NSI01000xxxx)"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "description": "Exact printed page(s) in the cited NSI publication"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "justice_01_crime_convictions_juveniles_1944_1991",
+      "path": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv",
+      "title": "PRB Criminal Justice: Convictions, Political Offenses, Juveniles & Sentences (1944-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 48,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "penal_code_regime",
+            "type": "string",
+            "description": "Active Bulgarian Penal Code regime (1896 / 1951 / 1968)"
+          },
+          {
+            "name": "crimes_convicted_total",
+            "type": "integer",
+            "description": "Total crimes ending in conviction"
+          },
+          {
+            "name": "persons_convicted_total",
+            "type": "integer",
+            "description": "Total persons convicted"
+          },
+          {
+            "name": "persons_convicted_male",
+            "type": "number",
+            "description": "Persons convicted male (numeric value)"
+          },
+          {
+            "name": "persons_convicted_female",
+            "type": "number",
+            "description": "Persons convicted female (numeric value)"
+          },
+          {
+            "name": "persons_convicted_juveniles_14_17",
+            "type": "number",
+            "description": "Convicted juveniles aged 14-17 (persons)"
+          },
+          {
+            "name": "persons_convicted_prior_convictions",
+            "type": "number",
+            "description": "Persons convicted prior convictions (numeric value)"
+          },
+          {
+            "name": "persons_convicted_recidivists",
+            "type": "number",
+            "description": "Persons convicted recidivists (numeric value)"
+          },
+          {
+            "name": "convicted_per_100k_total_pop",
+            "type": "integer",
+            "description": "Convicted persons per 100,000 total population (per 100,000 pop.)"
+          },
+          {
+            "name": "convicted_per_100k_liable_pop",
+            "type": "number",
+            "description": "Convicted per 100k liable population"
+          },
+          {
+            "name": "crimes_against_republic",
+            "type": "number",
+            "description": "Persons convicted of crimes against the Republic (political offenses) (persons)"
+          },
+          {
+            "name": "crimes_against_person",
+            "type": "number",
+            "description": "Crimes against person (numeric value)"
+          },
+          {
+            "name": "crimes_against_socialist_property",
+            "type": "number",
+            "description": "Crimes against socialist property (numeric value)"
+          },
+          {
+            "name": "crimes_against_personal_property",
+            "type": "number",
+            "description": "Crimes against personal property (numeric value)"
+          },
+          {
+            "name": "economic_crimes_convicted",
+            "type": "number",
+            "description": "Economic crimes convicted (numeric value)"
+          },
+          {
+            "name": "homicide_convicted",
+            "type": "integer",
+            "description": "Homicide convicted (numeric value)"
+          },
+          {
+            "name": "rape_convicted",
+            "type": "number",
+            "description": "Rape convicted (numeric value)"
+          },
+          {
+            "name": "theft_socialist_property_convicted",
+            "type": "number",
+            "description": "Theft socialist property convicted (numeric value)"
+          },
+          {
+            "name": "theft_personal_property_convicted",
+            "type": "number",
+            "description": "Theft personal property convicted (numeric value)"
+          },
+          {
+            "name": "theft_convicted",
+            "type": "integer",
+            "description": "Theft convicted (numeric value)"
+          },
+          {
+            "name": "robbery_convicted",
+            "type": "integer",
+            "description": "Robbery convicted (numeric value)"
+          },
+          {
+            "name": "embezzlement_convicted",
+            "type": "integer",
+            "description": "Embezzlement convicted (numeric value)"
+          },
+          {
+            "name": "hooliganism_convicted",
+            "type": "number",
+            "description": "Hooliganism convicted (numeric value)"
+          },
+          {
+            "name": "transport_crimes_convicted",
+            "type": "number",
+            "description": "Transport crimes convicted (numeric value)"
+          },
+          {
+            "name": "prison_sentences",
+            "type": "number",
+            "description": "Imprisonment sentences imposed"
+          },
+          {
+            "name": "death_sentences",
+            "type": "number",
+            "description": "Death sentences imposed (moratorium from 1990)"
+          },
+          {
+            "name": "corrective_labor_sentences",
+            "type": "number",
+            "description": "Corrective labor sentences (numeric value)"
+          },
+          {
+            "name": "fine_sentences",
+            "type": "number",
+            "description": "Fine sentences (numeric value)"
+          },
+          {
+            "name": "mandatory_settlement_sentences",
+            "type": "number",
+            "description": "Mandatory settlement sentences (numeric value)"
+          },
+          {
+            "name": "juvenile_reform_school_tvu",
+            "type": "number",
+            "description": "Juvenile reform school tvu (numeric value)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "labor_01_employment_wages_sectors_1948_1991",
+      "path": "datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv",
+      "title": "PRB Labor Force: Sectoral Employment, Nominal/Real Wages & 1990-91 Unemployment (1948-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 42,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "flag_currency_regime",
+            "type": "string",
+            "description": "1=Pre-May 1952 lev (1943-1951), 2=1952-1961 reform lev, 3=Post-Jan 1962 10:1 redenominated lev (1962-1991); NSI retrospective series are generally scaled to post-1962 leva (code (1/2/3))"
+          },
+          {
+            "name": "employed_total_ths",
+            "type": "number",
+            "description": "Total employed population in the national economy (thousands) (thousand persons)"
+          },
+          {
+            "name": "material_sphere_share_pct",
+            "type": "number",
+            "description": "Material-production sphere share of total employment (%)"
+          },
+          {
+            "name": "non_material_sphere_share_pct",
+            "type": "number",
+            "description": "Non material sphere share (%)"
+          },
+          {
+            "name": "workers_employees_total_ths",
+            "type": "number",
+            "description": "State & cooperative workers and employees (thousands) (thousand persons)"
+          },
+          {
+            "name": "workers_employees_total_persons",
+            "type": "number",
+            "description": "Workers employees total persons (numeric value)"
+          },
+          {
+            "name": "workers_employees_female_pct",
+            "type": "number",
+            "description": "Workers employees female (%)"
+          },
+          {
+            "name": "emp_industry_persons",
+            "type": "number",
+            "description": "Average annual workers and employees in industry (persons)"
+          },
+          {
+            "name": "emp_construction_persons",
+            "type": "number",
+            "description": "Employment construction persons"
+          },
+          {
+            "name": "emp_agriculture_persons",
+            "type": "number",
+            "description": "Average annual workers and employees in agriculture (persons)"
+          },
+          {
+            "name": "emp_transport_persons",
+            "type": "number",
+            "description": "Employment transport persons"
+          },
+          {
+            "name": "emp_trade_persons",
+            "type": "number",
+            "description": "Employment trade persons"
+          },
+          {
+            "name": "emp_science_persons",
+            "type": "number",
+            "description": "Employment science persons"
+          },
+          {
+            "name": "emp_education_persons",
+            "type": "number",
+            "description": "Employment education persons"
+          },
+          {
+            "name": "emp_health_persons",
+            "type": "number",
+            "description": "Employment health persons"
+          },
+          {
+            "name": "emp_admin_persons",
+            "type": "number",
+            "description": "Employment admin persons"
+          },
+          {
+            "name": "emp_other_persons",
+            "type": "number",
+            "description": "Employment other persons"
+          },
+          {
+            "name": "avg_annual_wage_total_leva",
+            "type": "number",
+            "description": "Average annual nominal wage of workers & employees (leva) (leva/year)"
+          },
+          {
+            "name": "wage_industry_leva",
+            "type": "number",
+            "description": "Average annual nominal wage in industry (leva) (leva/year)"
+          },
+          {
+            "name": "wage_construction_leva",
+            "type": "number",
+            "description": "Wage construction (leva)"
+          },
+          {
+            "name": "wage_agriculture_leva",
+            "type": "number",
+            "description": "Average annual nominal wage in agriculture (leva) (leva/year)"
+          },
+          {
+            "name": "wage_transport_leva",
+            "type": "number",
+            "description": "Wage transport (leva)"
+          },
+          {
+            "name": "wage_trade_leva",
+            "type": "number",
+            "description": "Wage trade (leva)"
+          },
+          {
+            "name": "wage_education_leva",
+            "type": "number",
+            "description": "Wage education (leva)"
+          },
+          {
+            "name": "wage_health_leva",
+            "type": "number",
+            "description": "Wage health (leva)"
+          },
+          {
+            "name": "wage_admin_leva",
+            "type": "number",
+            "description": "Wage admin (leva)"
+          },
+          {
+            "name": "real_wage_idx_1952",
+            "type": "number",
+            "description": "Official real wage index (1952=100)"
+          },
+          {
+            "name": "real_wage_idx_1960",
+            "type": "number",
+            "description": "Real wage index 1960"
+          },
+          {
+            "name": "real_wage_idx_1980",
+            "type": "number",
+            "description": "Real wage index 1980"
+          },
+          {
+            "name": "min_monthly_wage_leva",
+            "type": "number",
+            "description": "Min monthly wage (leva)"
+          },
+          {
+            "name": "unemployed_registered_end_yr",
+            "type": "number",
+            "description": "Registered unemployed persons at year-end (1990-1991)"
+          },
+          {
+            "name": "unemployment_rate_pct",
+            "type": "number",
+            "description": "Registered unemployment rate (1990-1991, %)"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "description": "NSI Digital Library catalog volume identifier (NSI01000xxxx)"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "description": "Exact printed page(s) in the cited NSI publication"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "labor_02_female_employment_pensions_1948_1991",
+      "path": "datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv",
+      "title": "PRB Female Sectoral Employment & Pension System (1948-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 44,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "flag_currency_regime",
+            "type": "integer",
+            "description": "1=Pre-May 1952 lev (1943-1951), 2=1952-1961 reform lev, 3=Post-Jan 1962 10:1 redenominated lev (1962-1991); NSI retrospective series are generally scaled to post-1962 leva (code (1/2/3))"
+          },
+          {
+            "name": "female_emp_total_n",
+            "type": "number",
+            "description": "Female employment total (count)"
+          },
+          {
+            "name": "female_emp_total_pct",
+            "type": "number",
+            "description": "Female share of workers and employees (%)"
+          },
+          {
+            "name": "female_emp_industry_n",
+            "type": "number",
+            "description": "Female employment industry (count)"
+          },
+          {
+            "name": "female_emp_industry_pct",
+            "type": "number",
+            "description": "Female share of industrial workers and employees (%)"
+          },
+          {
+            "name": "female_emp_construction_n",
+            "type": "number",
+            "description": "Female employment construction (count)"
+          },
+          {
+            "name": "female_emp_construction_pct",
+            "type": "number",
+            "description": "Female employment construction (%)"
+          },
+          {
+            "name": "female_emp_agriculture_n",
+            "type": "number",
+            "description": "Female employment agriculture (count)"
+          },
+          {
+            "name": "female_emp_agriculture_pct",
+            "type": "number",
+            "description": "Female employment agriculture (%)"
+          },
+          {
+            "name": "female_emp_transport_n",
+            "type": "number",
+            "description": "Female employment transport (count)"
+          },
+          {
+            "name": "female_emp_transport_pct",
+            "type": "number",
+            "description": "Female employment transport (%)"
+          },
+          {
+            "name": "female_emp_trade_n",
+            "type": "number",
+            "description": "Female employment trade (count)"
+          },
+          {
+            "name": "female_emp_trade_pct",
+            "type": "number",
+            "description": "Female employment trade (%)"
+          },
+          {
+            "name": "female_emp_education_culture_n",
+            "type": "number",
+            "description": "Female employment education culture (count)"
+          },
+          {
+            "name": "female_emp_education_culture_pct",
+            "type": "number",
+            "description": "Female employment education culture (%)"
+          },
+          {
+            "name": "female_emp_education_only_pct",
+            "type": "number",
+            "description": "Female employment education only (%)"
+          },
+          {
+            "name": "female_emp_culture_only_pct",
+            "type": "number",
+            "description": "Female employment culture only (%)"
+          },
+          {
+            "name": "female_emp_health_social_n",
+            "type": "number",
+            "description": "Female employment health social (count)"
+          },
+          {
+            "name": "female_emp_health_social_pct",
+            "type": "number",
+            "description": "Female employment health social (%)"
+          },
+          {
+            "name": "female_emp_admin_n",
+            "type": "number",
+            "description": "Female employment admin (count)"
+          },
+          {
+            "name": "female_emp_admin_pct",
+            "type": "number",
+            "description": "Female employment admin (%)"
+          },
+          {
+            "name": "total_pensions_ths",
+            "type": "integer",
+            "description": "Total pensions paid at year-end (thousands) (thousand pensions)"
+          },
+          {
+            "name": "work_service_old_age_disability_pensions_ths",
+            "type": "integer",
+            "description": "Work service old age disability pensions (thousands)"
+          },
+          {
+            "name": "old_age_only_pensions_ths",
+            "type": "number",
+            "description": "Old age only pensions (thousands)"
+          },
+          {
+            "name": "general_work_disability_pensions_ths",
+            "type": "number",
+            "description": "General work disability pensions (thousands)"
+          },
+          {
+            "name": "agricultural_tkzs_pensions_ths",
+            "type": "integer",
+            "description": "Agricultural tkzs pensions (thousands)"
+          },
+          {
+            "name": "war_civil_disability_pensions_ths",
+            "type": "integer",
+            "description": "War civil disability pensions (thousands)"
+          },
+          {
+            "name": "peoples_merit_pensions_ths",
+            "type": "integer",
+            "description": "Peoples merit pensions (thousands)"
+          },
+          {
+            "name": "social_pensions_ths",
+            "type": "number",
+            "description": "Social pensions (thousands)"
+          },
+          {
+            "name": "total_pension_expenditure_mln_leva",
+            "type": "number",
+            "description": "Total annual pension expenditure (million leva, post-1962 scale)"
+          },
+          {
+            "name": "work_service_pension_exp_mln_leva",
+            "type": "number",
+            "description": "Work service pension exp (millions) (leva)"
+          },
+          {
+            "name": "agricultural_pension_exp_mln_leva",
+            "type": "number",
+            "description": "Agricultural pension exp (millions) (leva)"
+          },
+          {
+            "name": "avg_annual_pension_leva",
+            "type": "number",
+            "description": "Average annual pension per pensioner (leva) (leva/year)"
+          },
+          {
+            "name": "avg_annual_pension_incl_comp_leva",
+            "type": "number",
+            "description": "Avg annual pension incl comp (leva)"
+          },
+          {
+            "name": "avg_annual_pension_work_service_leva",
+            "type": "number",
+            "description": "Avg annual pension work service (leva)"
+          },
+          {
+            "name": "avg_annual_pension_agricultural_leva",
+            "type": "number",
+            "description": "Avg annual pension agricultural (leva)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "living_standards_01_consumption_durables_savings_1952_1991",
+      "path": "datasets/01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv",
+      "title": "PRB Living Standards: Real Income, Food Consumption, Durables & Savings (1952-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 40,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "flag_currency_regime",
+            "type": "string",
+            "description": "1=Pre-May 1952 lev (1943-1951), 2=1952-1961 reform lev, 3=Post-Jan 1962 10:1 redenominated lev (1962-1991); NSI retrospective series are generally scaled to post-1962 leva (code (1/2/3))"
+          },
+          {
+            "name": "real_income_pc_idx_1952",
+            "type": "number",
+            "description": "Official real income per capita index (1952=100)"
+          },
+          {
+            "name": "real_income_pc_idx_1985",
+            "type": "number",
+            "description": "Real income per capita index 1985"
+          },
+          {
+            "name": "cons_meat_kg",
+            "type": "number",
+            "description": "Annual per-capita consumption of meat and meat products (kg) (kg/capita)"
+          },
+          {
+            "name": "cons_milk_liters",
+            "type": "number",
+            "description": "Annual per-capita consumption of milk and dairy (liters) (liters/capita)"
+          },
+          {
+            "name": "cons_eggs_n",
+            "type": "number",
+            "description": "Annual per-capita consumption of eggs (count) (eggs/capita)"
+          },
+          {
+            "name": "cons_sugar_kg",
+            "type": "number",
+            "description": "Annual per-capita consumption of sugar (kg) (kg/capita)"
+          },
+          {
+            "name": "cons_bread_flour_kg",
+            "type": "number",
+            "description": "Annual per-capita consumption of bread and flour products (kg) (kg/capita)"
+          },
+          {
+            "name": "cons_vegetables_kg",
+            "type": "number",
+            "description": "Cons vegetables (kg)"
+          },
+          {
+            "name": "cons_fruits_kg",
+            "type": "number",
+            "description": "Cons fruits (kg)"
+          },
+          {
+            "name": "cons_cotton_fabrics_m2",
+            "type": "number",
+            "description": "Cons cotton fabrics (sq. meters)"
+          },
+          {
+            "name": "cons_footwear_pairs",
+            "type": "number",
+            "description": "Cons footwear pairs (numeric value)"
+          },
+          {
+            "name": "durables_radios_per100hh",
+            "type": "number",
+            "description": "Durables radios per100hh (numeric value)"
+          },
+          {
+            "name": "durables_tvs_per100hh",
+            "type": "number",
+            "description": "Television sets per 100 households"
+          },
+          {
+            "name": "durables_washers_per100hh",
+            "type": "number",
+            "description": "Washing machines per 100 households"
+          },
+          {
+            "name": "durables_fridges_per100hh",
+            "type": "number",
+            "description": "Refrigerators per 100 households"
+          },
+          {
+            "name": "durables_cars_per100hh",
+            "type": "number",
+            "description": "Passenger cars per 100 households"
+          },
+          {
+            "name": "pensions_total_ths",
+            "type": "number",
+            "description": "Pensions total (thousands)"
+          },
+          {
+            "name": "pension_avg_annual_leva",
+            "type": "number",
+            "description": "Pension avg annual (leva)"
+          },
+          {
+            "name": "savings_deposits_ths_n",
+            "type": "number",
+            "description": "State Savings Bank (DSK) savings deposit accounts (thousands) (thousand accounts)"
+          },
+          {
+            "name": "savings_total_mln_leva",
+            "type": "number",
+            "description": "Total household savings deposits in DSK (million leva)"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "description": "NSI Digital Library catalog volume identifier (NSI01000xxxx)"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "description": "Exact printed page(s) in the cited NSI publication"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "macro_01_nmp_gdp_accumulation_1948_1991",
+      "path": "datasets/01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv",
+      "title": "PRB Macroeconomic Accounts: GSP, NMP, Accumulation & 1980-91 SNA GDP Bridge (1948-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 44,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "flag_accounting_regime",
+            "type": "string",
+            "description": "pre_mps_transition (1943-47), mps_nmp (1948-79), mps_nmp_plus_sna_gdp_bridge (1980-91) (regime code)"
+          },
+          {
+            "name": "flag_currency_regime",
+            "type": "string",
+            "description": "1=Pre-May 1952 lev (1943-1951), 2=1952-1961 reform lev, 3=Post-Jan 1962 10:1 redenominated lev (1962-1991); NSI retrospective series are generally scaled to post-1962 leva (code (1/2/3))"
+          },
+          {
+            "name": "gsp_curr_mln_leva",
+            "type": "number",
+            "description": "Gross Social Product at current prices (MPS) (million leva)"
+          },
+          {
+            "name": "nmp_curr_mln_leva",
+            "type": "number",
+            "description": "Net Material Product (National Income) at current prices (MPS) (million leva)"
+          },
+          {
+            "name": "nmp_pc_curr_leva",
+            "type": "number",
+            "description": "Net Material Product per capita at current prices (leva/capita)"
+          },
+          {
+            "name": "nmp_real_idx_1939",
+            "type": "number",
+            "description": "Real Net Material Product index (1939=100)"
+          },
+          {
+            "name": "nmp_real_idx_1980",
+            "type": "number",
+            "description": "Nmp real index 1980"
+          },
+          {
+            "name": "nmp_share_industry_pct",
+            "type": "number",
+            "description": "Industry share of Net Material Product (%)"
+          },
+          {
+            "name": "nmp_share_construction_pct",
+            "type": "number",
+            "description": "Nmp share construction (%)"
+          },
+          {
+            "name": "nmp_share_agriculture_pct",
+            "type": "number",
+            "description": "Agriculture share of Net Material Product (%)"
+          },
+          {
+            "name": "nmp_share_forestry_pct",
+            "type": "number",
+            "description": "Nmp share forestry (%)"
+          },
+          {
+            "name": "nmp_share_transport_comms_pct",
+            "type": "number",
+            "description": "Nmp share transport comms (%)"
+          },
+          {
+            "name": "nmp_share_trade_pct",
+            "type": "number",
+            "description": "Nmp share trade (%)"
+          },
+          {
+            "name": "nmp_share_other_pct",
+            "type": "number",
+            "description": "Nmp share other (%)"
+          },
+          {
+            "name": "nmp_use_consumption_pct",
+            "type": "number",
+            "description": "Consumption fund share of used NMP (%)"
+          },
+          {
+            "name": "nmp_use_accumulation_pct",
+            "type": "number",
+            "description": "Accumulation (investment) fund share of used NMP (%)"
+          },
+          {
+            "name": "gdp_curr_mln_leva",
+            "type": "number",
+            "description": "Gross Domestic Product at current prices (SNA bridge, 1980-1991) (million leva)"
+          },
+          {
+            "name": "gdp_pc_curr_leva",
+            "type": "number",
+            "description": "GDP per capita at current prices (SNA bridge, 1980-1991) (leva/capita)"
+          },
+          {
+            "name": "gdp_real_growth_prev_yr_pct",
+            "type": "number",
+            "description": "Real GDP annual growth rate vs previous year (%)"
+          },
+          {
+            "name": "capital_investments_mln_leva",
+            "type": "number",
+            "description": "Total capital investments (comparable/current NSI series) (million leva)"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "description": "NSI Digital Library catalog volume identifier (NSI01000xxxx)"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "description": "Exact printed page(s) in the cited NSI publication"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "politics_01_elections_bkp_mass_orgs_1945_1991",
+      "path": "datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv",
+      "title": "PRB Politics & State Institutions: Elections, People's Councils & Mass Organizations (1945-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 323,
+      "schema": {
+        "fields": [
+          {
+            "name": "panel_section",
+            "type": "string",
+            "description": "Structured table section / thematic panel identifier"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "ref_date",
+            "type": "string",
+            "description": "Exact reference or election date (YYYY-MM-DD)"
+          },
+          {
+            "name": "entity_code",
+            "type": "string",
+            "description": "Standardized institutional or party entity code"
+          },
+          {
+            "name": "entity_label_en",
+            "type": "string",
+            "description": "Institution, council, or organization name (English)"
+          },
+          {
+            "name": "entity_label_bg",
+            "type": "string",
+            "description": "Institution, council, or organization name (Bulgarian)"
+          },
+          {
+            "name": "indicator_code",
+            "type": "string",
+            "description": "Standardized indicator code within panel"
+          },
+          {
+            "name": "indicator_label_en",
+            "type": "string",
+            "description": "Indicator description (English)"
+          },
+          {
+            "name": "value",
+            "type": "integer",
+            "description": "Reported statistical value (see unit column)"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Measurement unit of reported value"
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Percentage share of group total (%)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "trade_01_foreign_trade_cmea_west_1944_1991",
+      "path": "datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv",
+      "title": "PRB Foreign Trade: Turnover, Balance & CMEA/USSR/OECD Bloc Shares (1944-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 39,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "flag_currency_regime",
+            "type": "string",
+            "description": "1=Pre-May 1952 lev (1943-1951), 2=1952-1961 reform lev, 3=Post-Jan 1962 10:1 redenominated lev (1962-1991); NSI retrospective series are generally scaled to post-1962 leva (code (1/2/3))"
+          },
+          {
+            "name": "trade_turnover_mln_valuta_leva",
+            "type": "number",
+            "description": "Total foreign trade turnover (million valuta leva)"
+          },
+          {
+            "name": "exports_mln_valuta_leva",
+            "type": "number",
+            "description": "Total exports (million valuta leva)"
+          },
+          {
+            "name": "imports_mln_valuta_leva",
+            "type": "number",
+            "description": "Total imports (million valuta leva)"
+          },
+          {
+            "name": "trade_balance_mln_valuta_leva",
+            "type": "number",
+            "description": "Foreign trade balance: exports minus imports (million valuta leva)"
+          },
+          {
+            "name": "bloc_share_basis",
+            "type": "string",
+            "description": "Trade bloc percentage denominator basis (total turnover / exports)"
+          },
+          {
+            "name": "share_socialist_bloc_pct",
+            "type": "number",
+            "description": "Socialist countries share of foreign trade (%)"
+          },
+          {
+            "name": "share_cmea_pct",
+            "type": "number",
+            "description": "CMEA (COMECON) share of foreign trade (%)"
+          },
+          {
+            "name": "share_ussr_pct",
+            "type": "number",
+            "description": "USSR share of foreign trade (%)"
+          },
+          {
+            "name": "share_developed_capitalist_pct",
+            "type": "number",
+            "description": "Developed capitalist (OECD/West) share of foreign trade (%)"
+          },
+          {
+            "name": "share_developing_countries_pct",
+            "type": "number",
+            "description": "Developing countries share of foreign trade (%)"
+          },
+          {
+            "name": "share_eec_pct",
+            "type": "number",
+            "description": "Share eec (%)"
+          },
+          {
+            "name": "share_other_non_cmea_eec_pct",
+            "type": "number",
+            "description": "Share other non cmea eec (%)"
+          },
+          {
+            "name": "exports_ussr_mln_lv",
+            "type": "number",
+            "description": "Exports ussr (millions) (leva)"
+          },
+          {
+            "name": "imports_ussr_mln_lv",
+            "type": "number",
+            "description": "Imports ussr (millions) (leva)"
+          },
+          {
+            "name": "exports_frg_mln_lv",
+            "type": "number",
+            "description": "Exports frg (millions) (leva)"
+          },
+          {
+            "name": "imports_frg_mln_lv",
+            "type": "number",
+            "description": "Imports frg (millions) (leva)"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "description": "NSI Digital Library catalog volume identifier (NSI01000xxxx)"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "description": "Exact printed page(s) in the cited NSI publication"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "census_01_population_ethnicity_education_1946_1985",
+      "path": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv",
+      "title": "PRB Population Censuses: Age, Education, Social Group, Ethnicity & Religion (1946-1985)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 286,
+      "schema": {
+        "fields": [
+          {
+            "name": "census_year",
+            "type": "integer",
+            "description": "Census year (YYYY)"
+          },
+          {
+            "name": "panel_section",
+            "type": "string",
+            "description": "Structured table section / thematic panel identifier"
+          },
+          {
+            "name": "universe_scope",
+            "type": "string",
+            "description": "Population universe scope (all_population / age_8_plus / cities_only)"
+          },
+          {
+            "name": "category_bg",
+            "type": "string",
+            "description": "Category label in original Bulgarian archival spelling"
+          },
+          {
+            "name": "category_en",
+            "type": "string",
+            "description": "Category label in standardized English"
+          },
+          {
+            "name": "total",
+            "type": "integer",
+            "description": "Total population or frequency count (persons/units)"
+          },
+          {
+            "name": "male",
+            "type": "number",
+            "description": "Male count (persons)"
+          },
+          {
+            "name": "female",
+            "type": "number",
+            "description": "Female count (persons)"
+          },
+          {
+            "name": "urban",
+            "type": "number",
+            "description": "Urban population or frequency count (persons/units)"
+          },
+          {
+            "name": "rural",
+            "type": "number",
+            "description": "Rural population or frequency count (persons/units)"
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Percentage share of group total (%)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "households_01_budgets_social_groups_1965_1990",
+      "path": "datasets/02_censuses_and_surveys/tables/households_01_budgets_social_groups_1965_1990.csv",
+      "title": "PRB Household Budgets by Social Group: Workers, Employees & Collective Farmers (1965-1990)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 942,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "social_group_bg",
+            "type": "string",
+            "description": "Social class / household group (Bulgarian archival)"
+          },
+          {
+            "name": "social_group_en",
+            "type": "string",
+            "description": "Social class / household group (English)"
+          },
+          {
+            "name": "budget_side",
+            "type": "string",
+            "description": "Household budget side (income vs expenditure)"
+          },
+          {
+            "name": "item_level",
+            "type": "string",
+            "description": "Budget hierarchy level (total / component / sub-item)"
+          },
+          {
+            "name": "item_bg",
+            "type": "string",
+            "description": "Budget income or expenditure item (Bulgarian archival)"
+          },
+          {
+            "name": "item_en",
+            "type": "string",
+            "description": "Budget income or expenditure item (English)"
+          },
+          {
+            "name": "leva_per_household",
+            "type": "integer",
+            "description": "(leva) per household"
+          },
+          {
+            "name": "leva_per_capita",
+            "type": "integer",
+            "description": "(leva) per capita"
+          },
+          {
+            "name": "pct_share",
+            "type": "number",
+            "description": "Percentage share of total budget or group (%)"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "description": "NSI Digital Library catalog volume identifier (NSI01000xxxx)"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "description": "Exact printed page(s) in the cited NSI publication"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "housing_01_dwellings_utilities_censuses_1956_1985",
+      "path": "datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv",
+      "title": "PRB Housing Stock, Construction Materials, Utilities & Tenure Censuses (1956-1985)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 438,
+      "schema": {
+        "fields": [
+          {
+            "name": "census_year",
+            "type": "integer",
+            "description": "Census year (YYYY)"
+          },
+          {
+            "name": "residence",
+            "type": "string",
+            "description": "Settlement residence category (total / urban / rural)"
+          },
+          {
+            "name": "panel_section",
+            "type": "string",
+            "description": "Structured table section / thematic panel identifier"
+          },
+          {
+            "name": "category_bg",
+            "type": "string",
+            "description": "Category label in original Bulgarian archival spelling"
+          },
+          {
+            "name": "category_en",
+            "type": "string",
+            "description": "Category label in standardized English"
+          },
+          {
+            "name": "buildings_n",
+            "type": "number",
+            "description": "Buildings (count) (numeric value)"
+          },
+          {
+            "name": "dwellings_n",
+            "type": "number",
+            "description": "Dwellings (count) (numeric value)"
+          },
+          {
+            "name": "useful_area_m2",
+            "type": "number",
+            "description": "Useful area (sq. meters)"
+          },
+          {
+            "name": "living_area_m2",
+            "type": "number",
+            "description": "Living area (sq. meters)"
+          },
+          {
+            "name": "inhabitants_n",
+            "type": "number",
+            "description": "Inhabitants (count) (numeric value)"
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Percentage share of group total (%)"
+          },
+          {
+            "name": "per_capita_or_rate",
+            "type": "number",
+            "description": "Per capita or rate (numeric value)"
+          },
+          {
+            "name": "rate_unit",
+            "type": "string",
+            "description": "Measurement unit of reported rate or ratio"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "living_standards_02_wage_income_inequality_1989",
+      "path": "datasets/02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv",
+      "title": "PRB Late-Socialist Wage & Household Income Distribution Inequality (1989)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 223,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "panel",
+            "type": "string",
+            "description": "Distribution panel identifier (wages / household income)"
+          },
+          {
+            "name": "subgroup_en",
+            "type": "string",
+            "description": "Subgroup label (English)"
+          },
+          {
+            "name": "bracket_bg",
+            "type": "string",
+            "description": "Income or wage bracket label (Bulgarian archival)"
+          },
+          {
+            "name": "bracket_en",
+            "type": "string",
+            "description": "Income or wage bracket label (English)"
+          },
+          {
+            "name": "lower_leva",
+            "type": "number",
+            "description": "Lower (leva) (numeric value)"
+          },
+          {
+            "name": "upper_leva",
+            "type": "number",
+            "description": "Upper (leva) (numeric value)"
+          },
+          {
+            "name": "count_or_share_value",
+            "type": "number",
+            "description": "Count or share value (numeric value)"
+          },
+          {
+            "name": "value_unit",
+            "type": "string",
+            "description": "Value unit (text label)"
+          },
+          {
+            "name": "pct_share",
+            "type": "number",
+            "description": "Percentage share of total budget or group (%)"
+          },
+          {
+            "name": "source_nsi_id",
+            "type": "string",
+            "description": "NSI Digital Library catalog volume identifier (NSI01000xxxx)"
+          },
+          {
+            "name": "source_pages",
+            "type": "string",
+            "description": "Exact printed page(s) in the cited NSI publication"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "sociology_01_town_and_village_1986",
+      "path": "datasets/02_censuses_and_surveys/tables/sociology_01_town_and_village_1986.csv",
+      "title": "PRB Sociological Survey 'Town and Village - 86': Class, Religiosity, BKP & Culture (1986)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 625,
+      "schema": {
+        "fields": [
+          {
+            "name": "survey_year",
+            "type": "integer",
+            "description": "Sociological survey year (YYYY)"
+          },
+          {
+            "name": "panel_section",
+            "type": "string",
+            "description": "Structured table section / thematic panel identifier"
+          },
+          {
+            "name": "row_group_bg",
+            "type": "string",
+            "description": "Row grouping dimension (Bulgarian archival)"
+          },
+          {
+            "name": "row_group_en",
+            "type": "string",
+            "description": "Row grouping dimension (English)"
+          },
+          {
+            "name": "category_bg",
+            "type": "string",
+            "description": "Category label in original Bulgarian archival spelling"
+          },
+          {
+            "name": "category_en",
+            "type": "string",
+            "description": "Category label in standardized English"
+          },
+          {
+            "name": "subgroup_bg",
+            "type": "string",
+            "description": "Subgroup label (Bulgarian archival)"
+          },
+          {
+            "name": "subgroup_en",
+            "type": "string",
+            "description": "Subgroup label (English)"
+          },
+          {
+            "name": "share_pct",
+            "type": "number",
+            "description": "Percentage share of group total (%)"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Measurement unit of reported value"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "cities_01_urban_population_1946_1991",
+      "path": "datasets/03_regions/tables/cities_01_urban_population_1946_1991.csv",
+      "title": "PRB Major Cities Population Panel (>=20,000 inh., 52 Cities, 1946-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 52,
+      "schema": {
+        "fields": [
+          {
+            "name": "city_bg",
+            "type": "string",
+            "description": "City name in original Bulgarian archival spelling"
+          },
+          {
+            "name": "city_en",
+            "type": "string",
+            "description": "City name in standardized English (UNGEGN 2012)"
+          },
+          {
+            "name": "oblast_1987_en",
+            "type": "string",
+            "description": "Parent 1987 Oblast name (English UNGEGN 2012)"
+          },
+          {
+            "name": "pop_1946",
+            "type": "integer",
+            "description": "Population 1946 (numeric value)"
+          },
+          {
+            "name": "pop_1956",
+            "type": "integer",
+            "description": "Population 1956 (numeric value)"
+          },
+          {
+            "name": "pop_1965",
+            "type": "integer",
+            "description": "Population 1965 (numeric value)"
+          },
+          {
+            "name": "pop_1975",
+            "type": "integer",
+            "description": "Population 1975 (numeric value)"
+          },
+          {
+            "name": "pop_1985",
+            "type": "integer",
+            "description": "Population 1985 (numeric value)"
+          },
+          {
+            "name": "pop_1990",
+            "type": "integer",
+            "description": "Population 1990 (numeric value)"
+          },
+          {
+            "name": "pop_1991",
+            "type": "integer",
+            "description": "Population 1991 (numeric value)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "oblasti_01_9_oblasti_panel_1987_1991",
+      "path": "datasets/03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv",
+      "title": "PRB Regional Panel: 9 Oblasti Socioeconomic & Demographic Series (1987-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 45,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "oblast_code",
+            "type": "string",
+            "description": "Standardized 9-Oblast administrative identifier code (1987-1991)"
+          },
+          {
+            "name": "oblast_bg",
+            "type": "string",
+            "description": "Oblast administrative name (Bulgarian archival)"
+          },
+          {
+            "name": "oblast_en",
+            "type": "string",
+            "description": "Oblast administrative name (English UNGEGN 2012)"
+          },
+          {
+            "name": "municipalities_n",
+            "type": "integer",
+            "description": "Municipalities (count) (numeric value)"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Administrative land area (sq. km)"
+          },
+          {
+            "name": "pop_total",
+            "type": "integer",
+            "description": "Population total (numeric value)"
+          },
+          {
+            "name": "pop_urban",
+            "type": "integer",
+            "description": "Population urban (numeric value)"
+          },
+          {
+            "name": "pop_rural",
+            "type": "integer",
+            "description": "Population rural (numeric value)"
+          },
+          {
+            "name": "pop_density_per_km2",
+            "type": "number",
+            "description": "Population density per (sq. km)"
+          },
+          {
+            "name": "marriages_per_1000",
+            "type": "number",
+            "description": "Marriages per 1000 (numeric value)"
+          },
+          {
+            "name": "birth_rate_per_1000",
+            "type": "number",
+            "description": "Birth rate per 1000 (numeric value)"
+          },
+          {
+            "name": "death_rate_per_1000",
+            "type": "number",
+            "description": "Death rate per 1000 (numeric value)"
+          },
+          {
+            "name": "natural_increase_per_1000",
+            "type": "number",
+            "description": "Natural increase per 1000 (numeric value)"
+          },
+          {
+            "name": "infant_mortality_per_1000",
+            "type": "number",
+            "description": "Infant mortality per 1000 (numeric value)"
+          },
+          {
+            "name": "employed_total_n",
+            "type": "integer",
+            "description": "Employed total (count)"
+          },
+          {
+            "name": "employed_industry_n",
+            "type": "integer",
+            "description": "Employed industry (count)"
+          },
+          {
+            "name": "unemployed_registered_n",
+            "type": "number",
+            "description": "Unemployed registered (count)"
+          },
+          {
+            "name": "avg_annual_wage_leva",
+            "type": "integer",
+            "description": "Avg annual wage (leva)"
+          },
+          {
+            "name": "retail_trade_mln_leva",
+            "type": "number",
+            "description": "Retail trade (millions) (leva)"
+          },
+          {
+            "name": "hospital_beds_n",
+            "type": "integer",
+            "description": "Hospital beds (harmonized bed-fund series)"
+          },
+          {
+            "name": "physicians_per_10000",
+            "type": "number",
+            "description": "Physicians per 10000 (numeric value)"
+          },
+          {
+            "name": "students_general_n",
+            "type": "integer",
+            "description": "Students general (count)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "okruzi_01_28_okruzi_panel_1960_1986",
+      "path": "datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv",
+      "title": "PRB Regional Panel: 28 Okruzi Socioeconomic & Demographic Series (1960-1986)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 196,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "okrug_code",
+            "type": "string",
+            "description": "Standardized 28-Okrug administrative identifier code (1959-1987)"
+          },
+          {
+            "name": "okrug_bg",
+            "type": "string",
+            "description": "Okrug administrative name (Bulgarian archival)"
+          },
+          {
+            "name": "okrug_en",
+            "type": "string",
+            "description": "Okrug administrative name (English UNGEGN 2012)"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Administrative land area (sq. km)"
+          },
+          {
+            "name": "pop_total",
+            "type": "integer",
+            "description": "Population total (numeric value)"
+          },
+          {
+            "name": "pop_urban",
+            "type": "integer",
+            "description": "Population urban (numeric value)"
+          },
+          {
+            "name": "pop_rural",
+            "type": "integer",
+            "description": "Population rural (numeric value)"
+          },
+          {
+            "name": "pop_density_per_km2",
+            "type": "number",
+            "description": "Population density per (sq. km)"
+          },
+          {
+            "name": "marriages_per_1000",
+            "type": "number",
+            "description": "Marriages per 1000 (numeric value)"
+          },
+          {
+            "name": "birth_rate_per_1000",
+            "type": "number",
+            "description": "Birth rate per 1000 (numeric value)"
+          },
+          {
+            "name": "death_rate_per_1000",
+            "type": "number",
+            "description": "Death rate per 1000 (numeric value)"
+          },
+          {
+            "name": "natural_increase_per_1000",
+            "type": "number",
+            "description": "Natural increase per 1000 (numeric value)"
+          },
+          {
+            "name": "infant_mortality_per_1000",
+            "type": "number",
+            "description": "Infant mortality per 1000 (numeric value)"
+          },
+          {
+            "name": "workers_employees_total",
+            "type": "integer",
+            "description": "Workers employees total (numeric value)"
+          },
+          {
+            "name": "workers_employees_industry",
+            "type": "integer",
+            "description": "Workers employees industry (numeric value)"
+          },
+          {
+            "name": "avg_annual_wage_leva",
+            "type": "integer",
+            "description": "Avg annual wage (leva)"
+          },
+          {
+            "name": "retail_trade_mln_leva",
+            "type": "number",
+            "description": "Retail trade (millions) (leva)"
+          },
+          {
+            "name": "retail_trade_per_capita_leva",
+            "type": "integer",
+            "description": "Retail trade per capita (leva)"
+          },
+          {
+            "name": "students_general_n",
+            "type": "integer",
+            "description": "Students general (count)"
+          },
+          {
+            "name": "cinemas_n",
+            "type": "integer",
+            "description": "Cinemas (count) (numeric value)"
+          },
+          {
+            "name": "hospital_beds_n",
+            "type": "integer",
+            "description": "Hospital beds (harmonized bed-fund series)"
+          },
+          {
+            "name": "pop_per_physician",
+            "type": "number",
+            "description": "Inhabitants per physician (persons/physician)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "region_crosswalk_1946_1991",
+      "path": "datasets/03_regions/tables/region_crosswalk_1946_1991.csv",
+      "title": "PRB Administrative Boundary Crosswalk: 13 Okruzi -> 28 Okruzi -> 9 Oblasti (1946-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 28,
+      "schema": {
+        "fields": [
+          {
+            "name": "okrug_code",
+            "type": "string",
+            "description": "Standardized 28-Okrug administrative identifier code (1959-1987)"
+          },
+          {
+            "name": "okrug_bg",
+            "type": "string",
+            "description": "Okrug administrative name (Bulgarian archival)"
+          },
+          {
+            "name": "okrug_en",
+            "type": "string",
+            "description": "Okrug administrative name (English UNGEGN 2012)"
+          },
+          {
+            "name": "area_km2",
+            "type": "number",
+            "description": "Administrative land area (sq. km)"
+          },
+          {
+            "name": "pop_1985_end",
+            "type": "integer",
+            "description": "Population 1985 end (count/value)"
+          },
+          {
+            "name": "pop_1986_end",
+            "type": "integer",
+            "description": "Population 1986 end (count/value)"
+          },
+          {
+            "name": "oblast_code_1987",
+            "type": "string",
+            "description": "Target 1987 Oblast administrative identifier code"
+          },
+          {
+            "name": "oblast_bg_1987",
+            "type": "string",
+            "description": "Target 1987 Oblast name (Bulgarian archival)"
+          },
+          {
+            "name": "oblast_en_1987",
+            "type": "string",
+            "description": "Target 1987 Oblast name (English UNGEGN 2012)"
+          },
+          {
+            "name": "oblast_area_km2_1987",
+            "type": "number",
+            "description": "Oblast area (sq. km) 1987"
+          },
+          {
+            "name": "oblast_pop_1987_end",
+            "type": "integer",
+            "description": "Oblast population 1987 end (count/value)"
+          },
+          {
+            "name": "mapping_type",
+            "type": "string",
+            "description": "1987 boundary nesting type (exact_1to1_nesting vs split_minor)"
+          },
+          {
+            "name": "pre1959_okrug_bg",
+            "type": "string",
+            "description": "Pre1959 okrug (Bulgarian archival)"
+          },
+          {
+            "name": "pre1959_okrug_en",
+            "type": "string",
+            "description": "Pre1959 okrug (English UNGEGN)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "intl_01_cmea_oecd_macro_living_standards_1960_1990",
+      "path": "datasets/04_international/tables/intl_01_cmea_oecd_macro_living_standards_1960_1990.csv",
+      "title": "International Comparative Review: CMEA & OECD Output, Energy & Nutrition (1960-1990)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 240,
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code_iso3",
+            "type": "string",
+            "description": "Standardized ISO-3 / historical country code (SUN, DDR, CSK, YUG, FRG)"
+          },
+          {
+            "name": "country_bg",
+            "type": "string",
+            "description": "Country name in original Bulgarian archival spelling"
+          },
+          {
+            "name": "country_en",
+            "type": "string",
+            "description": "Country name in standardized English"
+          },
+          {
+            "name": "bloc",
+            "type": "string",
+            "description": "Cold War geopolitical bloc classification (CMEA / OECD_West / Non_Aligned_Socialist / Other)"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "population_mid_ths",
+            "type": "integer",
+            "description": "Population mid (thousands)"
+          },
+          {
+            "name": "industrial_output_idx_1980",
+            "type": "number",
+            "description": "Industrial output index 1980"
+          },
+          {
+            "name": "electricity_mln_kwh",
+            "type": "number",
+            "description": "Total electricity generation (million kWh)"
+          },
+          {
+            "name": "electricity_per_capita_kwh",
+            "type": "number",
+            "description": "Electricity per capita (kWh)"
+          },
+          {
+            "name": "steel_ths_t",
+            "type": "number",
+            "description": "Steel (thousands) (metric tonnes)"
+          },
+          {
+            "name": "steel_per_capita_kg",
+            "type": "number",
+            "description": "Steel per capita (kg)"
+          },
+          {
+            "name": "cement_ths_t",
+            "type": "number",
+            "description": "Cement output (thousand metric tonnes) (thousand tonnes)"
+          },
+          {
+            "name": "wheat_yield_kg_ha",
+            "type": "number",
+            "description": "Wheat yield (kg per hectare) (kg/ha)"
+          },
+          {
+            "name": "meat_ths_t",
+            "type": "number",
+            "description": "Meat (thousands) (metric tonnes)"
+          },
+          {
+            "name": "meat_per_capita_kg",
+            "type": "number",
+            "description": "Meat per capita (kg)"
+          },
+          {
+            "name": "milk_ths_t",
+            "type": "number",
+            "description": "Milk (thousands) (metric tonnes)"
+          },
+          {
+            "name": "milk_per_capita_kg",
+            "type": "number",
+            "description": "Milk per capita (kg)"
+          },
+          {
+            "name": "imports_mln_usd",
+            "type": "number",
+            "description": "Imports (millions) usd"
+          },
+          {
+            "name": "exports_mln_usd",
+            "type": "number",
+            "description": "Exports (millions) usd"
+          },
+          {
+            "name": "calories_per_capita_day",
+            "type": "number",
+            "description": "Calories per capita day (numeric value)"
+          },
+          {
+            "name": "animal_calories_per_capita_day",
+            "type": "number",
+            "description": "Animal calories per capita day (numeric value)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "intl_02_world_vital_stats_comparative_1960_1990",
+      "path": "datasets/04_international/tables/intl_02_world_vital_stats_comparative_1960_1990.csv",
+      "title": "International Comparative Review: World Vital Statistics & Life Expectancy (1960-1990)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 396,
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code_iso3",
+            "type": "string",
+            "description": "Standardized ISO-3 / historical country code (SUN, DDR, CSK, YUG, FRG)"
+          },
+          {
+            "name": "country_bg",
+            "type": "string",
+            "description": "Country name in original Bulgarian archival spelling"
+          },
+          {
+            "name": "country_en",
+            "type": "string",
+            "description": "Country name in standardized English"
+          },
+          {
+            "name": "bloc",
+            "type": "string",
+            "description": "Cold War geopolitical bloc classification (CMEA / OECD_West / Non_Aligned_Socialist / Other)"
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "pop_mid_ths",
+            "type": "number",
+            "description": "Population mid (thousands)"
+          },
+          {
+            "name": "birth_rate_per_1000",
+            "type": "number",
+            "description": "Birth rate per 1000 (numeric value)"
+          },
+          {
+            "name": "death_rate_per_1000",
+            "type": "number",
+            "description": "Death rate per 1000 (numeric value)"
+          },
+          {
+            "name": "natural_increase_per_1000",
+            "type": "number",
+            "description": "Natural increase per 1000 (numeric value)"
+          },
+          {
+            "name": "infant_mortality_per_1000",
+            "type": "number",
+            "description": "Infant mortality per 1000 (numeric value)"
+          },
+          {
+            "name": "marriage_rate_per_1000",
+            "type": "number",
+            "description": "Marriage rate per 1000 (numeric value)"
+          },
+          {
+            "name": "divorce_rate_per_1000",
+            "type": "number",
+            "description": "Divorce rate per 1000 (numeric value)"
+          },
+          {
+            "name": "life_exp_period",
+            "type": "string",
+            "description": "Reference period for reported life expectancy"
+          },
+          {
+            "name": "life_exp_male",
+            "type": "number",
+            "description": "Life exp male (numeric value)"
+          },
+          {
+            "name": "life_exp_female",
+            "type": "number",
+            "description": "Life exp female (numeric value)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    }
+  ]
+}

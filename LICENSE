@@ -1,8 +1,13 @@
 Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-Copyright (c) 2026 Vladimir Valovski, Sofia University "St. Kliment Ohridski" (ORCID: 0009-0000-6215-0707)
+Copyright (c) 2026 Vladimir Valovski, Sofia University "St. Kliment Ohridski"
+ORCID: https://orcid.org/0009-0000-6215-0707
 
-This work (the curated tabular CSV datasets, Excel workbooks, DDI-labeled SPSS .sav exports, OWID/Gapminder derived indicators, Frictionless schemas, verification scripts, and documentation) is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.
+This CC BY 4.0 license applies strictly to the curated structured datasets (CSV,
+SPSS, Excel), schemas, verification scripts, and documentation authored by the
+curator. Original primary printed publications of the Central Statistical Office
+(TsSU) / National Statistical Institute of Bulgaria (NSI Digital Library:
+https://statlib.nsi.bg/bg) remain official public state statistical acts; no
+third-party NSI page scans or PDFs are redistributed in this repository.
 
-Primary Source & Public Domain Notice:
-All underlying historical statistical publications (1943–1993) of the Central Statistical Office (ЦСУ) / National Statistical Institute of Bulgaria (НСИ; https://statlib.nsi.bg/bg) are official state statistical documents exempt from copyright protection under Article 4 of the Bulgarian Copyright and Neighboring Rights Act (ЗАПСП). No scanned page images or PDF copies from the NSI Digital Library are redistributed in this repository.
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
