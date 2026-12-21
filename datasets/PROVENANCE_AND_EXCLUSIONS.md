@@ -1,7 +1,7 @@
 # Provenance, Table Selection & Exclusions (DOI #3: People's Republic of Bulgaria, 1943–1991)
 
 ## Selection Principle
-Given ~400+ PRB statistical yearbooks and thematic statistical publications digitized in the NSI Digital Library (`statlib.nsi.bg`), this archive uses **purposive thematic selection of tables, with exhaustive extraction inside every selected table**:
+Given ~400+ PRB statistical yearbooks and thematic statistical publications digitized in the NSI Digital Library (`statlib.nsi.bg`), this collection uses **purposive thematic selection of tables, with exhaustive extraction inside every selected table**:
 - **Included (`28` primary CSVs from `80` NSI volumes in [`../catalog.csv`](../catalog.csv)):** Core national macroeconomic, price/retail-trade, demographic, life-table, cause-of-death, industrial, agricultural/collectivization, foreign-trade, labor/wage/pension, consumption/durables, education, healthcare, cultural, criminal-justice, and political series (`1943–1991`); all 5 censuses (`1946–1985`), 4 housing censuses (`1956–1985`), household budgets (`1965–1990`), 1989 wage/income inequality, and the national *Town and Village – 86* sociological survey; complete 28-Okrug (`1960–1986`), 9-Oblast (`1987–1991`), and 52-city (`1946–1991`) regional panels plus boundary crosswalk; and 2 CMEA/OECD international comparative tables.
 - **Intentionally Excluded (available directly via `statlib.nsi.bg` for specialist follow-up):**
   1. Settlement- and municipality-level (`община` / `населени места`) census volumes (~5,000 settlements across 1946–1985 — a standalone future GIS digitization project).

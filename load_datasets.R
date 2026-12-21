@@ -1,5 +1,5 @@
 # Quick R loader for:
-# Statistical Archive of the People's Republic of Bulgaria (1943-1991)
+# Statistical Dataset Collection of the People's Republic of Bulgaria (1943-1991)
 #
 # Usage:
 #   source("load_datasets.R")

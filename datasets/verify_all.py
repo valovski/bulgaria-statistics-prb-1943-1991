@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Deterministic Verification Suite for DOI #3:
-People's Republic of Bulgaria Statistical Archive (1943-1991)
+People's Republic of Bulgaria Statistical Dataset Collection (1943-1991)
 Zero external dependencies (Python 3 stdlib only).
 
 Executes structural, arithmetic, horizontal/vertical checksum, cross-layer,
@@ -64,7 +64,7 @@ def ival(r, k):
 
 
 print("=" * 78)
-print("VERIFYING DOI #3: People's Republic of Bulgaria Statistical Archive (1943-1991)")
+print("VERIFYING DOI #3: People's Republic of Bulgaria Statistical Dataset Collection (1943-1991)")
 print("=" * 78)
 
 # ------------------------------------------------------------------------------

@@ -84,12 +84,12 @@
 | `material_sphere_share_pct` | numeric | `scale` | Material-production sphere share of total employment (%) | 9 | `95.7`, `95.0`, `93.6` |
 | `workers_employees_total_ths` | numeric | `scale` | State & cooperative workers and employees (thousands) (thousand persons) | 9 | `629`, `806`, `1016` |
 | `female_emp_total_pct` | numeric | `scale` | Female share of workers and employees (%) | 12 | `27.4`, `25.8`, `27.7` |
-| `female_emp_industry_pct` | numeric | `scale` | Female share of industrial workers and employees (%) | 16 | `27.8`, `30.3`, `32.8` |
-| `emp_industry_persons` | numeric | `scale` | Average annual workers and employees in industry (persons) | 26 | `263172`, `354748`, `401659` |
-| `emp_agriculture_persons` | numeric | `scale` | Average annual workers and employees in agriculture (persons) | 26 | `29985`, `46601`, `62853` |
-| `avg_annual_wage_total_leva` | numeric | `scale` | Average annual nominal wage of workers & employees (leva) (leva/year) | 18 | `485`, `547.0`, `646` |
-| `wage_industry_leva` | numeric | `scale` | Average annual nominal wage in industry (leva) (leva/year) | 20 | `457`, `540.7`, `663` |
-| `wage_agriculture_leva` | numeric | `scale` | Average annual nominal wage in agriculture (leva) (leva/year) | 20 | `383`, `419.4`, `472` |
+| `female_emp_industry_pct` | numeric | `scale` | Female share of industrial workers and employees (%) | 17 | `27.8`, `30.3`, `32.8` |
+| `emp_industry_persons` | numeric | `scale` | Average annual workers and employees in industry (persons) | 27 | `263172`, `359089`, `401659` |
+| `emp_agriculture_persons` | numeric | `scale` | Average annual workers and employees in agriculture (persons) | 27 | `29985`, `37118`, `62853` |
+| `avg_annual_wage_total_leva` | numeric | `scale` | Average annual nominal wage of workers & employees (leva) (leva/year) | 18 | `485`, `547`, `646` |
+| `wage_industry_leva` | numeric | `scale` | Average annual nominal wage in industry (leva) (leva/year) | 21 | `457`, `542`, `663` |
+| `wage_agriculture_leva` | numeric | `scale` | Average annual nominal wage in agriculture (leva) (leva/year) | 21 | `383`, `424`, `472` |
 | `real_wage_idx_1952` | numeric | `scale` | Official real wage index (1952=100) | 41 | `100`, `112`, `132` |
 | `unemployed_registered_end_yr` | numeric | `scale` | Registered unemployed persons at year-end (1990-1991) | 47 | `65079`, `419123` |
 | `unemployment_rate_pct` | numeric | `scale` | Registered unemployment rate (1990-1991, %) | 47 | `1.56`, `10.52` |
@@ -480,25 +480,25 @@
 | `workers_employees_total_ths` | numeric | `scale` | State & cooperative workers and employees (thousands) (thousand persons) | 2 | `629`, `806`, `1016` |
 | `workers_employees_total_persons` | numeric | `scale` | Workers employees total persons (numeric value) | 19 | `629204`, `805928`, `1016008` |
 | `workers_employees_female_pct` | numeric | `scale` | Workers employees female (%) | 17 | `25.8`, `27.7`, `30.5` |
-| `emp_industry_persons` | numeric | `scale` | Average annual workers and employees in industry (persons) | 19 | `263172`, `354748`, `401659` |
-| `emp_construction_persons` | numeric | `scale` | Employment construction persons | 19 | `64736`, `76356`, `106406` |
-| `emp_agriculture_persons` | numeric | `scale` | Average annual workers and employees in agriculture (persons) | 19 | `29985`, `46601`, `62853` |
-| `emp_transport_persons` | numeric | `scale` | Employment transport persons | 19 | `41425`, `40794`, `69143` |
-| `emp_trade_persons` | numeric | `scale` | Employment trade persons | 19 | `60400`, `84046`, `109426` |
-| `emp_science_persons` | numeric | `scale` | Employment science persons | 23 | `1551`, `5945`, `9615` |
-| `emp_education_persons` | numeric | `scale` | Employment education persons | 19 | `54161`, `65545`, `82770` |
-| `emp_health_persons` | numeric | `scale` | Employment health persons | 19 | `15620`, `21179`, `30878` |
-| `emp_admin_persons` | numeric | `scale` | Employment admin persons | 19 | `57756`, `62127`, `62885` |
-| `emp_other_persons` | numeric | `scale` | Employment other persons | 19 | `40398`, `54532`, `84043` |
-| `avg_annual_wage_total_leva` | numeric | `scale` | Average annual nominal wage of workers & employees (leva) (leva/year) | 11 | `485`, `547.0`, `646` |
-| `wage_industry_leva` | numeric | `scale` | Average annual nominal wage in industry (leva) (leva/year) | 13 | `457`, `540.7`, `663` |
-| `wage_construction_leva` | numeric | `scale` | Wage construction (leva) | 13 | `640`, `629.2`, `812` |
-| `wage_agriculture_leva` | numeric | `scale` | Average annual nominal wage in agriculture (leva) (leva/year) | 13 | `383`, `419.4`, `472` |
-| `wage_transport_leva` | numeric | `scale` | Wage transport (leva) | 13 | `641`, `672.0`, `730` |
-| `wage_trade_leva` | numeric | `scale` | Wage trade (leva) | 13 | `436`, `498.6`, `598` |
-| `wage_education_leva` | numeric | `scale` | Wage education (leva) | 13 | `478`, `583.3`, `600` |
-| `wage_health_leva` | numeric | `scale` | Wage health (leva) | 13 | `401`, `468.4`, `573` |
-| `wage_admin_leva` | numeric | `scale` | Wage admin (leva) | 13 | `465`, `565.4`, `613` |
+| `emp_industry_persons` | numeric | `scale` | Average annual workers and employees in industry (persons) | 20 | `263172`, `359089`, `401659` |
+| `emp_construction_persons` | numeric | `scale` | Employment construction persons | 20 | `64736`, `64160`, `106406` |
+| `emp_agriculture_persons` | numeric | `scale` | Average annual workers and employees in agriculture (persons) | 20 | `29985`, `37118`, `62853` |
+| `emp_transport_persons` | numeric | `scale` | Employment transport persons | 20 | `41425`, `54565`, `69143` |
+| `emp_trade_persons` | numeric | `scale` | Employment trade persons | 20 | `60400`, `85358`, `109426` |
+| `emp_science_persons` | numeric | `scale` | Employment science persons | 20 | `1551`, `2383`, `5945` |
+| `emp_education_persons` | numeric | `scale` | Employment education persons | 20 | `54161`, `63535`, `82770` |
+| `emp_health_persons` | numeric | `scale` | Employment health persons | 20 | `15620`, `21179`, `30878` |
+| `emp_admin_persons` | numeric | `scale` | Employment admin persons | 20 | `57756`, `59710`, `62885` |
+| `emp_other_persons` | numeric | `scale` | Employment other persons | 20 | `40398`, `58831`, `84043` |
+| `avg_annual_wage_total_leva` | numeric | `scale` | Average annual nominal wage of workers & employees (leva) (leva/year) | 11 | `485`, `547`, `646` |
+| `wage_industry_leva` | numeric | `scale` | Average annual nominal wage in industry (leva) (leva/year) | 14 | `457`, `542`, `663` |
+| `wage_construction_leva` | numeric | `scale` | Wage construction (leva) | 14 | `640`, `639`, `812` |
+| `wage_agriculture_leva` | numeric | `scale` | Average annual nominal wage in agriculture (leva) (leva/year) | 14 | `383`, `424`, `472` |
+| `wage_transport_leva` | numeric | `scale` | Wage transport (leva) | 14 | `641`, `632`, `730` |
+| `wage_trade_leva` | numeric | `scale` | Wage trade (leva) | 14 | `436`, `502`, `598` |
+| `wage_education_leva` | numeric | `scale` | Wage education (leva) | 14 | `478`, `580`, `600` |
+| `wage_health_leva` | numeric | `scale` | Wage health (leva) | 14 | `401`, `468`, `573` |
+| `wage_admin_leva` | numeric | `scale` | Wage admin (leva) | 14 | `465`, `548`, `613` |
 | `real_wage_idx_1952` | numeric | `scale` | Official real wage index (1952=100) | 34 | `100`, `112`, `132` |
 | `real_wage_idx_1960` | numeric | `scale` | Real wage index 1960 | 34 | `100.0`, `110.4`, `142.6` |
 | `real_wage_idx_1980` | numeric | `scale` | Real wage index 1980 | 32 | `100.0`, `106.8`, `110.2` |
@@ -520,23 +520,23 @@
 | `female_emp_total_n` | numeric | `scale` | Female employment total (count) | 14 | `237172`, `329238`, `437268` |
 | `female_emp_total_pct` | numeric | `scale` | Female share of workers and employees (%) | 7 | `27.4`, `25.8`, `27.7` |
 | `female_emp_industry_n` | numeric | `scale` | Female employment industry (count) | 19 | `199336`, `290208`, `378306` |
-| `female_emp_industry_pct` | numeric | `scale` | Female share of industrial workers and employees (%) | 11 | `27.8`, `30.3`, `32.8` |
+| `female_emp_industry_pct` | numeric | `scale` | Female share of industrial workers and employees (%) | 12 | `27.8`, `30.3`, `32.8` |
 | `female_emp_construction_n` | numeric | `scale` | Female employment construction (count) | 19 | `6607`, `13602`, `27547` |
-| `female_emp_construction_pct` | numeric | `scale` | Female employment construction (%) | 11 | `4.2`, `4.5`, `6.1` |
+| `female_emp_construction_pct` | numeric | `scale` | Female employment construction (%) | 12 | `4.2`, `4.5`, `6.1` |
 | `female_emp_agriculture_n` | numeric | `scale` | Female employment agriculture (count) | 19 | `26803`, `66017`, `144220` |
-| `female_emp_agriculture_pct` | numeric | `scale` | Female employment agriculture (%) | 11 | `23.2`, `18.9`, `19.7` |
+| `female_emp_agriculture_pct` | numeric | `scale` | Female employment agriculture (%) | 12 | `23.2`, `18.9`, `19.7` |
 | `female_emp_transport_n` | numeric | `scale` | Female employment transport (count) | 19 | `7901`, `10873`, `19563` |
-| `female_emp_transport_pct` | numeric | `scale` | Female employment transport (%) | 11 | `13.8`, `9.7`, `6.9` |
+| `female_emp_transport_pct` | numeric | `scale` | Female employment transport (%) | 12 | `13.8`, `9.7`, `6.9` |
 | `female_emp_trade_n` | numeric | `scale` | Female employment trade (count) | 19 | `44423`, `61918`, `97881` |
-| `female_emp_trade_pct` | numeric | `scale` | Female employment trade (%) | 11 | `23.0`, `33.8`, `33.9` |
+| `female_emp_trade_pct` | numeric | `scale` | Female employment trade (%) | 12 | `23.0`, `33.8`, `33.9` |
 | `female_emp_education_culture_n` | numeric | `scale` | Female employment education culture (count) | 19 | `66251`, `79390`, `112748` |
-| `female_emp_education_culture_pct` | numeric | `scale` | Female employment education culture (%) | 20 | `51.6`, `54.3`, `56.8` |
+| `female_emp_education_culture_pct` | numeric | `scale` | Female employment education culture (%) | 21 | `51.6`, `54.3`, `56.8` |
 | `female_emp_education_only_pct` | numeric | `scale` | Female employment education only (%) | 32 | `68.9`, `72.0`, `74.5` |
 | `female_emp_culture_only_pct` | numeric | `scale` | Female employment culture only (%) | 32 | `47.0`, `53.2`, `56.6` |
 | `female_emp_health_social_n` | numeric | `scale` | Female employment health social (count) | 19 | `32972`, `41837`, `61587` |
-| `female_emp_health_social_pct` | numeric | `scale` | Female employment health social (%) | 11 | `57.9`, `60.6`, `61.2` |
+| `female_emp_health_social_pct` | numeric | `scale` | Female employment health social (%) | 12 | `57.9`, `60.6`, `61.2` |
 | `female_emp_admin_n` | numeric | `scale` | Female employment admin (count) | 19 | `14879`, `13407`, `13395` |
-| `female_emp_admin_pct` | numeric | `scale` | Female employment admin (%) | 11 | `24.5`, `26.2`, `25.6` |
+| `female_emp_admin_pct` | numeric | `scale` | Female employment admin (%) | 12 | `24.5`, `26.2`, `25.6` |
 | `total_pensions_ths` | integer | `scale` | Total pensions paid at year-end (thousands) (thousand pensions) | 0 | `763`, `779`, `795` |
 | `work_service_old_age_disability_pensions_ths` | integer | `scale` | Work service old age disability pensions (thousands) | 0 | `85`, `91`, `99` |
 | `old_age_only_pensions_ths` | numeric | `scale` | Old age only pensions (thousands) | 34 | `67`, `71`, `76` |
@@ -652,10 +652,10 @@
 | `trade_balance_mln_valuta_leva` | numeric | `scale` | Foreign trade balance: exports minus imports (million valuta leva) | 0 | `4878.415`, `6412.807`, `-2572.547` |
 | `bloc_share_basis` | string | `nominal` | Trade bloc percentage denominator basis (total turnover / exports) | 3 | `total_turnover_pct` |
 | `share_socialist_bloc_pct` | numeric | `scale` | Socialist countries share of foreign trade (%) | 19 | `89.5`, `84.7`, `84.5` |
-| `share_cmea_pct` | numeric | `scale` | CMEA (COMECON) share of foreign trade (%) | 13 | `81.9`, `81.0`, `74.9` |
+| `share_cmea_pct` | numeric | `scale` | CMEA (COMECON) share of foreign trade (%) | 12 | `87.3`, `81.9`, `81.0` |
 | `share_ussr_pct` | numeric | `scale` | USSR share of foreign trade (%) | 10 | `0.6`, `90.1`, `74.6` |
-| `share_developed_capitalist_pct` | numeric | `scale` | Developed capitalist (OECD/West) share of foreign trade (%) | 23 | `12.2`, `13.2`, `19.1` |
-| `share_developing_countries_pct` | numeric | `scale` | Developing countries share of foreign trade (%) | 23 | `3.1`, `2.9`, `4.1` |
+| `share_developed_capitalist_pct` | numeric | `scale` | Developed capitalist (OECD/West) share of foreign trade (%) | 22 | `8.8`, `12.2`, `13.2` |
+| `share_developing_countries_pct` | numeric | `scale` | Developing countries share of foreign trade (%) | 22 | `1.7`, `3.1`, `2.9` |
 | `share_eec_pct` | numeric | `scale` | Share eec (%) | 23 | `11.8`, `12.3`, `10.2` |
 | `share_other_non_cmea_eec_pct` | numeric | `scale` | Share other non cmea eec (%) | 23 | `12.0`, `13.8`, `13.0` |
 | `exports_ussr_mln_lv` | numeric | `scale` | Exports ussr (millions) (leva) | 10 | `112.006`, `11625.766`, `9865.249` |

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Quick Python loader for DOI #3: Statistical Archive of the People's Republic of Bulgaria (1943-1991)."""
+"""Quick Python loader for DOI #3: Statistical Dataset Collection of the People's Republic of Bulgaria (1943-1991)."""
 
 import glob
 import os
