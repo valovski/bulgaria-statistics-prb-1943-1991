@@ -1,6 +1,6 @@
 # Statistical Archive of the People's Republic of Bulgaria (1943–1991)
 
-> **Release Candidate (`v0.9.0-rc1`):** All 28 primary CSV tables were visually transcribed (0% raw OCR for numbers) from 80 official NSI Digital Library volumes and passed **`2,407` deterministic checks (`verify_all.py`, `0` errors)** plus automated cross-artifact integrity checks (`audit_integrity.py`, `0` errors). Documentation is currently AI-drafted and undergoing the curator's stratified blind visual audit (`n = 300`, `seed = 2026`) and full manual rewrite ahead of the frozen `v1.0.0` release.
+> **ALPHA PRE-RELEASE NOTICE (`v0.9.0-alpha` — AI-ASSISTED / UNAUDITED):** All `28` primary CSV tables were visually transcribed (**0% raw OCR for numeric cells**) from `80` official NSI Digital Library volumes via an AI-assisted multimodal vision workflow (December 2026) and passed **`2,407` deterministic checks (`verify_all.py`, `0` errors)** plus **`1,854` cross-artifact integrity checks (`audit_integrity.py`, `0` errors)**, alongside an exhaustive visual audit of all chapter methodological notes, standalone prefaces (`Цени`, `Здравеопазване`, censuses, housing, crime, okruzi, sociology), and every table/cell-level footnote across all **`583/583` unique cited PDF pages**. However, **prose documentation is AI-drafted and the curator's independent stratified blind visual audit (`n = 300`, `seed = 2026`, exact Clopper–Pearson 95% CI) and manual line-by-line review/rewrite have NOT yet been completed.** Published transparently as `v0.9.0-alpha` — do **not** cite as a peer-reviewed or manually audited `v1.0.0` release.
 
 **Curator:** Vladimir Valovski, Sofia University "St. Kliment Ohridski" ([ORCID: 0009-0000-6215-0707](https://orcid.org/0009-0000-6215-0707))
 **License:** [CC BY 4.0](LICENSE) (applies strictly to curated structured datasets, code, and documentation; zero third-party NSI scans redistributed)
@@ -43,7 +43,7 @@ To preserve strict institutional and methodological separation across political-
 - `households_01_budgets_social_groups_1965_1990.csv` (`942 × 13`) — household income & expenditure budgets by social group (workers, employees, collective farmers; incl. 1991 price-liberalization shock)
 - `housing_01_dwellings_utilities_censuses_1956_1985.csv` (`438 × 15`) — 4 housing censuses (`1956–1985`): construction materials, periods, rooms, water/sewer/bath/heating, state vs. private ownership, m²/capita
 - `living_standards_02_wage_income_inequality_1989.csv` (`223 × 13`) — late-socialist wage and household-income bracket distributions (`1989`)
-- `sociology_01_town_and_village_1986.csv` (`625 × 12`) — landmark *Градът и селото – 86* survey (`N = 10,381`): class structure, 1962/1968/1986 religiosity & denominations, BKP social composition, informal plot/canning economy, media & internal migration
+- `sociology_01_town_and_village_1986.csv` (`625 × 12`) — national *Градът и селото – 86* sociological survey (`N = 10,381`): class structure, 1962/1968/1986 religiosity & denominations, BKP social composition, informal plot/canning economy, media & internal migration
 
 ### Layer 03 — Regions (`datasets/03_regions/`)
 - `region_crosswalk_1946_1991.csv` (`28 × 16`) — boundary harmonization from 13 Okruzi (`1949–1958`) → 28 Okruzi (`1959–1987`) → 9 Oblasti (`1987–1999`), documenting exact 1-to-1 nesting vs. 2 minor 1987 splits
