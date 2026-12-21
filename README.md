@@ -11,7 +11,7 @@
 ## Companion Archives (1880–1991 Bulgarian Statistical Series)
 To preserve strict institutional and methodological separation across political-economic regimes (avoiding silent splicing of Kingdom gold/paper leva into socialist leva or MPS Net Material Product into SNA GDP), the 111-year archive is distributed as three companion repositories:
 1. **DOI #1 (`1880–1942`):** Kingdom of Bulgaria Statistical Yearbooks (`valovski/bulgaria-statistics-1880-1942`, Zenodo Concept DOI `10.5281/zenodo.24783494`)
-2. **DOI #2 (`1880–1944`):** Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (`valovski/bulgaria-statistics-monographs-1880-1944`)
+2. **DOI #2 (`1880–1944`):** Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (`valovski/bulgaria-statistics-censuses-surveys-1880-1944`)
 3. **DOI #3 (`1943–1991`, this repository):** Statistical Archive of the People's Republic of Bulgaria (`valovski/bulgaria-statistics-prb-1943-1991`)
 
 ---

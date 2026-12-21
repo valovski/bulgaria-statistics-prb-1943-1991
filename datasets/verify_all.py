@@ -301,7 +301,7 @@ quirk("L02.17 Households 01: NSI010004302 p.31 Table 27 has printed header typo 
 # 18. housing_01
 hs1 = load_csv("02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv")
 assert_true(len(hs1) == 438, f"housing_01 expected 438 rows, got {len(hs1)}")
-quirk("L02.18 Housing 01: NSI010001878 p.5 1945-52 urban massive printed +4 vs Table I.1; SG 1967 p.377 misprint '86,411,283' verified as '8,641,283' in primary 1965 monograph NSI010002296 p.253")
+quirk("L02.18 Housing 01: NSI010001878 p.5 1945-52 urban massive printed +4 vs Table I.1; SG 1967 p.377 misprint '86,411,283' verified as '8,641,283' in primary 1965 census volume NSI010002296 p.253")
 
 # 19. living_standards_02
 ls2 = load_csv("02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv")
