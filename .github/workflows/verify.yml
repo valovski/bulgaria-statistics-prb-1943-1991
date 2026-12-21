@@ -9,7 +9,7 @@ on:
 
 jobs:
   verify:
-    name: Deterministic Verification (2,163 checks) & FAIR Integrity
+    name: Deterministic Verification (2,407 checks) & FAIR Integrity
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -32,7 +32,7 @@ jobs:
           import csv, glob, json, os
           with open("datapackage.json", encoding="utf-8") as f:
               dp = json.load(f)
-          assert len(dp["resources"]) == 26, f"Expected 26 resources, got {len(dp['resources'])}"
+          assert len(dp["resources"]) == 28, f"Expected 28 resources, got {len(dp['resources'])}"
           for res in dp["resources"]:
               path = res["path"]
               assert os.path.exists(path), f"Missing CSV: {path}"
@@ -42,11 +42,11 @@ jobs:
                   nrows = sum(1 for _ in reader)
               assert header == [fld["name"] for fld in res["schema"]["fields"]], f"{path}: header mismatch"
               assert nrows == res["rows"], f"{path}: row count mismatch"
-          assert len(glob.glob("datasets/0*/spss/*.sav")) == 26
+          assert len(glob.glob("datasets/0*/spss/*.sav")) == 28
           assert len(glob.glob("datasets/0*/*.xlsx")) == 4
           assert os.path.exists("catalog.csv")
           assert os.path.exists("МЕТОДОЛОГИЯ.md")
-          print("[OK] All 26 CSV schemas, 26 SPSS .sav, 4 Excel workbooks & catalog verified!")
+          print("[OK] All 28 CSV schemas, 28 SPSS .sav, 4 Excel workbooks & catalog verified!")
           EOF
 
       - name: Run permanent hostile-reviewer integrity audit
