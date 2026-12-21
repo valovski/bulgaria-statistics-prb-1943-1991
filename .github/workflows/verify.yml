@@ -9,7 +9,7 @@ on:
 
 jobs:
   verify:
-    name: Deterministic Verification (2,407 checks) & FAIR Integrity
+    name: Deterministic Verification (2,408 checks) & FAIR Integrity
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -51,3 +51,43 @@ jobs:
 
       - name: Run permanent hostile-reviewer integrity audit
         run: python datasets/audit_integrity.py
+
+  r-interop:
+    name: R & SPSS (.sav) Interoperability (28 files + load_datasets.R)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install R & haven
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends r-base-core r-cran-haven
+
+      - name: Run load_datasets.R and verify all 28 CSVs & Master Panel
+        run: |
+          Rscript -e '
+            source("load_datasets.R")
+            tbls <- list_tables()
+            stopifnot(nrow(tbls) == 28)
+            for (t in tbls$table) {
+              df <- load_table(t)
+              stopifnot(nrow(df) > 0, ncol(df) > 0)
+            }
+            mp <- load_master_panel()
+            stopifnot(nrow(mp) == 49, ncol(mp) > 50)
+            cat("[OK] load_datasets.R loaded all 28 CSVs + PRB Master Panel!\n")
+          '
+
+      - name: Verify haven::read_sav() loads all 28 SPSS .sav files cleanly
+        run: |
+          Rscript -e '
+            library(haven)
+            savs <- sort(Sys.glob("datasets/0*/spss/*.sav"))
+            stopifnot(length(savs) == 28)
+            for (f in savs) {
+              df <- read_sav(f)
+              stopifnot(nrow(df) > 0, ncol(df) > 0)
+            }
+            cat("[OK] haven::read_sav() cleanly loaded all", length(savs), "SPSS .sav files!\n")
+          '
