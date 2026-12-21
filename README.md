@@ -1,5 +1,7 @@
 # Statistical Dataset Collection of the People's Republic of Bulgaria (1943–1991)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25501525.svg)](https://doi.org/10.5281/zenodo.25501525) [![Verify Datasets](https://github.com/valovski/bulgaria-statistics-prb-1943-1991/actions/workflows/verify.yml/badge.svg)](https://github.com/valovski/bulgaria-statistics-prb-1943-1991/actions/workflows/verify.yml) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+
 > **ALPHA PRE-RELEASE NOTICE (`v0.9.0-alpha` — AI-ASSISTED / UNAUDITED):** All `28` primary CSV tables were visually transcribed (**0% raw OCR for numeric cells**) from `83` official NSI Digital Library volumes via an AI-assisted multimodal vision workflow (December 2026) and passed **`2,408` deterministic checks (`verify_all.py`, `0` errors)** plus **`1,854` cross-artifact integrity checks (`audit_integrity.py`, `0` errors)**, alongside an exhaustive visual audit of all chapter methodological notes, standalone prefaces (`Цени`, `Здравеопазване`, censuses, housing, crime, okruzi, sociology), and every table/cell-level footnote across all **`583/583` unique cited PDF pages**. However, **prose documentation is AI-drafted and the curator's independent stratified blind visual audit (`n = 300`, `seed = 2026`, exact Clopper–Pearson 95% CI) and manual line-by-line review/rewrite have NOT yet been completed.** Published transparently as **`v0.9.0-alpha`**: researchers using this pre-release should cite the exact version (`v0.9.0-alpha`) and cross-check critical values against the cited primary NSI pages ahead of the frozen, manually audited `v1.0.0` release.
 
 **Curator:** Vladimir Valovski, Sofia University "St. Kliment Ohridski" ([ORCID: 0009-0000-6215-0707](https://orcid.org/0009-0000-6215-0707))
@@ -11,8 +13,8 @@
 ## Companion Collections (1880–1991 Bulgarian Statistical Series)
 To preserve strict institutional and methodological separation across political-economic regimes (avoiding silent splicing of Kingdom gold/paper leva into socialist leva or MPS Net Material Product into SNA GDP), the 111-year statistical collection is distributed as three companion repositories:
 1. **DOI #1 (`1880–1942`):** Kingdom of Bulgaria Statistical Yearbooks (`valovski/bulgaria-statistics-1880-1942`, Zenodo Concept DOI `10.5281/zenodo.24783494`)
-2. **DOI #2 (`1880–1944`):** Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (`valovski/bulgaria-statistics-censuses-surveys-1880-1944`)
-3. **DOI #3 (`1943–1991`, this repository):** Statistical Dataset Collection of the People's Republic of Bulgaria (`valovski/bulgaria-statistics-prb-1943-1991`)
+2. **DOI #2 (`1880–1944`):** Censuses, Special Surveys, and Thematic Statistical Publications of the Kingdom of Bulgaria (`valovski/bulgaria-statistics-censuses-surveys-1880-1944`, DOI [`10.5281/zenodo.25501203`](https://doi.org/10.5281/zenodo.25501203))
+3. **DOI #3 (`1943–1991`, this repository):** Statistical Dataset Collection of the People's Republic of Bulgaria (`valovski/bulgaria-statistics-prb-1943-1991`, DOI [`10.5281/zenodo.25501525`](https://doi.org/10.5281/zenodo.25501525))
 
 ---
 
