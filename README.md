@@ -1,10 +1,10 @@
 # Statistical Archive of the People's Republic of Bulgaria (1943–1991)
 
-> **Release Candidate (`v0.9.0-rc1`):** All 26 primary CSV tables were visually transcribed (0% raw OCR for numbers) from 63 official NSI Digital Library volumes and passed **`2,163` deterministic checks (`verify_all.py`, `0` errors)** plus automated cross-artifact integrity checks (`audit_integrity.py`, `0` errors). Documentation is currently AI-drafted and undergoing the curator's stratified blind visual audit (`n = 300`, `seed = 2026`) and full manual rewrite ahead of the frozen `v1.0.0` release.
+> **Release Candidate (`v0.9.0-rc1`):** All 28 primary CSV tables were visually transcribed (0% raw OCR for numbers) from 80 official NSI Digital Library volumes and passed **`2,407` deterministic checks (`verify_all.py`, `0` errors)** plus automated cross-artifact integrity checks (`audit_integrity.py`, `0` errors). Documentation is currently AI-drafted and undergoing the curator's stratified blind visual audit (`n = 300`, `seed = 2026`) and full manual rewrite ahead of the frozen `v1.0.0` release.
 
 **Curator:** Vladimir Valovski, Sofia University "St. Kliment Ohridski" ([ORCID: 0009-0000-6215-0707](https://orcid.org/0009-0000-6215-0707))
 **License:** [CC BY 4.0](LICENSE) (applies strictly to curated structured datasets, code, and documentation; zero third-party NSI scans redistributed)
-**Primary Source Archive:** National Statistical Institute of Bulgaria Digital Library ([statlib.nsi.bg](https://statlib.nsi.bg/bg)) — see [`catalog.csv`](catalog.csv) (`63` volumes)
+**Primary Source Archive:** National Statistical Institute of Bulgaria Digital Library ([statlib.nsi.bg](https://statlib.nsi.bg/bg)) — see [`catalog.csv`](catalog.csv) (`80` volumes)
 
 ---
 
@@ -19,11 +19,12 @@ To preserve strict institutional and methodological separation across political-
 ## Repository Structure (Organized by Unit of Analysis)
 
 ### Layer 01 — National Time Series (`datasets/01_national_time_series/`)
-- **Master Panel:** [`prb_master_panel_1943_1991.csv`](datasets/01_national_time_series/prb_master_panel_1943_1991.csv) (`49 years × 117 columns`, 1:1 provenance in [`datasets/master_panel_provenance.csv`](datasets/master_panel_provenance.csv))
-- **14 Primary Annual Tables (`tables/`):**
+- **Master Panel:** [`prb_master_panel_1943_1991.csv`](datasets/01_national_time_series/prb_master_panel_1943_1991.csv) (`49 years × 127 columns`, 1:1 provenance in [`datasets/master_panel_provenance.csv`](datasets/master_panel_provenance.csv))
+- **16 Primary Annual Tables (`tables/`):**
   - `demography_01_population_vital_1943_1991.csv` (`49 × 24`) — population, urban/rural, vital events & rates
   - `demography_02_life_expectancy_fertility_1946_1991.csv` (`65 × 34`) — all 10 postwar life tables (`e0..e60, q0`), annual TFR/NRR, urban/rural ASFR
   - `macro_01_nmp_gdp_accumulation_1948_1991.csv` (`44 × 24`) — GSP, NMP, sectoral shares, consumption/accumulation, and 1980–1991 SNA GDP bridge
+  - `economy_01_prices_retail_trade_1952_1991.csv` (`40 × 18`) — retail trade turnover & volume indices, state RPI, cooperative farmers' market price index, and 1990–1991 CPI liberalization shock
   - `industry_01_output_energy_physical_1944_1991.csv` (`40 × 19`) — industrial output indices, Group A/B shares, electricity, coal, steel, cement, textiles, food
   - `agriculture_01_collectivization_yields_1944_1991.csv` (`39 × 24`) — TKZS collectivization, socialist vs. personal plots, crops, yields, livestock, tractors
   - `trade_01_foreign_trade_cmea_west_1944_1991.csv` (`39 × 21`) — valuta-leva turnover/balance & CMEA/USSR/OECD bloc shares (incl. 1944→1945 USSR pivot `0.6% → 90.1%`)
@@ -32,6 +33,7 @@ To preserve strict institutional and methodological separation across political-
   - `living_standards_01_consumption_durables_savings_1952_1991.csv` (`40 × 25`) — real income index, per-capita food/goods, TV/fridge/washer/car saturation, DSK savings
   - `education_01_schools_universities_1944_1991.csv` (`47 × 26`) — kindergartens, general, vocational, technicums, semi-higher & university institutions/students/graduates
   - `health_01_hospitals_doctors_morbidity_1944_1991.csv` (`47 × 25`) — hospitals, beds, physicians, dentists, nurses, creches & 6 infectious diseases
+  - `health_02_causes_of_death_1960_1991.csv` (`32 × 21`) — national causes of death (cardiovascular, cancer, respiratory, digestive, infectious/TB, external & suicides) across ICD-5/7/8/9 revisions
   - `culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv` (`45 × 24`) — theaters, cinemas, chitalishta, libraries, books, press, museums, radio & TV
   - `justice_01_crime_convictions_juveniles_1944_1991.csv` (`48 × 33`) — unbroken annual convictions, political offenses ("crimes against the Republic"), juveniles, recidivists, socialist vs. personal theft, prison & death sentences
   - `politics_01_elections_bkp_mass_orgs_1945_1991.csv` (`323 × 13`) — 1945/1946 legislative elections, 1956–1964 People's Councils & 16 political/mass organizations, 1986/1988 party/sex/class composition
@@ -56,12 +58,17 @@ To preserve strict institutional and methodological separation across political-
 ---
 
 ## Formats, Loaders & Verification
-- **Formats:** `26` UTF-8 CSVs + `26` SPSS `.sav` files (`datasets/<layer>/spss/`, full DDI variable labels & measures) + `4` Excel `.xlsx` workbooks (`datasets/<layer>/*.xlsx`) + Frictionless [`datapackage.json`](datapackage.json).
+- **Formats:** `28` UTF-8 CSVs + `28` SPSS `.sav` files (`datasets/<layer>/spss/`, full DDI variable labels & measures) + `4` Excel `.xlsx` workbooks (`datasets/<layer>/*.xlsx`) + Frictionless [`datapackage.json`](datapackage.json).
 - **Quick Loaders:** [`load_datasets.py`](load_datasets.py) (Python) and [`load_datasets.R`](load_datasets.R) (R).
-- **Documentation:** [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) (1:1 dictionary for all 26 tables), [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md), [`МЕТОДОЛОГИЯ.md`](МЕТОДОЛОГИЯ.md), [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md), [`datasets/audit/README.md`](datasets/audit/README.md).
+- **Documentation:** [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) (1:1 dictionary for all 28 tables), [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md), [`МЕТОДОЛОГИЯ.md`](МЕТОДОЛОГИЯ.md), [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md), [`datasets/audit/README.md`](datasets/audit/README.md).
 - **Reproducible Verification:**
   ```bash
   python datasets/verify_all.py
   python datasets/audit_integrity.py
   python datasets/audit/sample_blind_audit.py
   ```
+
+---
+
+### Cross-DOI Companion Guide (`1880–1991`)
+See [`CROSS_DOI_GUIDE.md`](CROSS_DOI_GUIDE.md) for the domain-by-domain table mapping across all three companion repositories (`DOI #1` Yearbooks `1880–1942`, `DOI #2` Monographs `1880–1944`, and `DOI #3` PRB `1943–1991`) and key regime/currency/boundary bridging rules.

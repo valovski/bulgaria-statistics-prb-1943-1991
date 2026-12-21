@@ -18,7 +18,7 @@
       "path": "https://orcid.org/0009-0000-6215-0707"
     }
   ],
-  "total_resources": 26,
+  "total_resources": 28,
   "resources": [
     {
       "name": "prb_master_panel_1943_1991",
@@ -538,6 +538,56 @@
             "name": "creches_places_n",
             "type": "number",
             "description": "Total creche (nursery) places"
+          },
+          {
+            "name": "deaths_circulatory_cardiovascular",
+            "type": "number",
+            "description": "Deaths from circulatory / cardiovascular diseases (incl. cerebrovascular) (deaths)"
+          },
+          {
+            "name": "deaths_neoplasms_cancer",
+            "type": "number",
+            "description": "Deaths from malignant and benign neoplasms (cancer) (deaths)"
+          },
+          {
+            "name": "deaths_suicides",
+            "type": "number",
+            "description": "Deaths from suicide and self-inflicted injury (deaths)"
+          },
+          {
+            "name": "rate_circulatory_cardiovascular_per100k",
+            "type": "number",
+            "description": "Cardiovascular mortality rate (per 100,000 population) (per 100,000 pop.)"
+          },
+          {
+            "name": "rate_neoplasms_cancer_per100k",
+            "type": "number",
+            "description": "Cancer (neoplasms) mortality rate (per 100,000 population) (per 100,000 pop.)"
+          },
+          {
+            "name": "retail_trade_total_mln_leva",
+            "type": "number",
+            "description": "Total retail trade turnover at current prices (post-1962 leva scale) (million leva)"
+          },
+          {
+            "name": "retail_trade_volume_idx_1952",
+            "type": "number",
+            "description": "Real retail trade volume index (1952=100)"
+          },
+          {
+            "name": "rpi_state_total_idx_1960",
+            "type": "number",
+            "description": "State & cooperative Retail Price Index (1960=100) (index (1960=100))"
+          },
+          {
+            "name": "rpi_prev_yr_pct",
+            "type": "number",
+            "description": "Annual Retail Price Index / CPI vs. previous year (prev. yr = 100) (% of prev. year)"
+          },
+          {
+            "name": "rpi_coop_market_total_idx_1960",
+            "type": "number",
+            "description": "Cooperative farmers' market price index (1960=100)"
           },
           {
             "name": "cinemas_n",
@@ -1196,6 +1246,108 @@
       }
     },
     {
+      "name": "economy_01_prices_retail_trade_1952_1991",
+      "path": "datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv",
+      "title": "PRB Prices & Retail Trade: Turnover, State RPI, Farmers' Market Prices & 1991 CPI Shock (1952-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 40,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "flag_currency_regime",
+            "type": "integer",
+            "description": "1=Pre-May 1952 lev (1943-1951), 2=1952-1961 reform lev, 3=Post-Jan 1962 10:1 redenominated lev (1962-1991); NSI retrospective series are generally scaled to post-1962 leva (code (1/2/3))"
+          },
+          {
+            "name": "retail_trade_total_mln_leva",
+            "type": "number",
+            "description": "Total retail trade turnover at current prices (post-1962 leva scale) (million leva)"
+          },
+          {
+            "name": "retail_trade_food_mln_leva",
+            "type": "number",
+            "description": "Retail trade food (millions) (leva)"
+          },
+          {
+            "name": "retail_trade_nonfood_mln_leva",
+            "type": "number",
+            "description": "Retail trade nonfood (millions) (leva)"
+          },
+          {
+            "name": "retail_trade_volume_idx_1952",
+            "type": "number",
+            "description": "Real retail trade volume index (1952=100)"
+          },
+          {
+            "name": "retail_trade_volume_idx_1980",
+            "type": "number",
+            "description": "Retail trade volume index 1980"
+          },
+          {
+            "name": "retail_trade_volume_idx_1985",
+            "type": "number",
+            "description": "Retail trade volume index 1985"
+          },
+          {
+            "name": "rpi_state_total_idx_1952",
+            "type": "number",
+            "description": "Rpi state total index 1952"
+          },
+          {
+            "name": "rpi_state_food_idx_1952",
+            "type": "number",
+            "description": "Rpi state food index 1952"
+          },
+          {
+            "name": "rpi_state_nonfood_idx_1952",
+            "type": "number",
+            "description": "Rpi state nonfood index 1952"
+          },
+          {
+            "name": "rpi_state_total_idx_1960",
+            "type": "number",
+            "description": "State & cooperative Retail Price Index (1960=100) (index (1960=100))"
+          },
+          {
+            "name": "rpi_state_total_idx_1980",
+            "type": "number",
+            "description": "Rpi state total index 1980"
+          },
+          {
+            "name": "rpi_prev_yr_pct",
+            "type": "number",
+            "description": "Annual Retail Price Index / CPI vs. previous year (prev. yr = 100) (% of prev. year)"
+          },
+          {
+            "name": "rpi_coop_market_total_idx_1960",
+            "type": "number",
+            "description": "Cooperative farmers' market price index (1960=100)"
+          },
+          {
+            "name": "rpi_coop_market_prev_yr_pct",
+            "type": "number",
+            "description": "Rpi coop market prev yr (%)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
       "name": "education_01_schools_universities_1944_1991",
       "path": "datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv",
       "title": "PRB Education: Kindergartens, Schools, Vocational & Higher Education (1944-1991)",
@@ -1460,6 +1612,123 @@
             "name": "viral_hepatitis_cases",
             "type": "number",
             "description": "Viral hepatitis cases (numeric value)"
+          },
+          {
+            "name": "source_ref",
+            "type": "string",
+            "description": "Primary archival source citation (NSI ID, printed page & PDF page)"
+          },
+          {
+            "name": "source_note",
+            "type": "string",
+            "description": "Archival footnote, scope caveat, or documented print quirk"
+          }
+        ]
+      }
+    },
+    {
+      "name": "health_02_causes_of_death_1960_1991",
+      "path": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv",
+      "title": "PRB Causes of Death: Cardiovascular, Cancer, Respiratory, External & Suicides (1960-1991)",
+      "format": "csv",
+      "encoding": "utf-8",
+      "rows": 32,
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year (1943-1991) (calendar year)"
+          },
+          {
+            "name": "icd_revision",
+            "type": "string",
+            "description": "Active WHO International Classification of Diseases revision (ICD-5 / ICD-7 / ICD-8 / ICD-9)"
+          },
+          {
+            "name": "deaths_total",
+            "type": "integer",
+            "description": "Deaths total (numeric value)"
+          },
+          {
+            "name": "deaths_infectious_parasitic",
+            "type": "integer",
+            "description": "Deaths infectious parasitic (numeric value)"
+          },
+          {
+            "name": "deaths_tb",
+            "type": "number",
+            "description": "Deaths tb (numeric value)"
+          },
+          {
+            "name": "deaths_neoplasms_cancer",
+            "type": "integer",
+            "description": "Deaths from malignant and benign neoplasms (cancer) (deaths)"
+          },
+          {
+            "name": "deaths_circulatory_cardiovascular",
+            "type": "integer",
+            "description": "Deaths from circulatory / cardiovascular diseases (incl. cerebrovascular) (deaths)"
+          },
+          {
+            "name": "deaths_respiratory",
+            "type": "integer",
+            "description": "Deaths respiratory (numeric value)"
+          },
+          {
+            "name": "deaths_digestive",
+            "type": "integer",
+            "description": "Deaths digestive (numeric value)"
+          },
+          {
+            "name": "deaths_external_accidents_poisonings",
+            "type": "integer",
+            "description": "Deaths external accidents poisonings (numeric value)"
+          },
+          {
+            "name": "deaths_suicides",
+            "type": "number",
+            "description": "Deaths from suicide and self-inflicted injury (deaths)"
+          },
+          {
+            "name": "deaths_other",
+            "type": "integer",
+            "description": "Deaths other (numeric value)"
+          },
+          {
+            "name": "rate_total_per100k",
+            "type": "number",
+            "description": "Rate total per100k (numeric value)"
+          },
+          {
+            "name": "rate_infectious_parasitic_per100k",
+            "type": "number",
+            "description": "Rate infectious parasitic per100k (numeric value)"
+          },
+          {
+            "name": "rate_neoplasms_cancer_per100k",
+            "type": "number",
+            "description": "Cancer (neoplasms) mortality rate (per 100,000 population) (per 100,000 pop.)"
+          },
+          {
+            "name": "rate_circulatory_cardiovascular_per100k",
+            "type": "number",
+            "description": "Cardiovascular mortality rate (per 100,000 population) (per 100,000 pop.)"
+          },
+          {
+            "name": "rate_respiratory_per100k",
+            "type": "number",
+            "description": "Rate respiratory per100k (numeric value)"
+          },
+          {
+            "name": "rate_digestive_per100k",
+            "type": "number",
+            "description": "Rate digestive per100k (numeric value)"
+          },
+          {
+            "name": "rate_external_accidents_poisonings_per100k",
+            "type": "number",
+            "description": "Rate external accidents poisonings per100k (numeric value)"
           },
           {
             "name": "source_ref",

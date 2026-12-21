@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Permanent Hostile-Reviewer Integrity Gate for DOI #3 (Zero External Dependencies)
-Enforces cross-artifact invariants across all 26 primary CSVs, CODEBOOK.md,
+Enforces cross-artifact invariants across all 28 primary CSVs, CODEBOOK.md,
 R/Python loaders, documentation, UNGEGN 2012 transliteration, and SHA256SUMS.txt.
 """
 
@@ -99,7 +99,7 @@ for cp in primary_csvs:
                     fail(f"Negative count {min(nums)} in {rel}::{col}")
                 else:
                     ok()
-            if cl.endswith(("_share_pct", "_pct")) and not any(k in cl for k in ("growth", "change", "coverage", "index", "ratio", "diff")):
+            if cl.endswith(("_share_pct", "_pct")) and not any(k in cl for k in ("growth", "change", "coverage", "index", "ratio", "diff", "prev_yr")):
                 if min(nums) < -0.01 or max(nums) > 100.5:
                     fail(f"Share % out of [0,100] ({min(nums)}..{max(nums)}) in {rel}::{col}")
                 else:

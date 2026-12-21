@@ -70,7 +70,7 @@ print("=" * 78)
 # ------------------------------------------------------------------------------
 # LAYER 01: NATIONAL TIME SERIES (14 primary tables + Master Panel = 15 CSVs)
 # ------------------------------------------------------------------------------
-print("\n--- Layer 01: National Time Series (14 tables + Master Panel) ---")
+print("\n--- Layer 01: National Time Series (16 tables + Master Panel) ---")
 
 # 1. demography_01
 d1 = load_csv("01_national_time_series/tables/demography_01_population_vital_1943_1991.csv")
@@ -211,15 +211,59 @@ for r in ju1:
 pol1 = load_csv("01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv")
 assert_true(len(pol1) == 323, f"politics_01 expected 323 rows, got {len(pol1)}")
 
-# 15. prb_master_panel_1943_1991.csv & master_panel_provenance.csv
+# 15. health_02_causes_of_death_1960_1991.csv
+he2 = load_csv("01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv")
+assert_true(len(he2) == 32, f"health_02 expected 32 rows (1960-1991), got {len(he2)}")
+he2_by_yr = {}
+for r in he2:
+    yr = int(r["year"])
+    he2_by_yr[yr] = r
+    tot = ival(r, "deaths_total")
+    parts = [ival(r, c) for c in (
+        "deaths_infectious_parasitic", "deaths_neoplasms_cancer",
+        "deaths_circulatory_cardiovascular", "deaths_respiratory",
+        "deaths_digestive", "deaths_external_accidents_poisonings", "deaths_other",
+    )]
+    assert_true(all(x is not None for x in parts) and tot is not None, f"health_02 {yr}: missing core cause count")
+    assert_true(sum(parts) == tot, f"health_02 {yr}: cause sum {sum(parts)} != deaths_total {tot}")
+    tb, inf_ = ival(r, "deaths_tb"), ival(r, "deaths_infectious_parasitic")
+    if tb is not None and inf_ is not None:
+        assert_true(tb <= inf_, f"health_02 {yr}: TB {tb} > infectious {inf_}")
+    suic, ext_ = ival(r, "deaths_suicides"), ival(r, "deaths_external_accidents_poisonings")
+    if suic is not None and ext_ is not None:
+        assert_true(suic <= ext_, f"health_02 {yr}: suicides {suic} > external {ext_}")
+    # Cross-check against demography_01 total deaths
+    d1_deaths = ival(d1_by_yr[yr], "deaths")
+    if d1_deaths is not None and tot != d1_deaths:
+        assert_true(abs(tot - d1_deaths) <= 50, f"health_02 {yr}: deaths_total {tot} diverges from demography_01 {d1_deaths}")
+        quirk(f"L01.15 Health 02 {yr}: causes-of-death total ({tot}) vs demography_01 retrospective total ({d1_deaths}) diff={tot - d1_deaths:+d}")
+    elif d1_deaths is not None:
+        assert_true(tot == d1_deaths, f"health_02 {yr}: exact parity")
+
+# 16. economy_01_prices_retail_trade_1952_1991.csv
+ec1 = load_csv("01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv")
+assert_true(len(ec1) == 40, f"economy_01 expected 40 rows (1952-1991), got {len(ec1)}")
+ec1_by_yr = {}
+for r in ec1:
+    yr = int(r["year"])
+    ec1_by_yr[yr] = r
+    tot, fd, nfd = num(r, "retail_trade_total_mln_leva"), num(r, "retail_trade_food_mln_leva"), num(r, "retail_trade_nonfood_mln_leva")
+    if None not in (tot, fd, nfd):
+        assert_true(abs((fd + nfd) - tot) <= 0.15, f"economy_01 {yr}: food+nonfood {fd+nfd:.2f} != total {tot:.2f}")
+
+# 17. prb_master_panel_1943_1991.csv & master_panel_provenance.csv
 mp = load_csv("01_national_time_series/prb_master_panel_1943_1991.csv")
 prov = load_csv("master_panel_provenance.csv")
 assert_true(len(mp) == 49, f"master_panel expected 49 rows, got {len(mp)}")
-assert_true(len(mp[0]) == len(prov) == 117, f"master_panel/provenance col count mismatch ({len(mp[0])} vs {len(prov)})")
-# Exact cross-check Master Panel vs demography_01 across all 49 years
+assert_true(len(mp[0]) == len(prov) == 127, f"master_panel/provenance col count mismatch ({len(mp[0])} vs {len(prov)})")
+# Exact cross-check Master Panel vs demography_01, health_02, economy_01
 for r in mp:
     yr = int(r["year"])
     assert_true(r["pop_end_total"] == d1_by_yr[yr]["pop_end_total"], f"master_panel {yr} pop_end_total != demography_01")
+    if yr in he2_by_yr:
+        assert_true(r["deaths_circulatory_cardiovascular"] == he2_by_yr[yr]["deaths_circulatory_cardiovascular"], f"master_panel {yr} cardio != health_02")
+    if yr in ec1_by_yr:
+        assert_true(r["retail_trade_total_mln_leva"] == ec1_by_yr[yr]["retail_trade_total_mln_leva"], f"master_panel {yr} retail != economy_01")
 
 # ------------------------------------------------------------------------------
 # LAYER 02: CENSUSES & SURVEYS (5 tables)

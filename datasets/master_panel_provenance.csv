@@ -101,6 +101,16 @@ physicians_n,01_national_time_series/tables/health_01_hospitals_doctors_morbidit
 dentists_n,01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv,dentists_n,dentists,44,1944,1991,Total practicing dentists
 pop_per_physician,01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv,pop_per_physician,persons/physician,42,1944,1990,Inhabitants per physician
 creches_places_n,01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv,creches_places_n,places,38,1948,1991,Total creche (nursery) places
+deaths_circulatory_cardiovascular,01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv,deaths_circulatory_cardiovascular,deaths,32,1960,1991,Deaths from circulatory / cardiovascular diseases (incl. cerebrovascular)
+deaths_neoplasms_cancer,01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv,deaths_neoplasms_cancer,deaths,32,1960,1991,Deaths from malignant and benign neoplasms (cancer)
+deaths_suicides,01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv,deaths_suicides,deaths,15,1960,1974,Deaths from suicide and self-inflicted injury
+rate_circulatory_cardiovascular_per100k,01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv,rate_circulatory_cardiovascular_per100k,"per 100,000 pop.",19,1973,1991,"Cardiovascular mortality rate (per 100,000 population)"
+rate_neoplasms_cancer_per100k,01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv,rate_neoplasms_cancer_per100k,"per 100,000 pop.",19,1973,1991,"Cancer (neoplasms) mortality rate (per 100,000 population)"
+retail_trade_total_mln_leva,01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv,retail_trade_total_mln_leva,million leva,40,1952,1991,Total retail trade turnover at current prices (post-1962 leva scale)
+retail_trade_volume_idx_1952,01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv,retail_trade_volume_idx_1952,index (1952=100),25,1952,1976,Real retail trade volume index (1952=100)
+rpi_state_total_idx_1960,01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv,rpi_state_total_idx_1960,index (1960=100),36,1952,1988,State & cooperative Retail Price Index (1960=100)
+rpi_prev_yr_pct,01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv,rpi_prev_yr_pct,% of prev. year,39,1953,1991,Annual Retail Price Index / CPI vs. previous year (prev. yr = 100)
+rpi_coop_market_total_idx_1960,01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv,rpi_coop_market_total_idx_1960,index (1960=100),37,1953,1989,Cooperative farmers' market price index (1960=100)
 cinemas_n,01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv,cinemas_n,cinemas,45,1944,1991,Operating cinemas
 cinema_attendance_ths,01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv,cinema_attendance_ths,thousand visits,45,1944,1991,Annual cinema attendance (thousands)
 chitalishta_n,01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv,chitalishta_n,institutions,45,1944,1991,Community cultural centers (chitalishta)

@@ -1,6 +1,6 @@
 # Codebook & Complete Variable Dictionary (DOI #3: People's Republic of Bulgaria, 1943–1991)
 
-> **Release Candidate (`v0.9.0-rc1`) & AI-Assistance Disclosure:** All 26 primary CSVs were visually transcribed (0% raw OCR for numbers) from NSI Digital Library volumes and passed `2,163` deterministic checks (`verify_all.py`, `0` errors) plus automated cross-artifact integrity checks (`audit_integrity.py`, `0` errors). Per-table prose and variable descriptions were initially drafted with AI assistance and are undergoing the curator's stratified blind visual audit (`n = 300`, `seed = 2026`) and manual rewrite ahead of the frozen `v1.0.0` Zenodo release.
+> **Release Candidate (`v0.9.0-rc1`) & AI-Assistance Disclosure:** All 28 primary CSVs were visually transcribed (0% raw OCR for numbers) from NSI Digital Library volumes and passed deterministic arithmetic/structural verification (`verify_all.py`, `0` errors) plus automated cross-artifact integrity checks (`audit_integrity.py`, `0` errors). Per-table prose and variable descriptions were initially drafted with AI assistance and are undergoing the curator's stratified blind visual audit (`n = 300`, `seed = 2026`) and manual rewrite ahead of the frozen `v1.0.0` Zenodo release.
 
 ## Conventions & Missing-Value Rules
 - **Missing / Unavailable / Not Applicable (`...`, `.`, blank in NSI print):** Stored strictly as empty string `""` in CSV, system-missing in SPSS `.sav`, and true blank `None` in Excel `.xlsx`.
@@ -12,9 +12,9 @@
 
 ---
 
-## Complete 1:1 Per-Table Variable Dictionary (All 26 Primary CSVs)
+## Complete 1:1 Per-Table Variable Dictionary (All 28 Primary CSVs)
 
-### 1. `01_national_time_series/prb_master_panel_1943_1991.csv` (49 rows × 117 columns)
+### 1. `01_national_time_series/prb_master_panel_1943_1991.csv` (49 rows × 127 columns)
 - **Title:** PRB Master National Panel: Macro, Demography, Living Standards & Society (1943-1991)
 - **SPSS file:** `01_national_time_series/spss/prb_master_panel_1943_1991.sav`
 
@@ -122,6 +122,16 @@
 | `dentists_n` | numeric | `scale` | Total practicing dentists | 5 | `824`, `1150`, `1294` |
 | `pop_per_physician` | numeric | `scale` | Inhabitants per physician (persons/physician) | 7 | `1966`, `1520`, `1460` |
 | `creches_places_n` | numeric | `scale` | Total creche (nursery) places | 11 | `3425`, `3708`, `5256` |
+| `deaths_circulatory_cardiovascular` | numeric | `scale` | Deaths from circulatory / cardiovascular diseases (incl. cerebrovascular) (deaths) | 17 | `24687`, `25796`, `29190` |
+| `deaths_neoplasms_cancer` | numeric | `scale` | Deaths from malignant and benign neoplasms (cancer) (deaths) | 17 | `9244`, `10113`, `10652` |
+| `deaths_suicides` | numeric | `scale` | Deaths from suicide and self-inflicted injury (deaths) | 34 | `595`, `688`, `638` |
+| `rate_circulatory_cardiovascular_per100k` | numeric | `scale` | Cardiovascular mortality rate (per 100,000 population) (per 100,000 pop.) | 30 | `489.7`, `517.5`, `530.2` |
+| `rate_neoplasms_cancer_per100k` | numeric | `scale` | Cancer (neoplasms) mortality rate (per 100,000 population) (per 100,000 pop.) | 30 | `142.3`, `142.9`, `141.3` |
+| `retail_trade_total_mln_leva` | numeric | `scale` | Total retail trade turnover at current prices (post-1962 leva scale) (million leva) | 9 | `1155.1`, `1227.3`, `1348.7` |
+| `retail_trade_volume_idx_1952` | numeric | `scale` | Real retail trade volume index (1952=100) | 24 | `100.0`, `114.0`, `141.4` |
+| `rpi_state_total_idx_1960` | numeric | `scale` | State & cooperative Retail Price Index (1960=100) (index (1960=100)) | 13 | `141.4`, `132.1`, `117.0` |
+| `rpi_prev_yr_pct` | numeric | `scale` | Annual Retail Price Index / CPI vs. previous year (prev. yr = 100) (% of prev. year) | 10 | `93.2`, `88.6`, `94.2` |
+| `rpi_coop_market_total_idx_1960` | numeric | `scale` | Cooperative farmers' market price index (1960=100) | 12 | `106.4`, `99.7`, `95.7` |
 | `cinemas_n` | numeric | `scale` | Cinemas (count) (numeric value) | 4 | `165`, `448`, `650` |
 | `cinema_attendance_ths` | numeric | `scale` | Annual cinema attendance (thousands) (thousand visits) | 4 | `14925`, `32047`, `33958` |
 | `chitalishta_n` | numeric | `scale` | Community cultural centers (chitalishta) (institutions) | 4 | `2425`, `3978`, `3984` |
@@ -272,7 +282,32 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010002039_p66-67_pdf082-083; NS`, `NSI010002202_p56-57_pdf072-073; NS`, `NSI010002657_p58-59_pdf072-073; NS` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `First postwar official PRB life ta`, `Full age schedule from SG 1965 Tab`, `Full age schedule from SG 1970 Tab` |
 
-### 6. `01_national_time_series/tables/education_01_schools_universities_1944_1991.csv` (47 rows × 26 columns)
+### 6. `01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv` (40 rows × 18 columns)
+- **Title:** PRB Prices & Retail Trade: Turnover, State RPI, Farmers' Market Prices & 1991 CPI Shock (1952-1991)
+- **SPSS file:** `01_national_time_series/spss/economy_01_prices_retail_trade_1952_1991.sav`
+
+| Column | Type | Measure | Description | Missing | Examples |
+|---|---|---|---|---:|---|
+| `year` | integer | `scale` | Calendar year (1943-1991) (calendar year) | 0 | `1952`, `1953`, `1954` |
+| `flag_currency_regime` | integer | `nominal` | 1=Pre-May 1952 lev (1943-1951), 2=1952-1961 reform lev, 3=Post-Jan 1962 10:1 redenominated lev (1962-1991); NSI retrospective series are generally scaled to post-1962 leva (code (1/2/3)) | 0 | `2`, `3` |
+| `retail_trade_total_mln_leva` | numeric | `scale` | Total retail trade turnover at current prices (post-1962 leva scale) (million leva) | 0 | `1155.1`, `1227.3`, `1348.7` |
+| `retail_trade_food_mln_leva` | numeric | `scale` | Retail trade food (millions) (leva) | 0 | `530.3`, `573.0`, `591.3` |
+| `retail_trade_nonfood_mln_leva` | numeric | `scale` | Retail trade nonfood (millions) (leva) | 0 | `624.8`, `654.3`, `757.4` |
+| `retail_trade_volume_idx_1952` | numeric | `scale` | Real retail trade volume index (1952=100) | 15 | `100.0`, `114.0`, `141.4` |
+| `retail_trade_volume_idx_1980` | numeric | `scale` | Retail trade volume index 1980 | 17 | `9.1`, `16.7`, `26.8` |
+| `retail_trade_volume_idx_1985` | numeric | `scale` | Retail trade volume index 1985 | 28 | `83.4`, `87.2`, `91.2` |
+| `rpi_state_total_idx_1952` | numeric | `scale` | Rpi state total index 1952 | 19 | `100.0`, `93.2`, `82.6` |
+| `rpi_state_food_idx_1952` | numeric | `scale` | Rpi state food index 1952 | 19 | `100.0`, `96.1`, `84.1` |
+| `rpi_state_nonfood_idx_1952` | numeric | `scale` | Rpi state nonfood index 1952 | 19 | `100.0`, `89.9`, `80.5` |
+| `rpi_state_total_idx_1960` | numeric | `scale` | State & cooperative Retail Price Index (1960=100) (index (1960=100)) | 4 | `141.4`, `132.1`, `117.0` |
+| `rpi_state_total_idx_1980` | numeric | `scale` | Rpi state total index 1980 | 22 | `75.1`, `74.1`, `78.7` |
+| `rpi_prev_yr_pct` | numeric | `scale` | Annual Retail Price Index / CPI vs. previous year (prev. yr = 100) (% of prev. year) | 1 | `93.2`, `88.6`, `94.2` |
+| `rpi_coop_market_total_idx_1960` | numeric | `scale` | Cooperative farmers' market price index (1960=100) | 3 | `106.4`, `99.7`, `95.7` |
+| `rpi_coop_market_prev_yr_pct` | numeric | `scale` | Rpi coop market prev yr (%) | 2 | `93.7`, `96.1`, `98.2` |
+| `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010002084_p272_pdf302; NSI01000`, `NSI010001991_p270_pdf298; NSI01000`, `NSI010002084_p272_pdf302; NSI01000` |
+| `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 25 | `Turnover harmonized by NSI to post`, `Turnover converted 10:1 from SG_19`, `Turnover converted 10:1 from SG_19` |
+
+### 7. `01_national_time_series/tables/education_01_schools_universities_1944_1991.csv` (47 rows × 26 columns)
 - **Title:** PRB Education: Kindergartens, Schools, Vocational & Higher Education (1944-1991)
 - **SPSS file:** `01_national_time_series/spss/education_01_schools_universities_1944_1991.sav`
 
@@ -305,7 +340,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010003087_p343_pdf385; NSI01000`, `NSI010001567_p294_pdf306`, `NSI010001934_p290_pdf324; NSI01000` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `Kindergartens exclude minor charit`, `Pre-1948 classification: teachers `, `Pre-1948 classification: teachers ` |
 
-### 7. `01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv` (47 rows × 25 columns)
+### 8. `01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv` (47 rows × 25 columns)
 - **Title:** PRB Healthcare: Hospitals, Beds, Physicians, Creches & Infectious Morbidity (1944-1991)
 - **SPSS file:** `01_national_time_series/spss/health_01_hospitals_doctors_morbidity_1944_1991.sav`
 
@@ -337,7 +372,35 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010002202_p354_pdf410; NSI01000`, `NSI010002084_p364_pdf402`, `NSI010002084_p363_pdf401; NSI01000` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 11 | `Includes private hospitals (87 est`, `Registered infectious diseases fro`, `Medical personnel includes private` |
 
-### 8. `01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv` (40 rows × 19 columns)
+### 9. `01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv` (32 rows × 21 columns)
+- **Title:** PRB Causes of Death: Cardiovascular, Cancer, Respiratory, External & Suicides (1960-1991)
+- **SPSS file:** `01_national_time_series/spss/health_02_causes_of_death_1960_1991.sav`
+
+| Column | Type | Measure | Description | Missing | Examples |
+|---|---|---|---|---:|---|
+| `year` | integer | `scale` | Calendar year (1943-1991) (calendar year) | 0 | `1960`, `1961`, `1962` |
+| `icd_revision` | string | `nominal` | Active WHO International Classification of Diseases revision (ICD-5 / ICD-7 / ICD-8 / ICD-9) | 0 | `ICD-5_1938_short_Soviet1951`, `ICD-7_B_list`, `ICD-8_B_list` |
+| `deaths_total` | integer | `scale` | Deaths total (numeric value) | 0 | `63665`, `62562`, `69640` |
+| `deaths_infectious_parasitic` | integer | `scale` | Deaths infectious parasitic (numeric value) | 0 | `2129`, `2100`, `2023` |
+| `deaths_tb` | numeric | `scale` | Deaths tb (numeric value) | 17 | `1252`, `1345`, `1403` |
+| `deaths_neoplasms_cancer` | integer | `scale` | Deaths from malignant and benign neoplasms (cancer) (deaths) | 0 | `9244`, `10113`, `10652` |
+| `deaths_circulatory_cardiovascular` | integer | `scale` | Deaths from circulatory / cardiovascular diseases (incl. cerebrovascular) (deaths) | 0 | `24687`, `25796`, `29190` |
+| `deaths_respiratory` | integer | `scale` | Deaths respiratory (numeric value) | 0 | `9203`, `5535`, `9691` |
+| `deaths_digestive` | integer | `scale` | Deaths digestive (numeric value) | 0 | `2005`, `1457`, `1539` |
+| `deaths_external_accidents_poisonings` | integer | `scale` | Deaths external accidents poisonings (numeric value) | 0 | `3603`, `3601`, `3897` |
+| `deaths_suicides` | numeric | `scale` | Deaths from suicide and self-inflicted injury (deaths) | 17 | `595`, `688`, `638` |
+| `deaths_other` | integer | `scale` | Deaths other (numeric value) | 0 | `12794`, `13960`, `12648` |
+| `rate_total_per100k` | numeric | `scale` | Rate total per100k (numeric value) | 13 | `945.0`, `982.1`, `1031.7` |
+| `rate_infectious_parasitic_per100k` | numeric | `scale` | Rate infectious parasitic per100k (numeric value) | 13 | `14.1`, `13.0`, `12.2` |
+| `rate_neoplasms_cancer_per100k` | numeric | `scale` | Cancer (neoplasms) mortality rate (per 100,000 population) (per 100,000 pop.) | 13 | `142.3`, `142.9`, `141.3` |
+| `rate_circulatory_cardiovascular_per100k` | numeric | `scale` | Cardiovascular mortality rate (per 100,000 population) (per 100,000 pop.) | 13 | `489.7`, `517.5`, `530.2` |
+| `rate_respiratory_per100k` | numeric | `scale` | Rate respiratory per100k (numeric value) | 13 | `108.3`, `107.5`, `139.5` |
+| `rate_digestive_per100k` | numeric | `scale` | Rate digestive per100k (numeric value) | 13 | `22.7`, `24.6`, `25.3` |
+| `rate_external_accidents_poisonings_per100k` | numeric | `scale` | Rate external accidents poisonings per100k (numeric value) | 13 | `54.2`, `54.3`, `57.2` |
+| `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010001991_p54_pdf070; NSI010001`, `NSI010002084_p54_pdf070; NSI010002`, `NSI010002149_p54_pdf070` |
+| `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `1938 Short International Nomenclat`, `First year of ICD-7 (1955 rev.) na`, `ICD-7 B-list (B1-B50): infectious=` |
+
+### 10. `01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv` (40 rows × 19 columns)
 - **Title:** PRB Industry & Energy: Output Indices, Group A/B Shares & Physical Production (1944-1991)
 - **SPSS file:** `01_national_time_series/spss/industry_01_output_energy_physical_1944_1991.sav`
 
@@ -363,7 +426,7 @@
 | `source_pages` | string | `nominal` | Exact printed page(s) in the cited NSI publication | 0 | `SG_1960:93,96-98;SG_1990:163`, `SG_1960:93,96-98`, `SG_1990:16,18,163;SG_1970:117,125` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `Physical series from SG_1960 Table`, `SG_1960 Tables 3 & 8; coal=gross e`, `SG_1960 Tables 3 & 8; idx_1985 fro` |
 
-### 9. `01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv` (48 rows × 33 columns)
+### 11. `01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv` (48 rows × 33 columns)
 - **Title:** PRB Criminal Justice: Convictions, Political Offenses, Juveniles & Sentences (1944-1991)
 - **SPSS file:** `01_national_time_series/spss/justice_01_crime_convictions_juveniles_1944_1991.sav`
 
@@ -403,7 +466,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010002575_pp14-16_pdf014-016`, `NSI010002575_pp14-16_pdf014-016; N`, `NSI010004443_pp25-28_pdf029-032; N` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 31 | `1951 Penal Code enacted (Feb 1951)`, `1951 Penal Code chapters: socialis`, `NSI010002575 p.200 prints typo Obs` |
 
-### 10. `01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv` (42 rows × 36 columns)
+### 12. `01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv` (42 rows × 36 columns)
 - **Title:** PRB Labor Force: Sectoral Employment, Nominal/Real Wages & 1990-91 Unemployment (1948-1991)
 - **SPSS file:** `01_national_time_series/spss/labor_01_employment_wages_sectors_1948_1991.sav`
 
@@ -446,7 +509,7 @@
 | `source_pages` | string | `nominal` | Exact printed page(s) in the cited NSI publication | 0 | `SG_1970 p.66,p.408; SG_1980 pp.12-`, `SG_1960 p.69,p.322; SG_1980 p.12`, `SG_1970 p.66,p.408; SG_1960 pp.71,` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `wages retroactively expressed in p`, `SG_1960 branch taxonomy: emp_agric`, `Wages from SG_1960 p.322 divided b` |
 
-### 11. `01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv` (44 rows × 39 columns)
+### 13. `01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv` (44 rows × 39 columns)
 - **Title:** PRB Female Sectoral Employment & Pension System (1948-1991)
 - **SPSS file:** `01_national_time_series/spss/labor_02_female_employment_pensions_1948_1991.sav`
 
@@ -492,7 +555,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010001872_p226_pdf256; NSI01000`, `NSI010001872_p226_pdf256`, `NSI010001934_p71_pdf089; NSI010001` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `[Pensions] SG 1959 breaks out old-`, `[Pensions] SG 1959 old-age=71k, di`, `[Pensions] SG 1959 old-age=76k, di` |
 
-### 12. `01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv` (40 rows × 25 columns)
+### 14. `01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv` (40 rows × 25 columns)
 - **Title:** PRB Living Standards: Real Income, Food Consumption, Durables & Savings (1952-1991)
 - **SPSS file:** `01_national_time_series/spss/living_standards_01_consumption_durables_savings_1952_1991.sav`
 
@@ -524,7 +587,7 @@
 | `source_pages` | string | `nominal` | Exact printed page(s) in the cited NSI publication | 0 | `NSI010004298:p.22; NSI010002657:p.`, `NSI010001934:p.283; NSI010001934:p`, `NSI010003535:p.20; NSI010003535:pp` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 19 | `Pensions in 1962 new leva (SG_1960`, `SG_1960 p.283 pre-reform avg=814 l`, `SG_1960 p.283 pre-reform avg=936 l` |
 
-### 13. `01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv` (44 rows × 24 columns)
+### 15. `01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv` (44 rows × 24 columns)
 - **Title:** PRB Macroeconomic Accounts: GSP, NMP, Accumulation & 1980-91 SNA GDP Bridge (1948-1991)
 - **SPSS file:** `01_national_time_series/spss/macro_01_nmp_gdp_accumulation_1948_1991.sav`
 
@@ -555,7 +618,7 @@
 | `source_pages` | string | `nominal` | Exact printed page(s) in the cited NSI publication | 0 | `SG_1980 pp.12,138; SG_1990 p.120; `, `SG_1970 p.88`, `SG_1980 p.12; SG_1991 p.12` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `1948 GSP/NMP estimated by State Pl`, `Only capital investments published`, `Retroactively expressed in post-19` |
 
-### 14. `01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv` (323 rows × 13 columns)
+### 16. `01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv` (323 rows × 13 columns)
 - **Title:** PRB Politics & State Institutions: Elections, People's Councils & Mass Organizations (1945-1991)
 - **SPSS file:** `01_national_time_series/spss/politics_01_elections_bkp_mass_orgs_1945_1991.sav`
 
@@ -575,7 +638,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010001498_p434-438_pdf452-456`, `NSI010001567_p316-319_pdf328-331`, `NSI010004058_p14-16_pdf032-034; NS` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 258 | `XXVI Ordinary National Assembly; o`, `Includes 313,968 voters of Sofia C`, `Excludes 313,968 Sofia City voters` |
 
-### 15. `01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv` (39 rows × 21 columns)
+### 17. `01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv` (39 rows × 21 columns)
 - **Title:** PRB Foreign Trade: Turnover, Balance & CMEA/USSR/OECD Bloc Shares (1944-1991)
 - **SPSS file:** `01_national_time_series/spss/trade_01_foreign_trade_cmea_west_1944_1991.sav`
 
@@ -603,7 +666,7 @@
 | `source_pages` | string | `nominal` | Exact printed page(s) in the cited NSI publication | 0 | `SG_1947_48:171-173`, `SG_1990:22`, `SG_1960:258,260-261` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `Pre-1952 old leva (converted from `, `Pre-1952 old leva; geopolitical pi`, `Pre-1952 old leva; USSR=74.6% of t` |
 
-### 16. `02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv` (286 rows × 13 columns)
+### 18. `02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv` (286 rows × 13 columns)
 - **Title:** PRB Population Censuses: Age, Education, Social Group, Ethnicity & Religion (1946-1985)
 - **SPSS file:** `02_censuses_and_surveys/spss/census_01_population_ethnicity_education_1946_1985.sav`
 
@@ -623,7 +686,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010004361_p27_pdf051`, `NSI010001574_p2-7_pdf006-011`, `NSI010001872_p26-27_pdf040-041` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `Census date 31.XII.1946 (de facto `, `Census date 1.XII.1956 (de facto /`, `Census date 1.XII.1965 (permanent ` |
 
-### 17. `02_censuses_and_surveys/tables/households_01_budgets_social_groups_1965_1990.csv` (942 rows × 13 columns)
+### 19. `02_censuses_and_surveys/tables/households_01_budgets_social_groups_1965_1990.csv` (942 rows × 13 columns)
 - **Title:** PRB Household Budgets by Social Group: Workers, Employees & Collective Farmers (1965-1990)
 - **SPSS file:** `02_censuses_and_surveys/spss/households_01_budgets_social_groups_1965_1990.sav`
 
@@ -643,7 +706,7 @@
 | `source_pages` | string | `nominal` | Exact printed page(s) in the cited NSI publication | 0 | `p. 21 (Tables 11-12)`, `p. 20 (Tables 9-10)`, `p. 22 (Tables 13-14)` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `In cash and kind; up to 1981 wages`, `In cash and kind; 1991 price liber`, `In cash and kind; comparable socia` |
 
-### 18. `02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv` (438 rows × 15 columns)
+### 20. `02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv` (438 rows × 15 columns)
 - **Title:** PRB Housing Stock, Construction Materials, Utilities & Tenure Censuses (1956-1985)
 - **SPSS file:** `02_censuses_and_surveys/spss/housing_01_dwellings_utilities_censuses_1956_1985.sav`
 
@@ -665,7 +728,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010001878_p1_pdf013`, `NSI010001878_p126_pdf138`, `NSI010001878_p5_pdf017` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `1 Dec 1956 Housing Census, Table I`, `1 Dec 1956 Housing Census, Table I`, `1 Dec 1956 Housing Census, Table I` |
 
-### 19. `02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv` (223 rows × 13 columns)
+### 21. `02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv` (223 rows × 13 columns)
 - **Title:** PRB Late-Socialist Wage & Household Income Distribution Inequality (1989)
 - **SPSS file:** `02_censuses_and_surveys/spss/living_standards_02_wage_income_inequality_1989.sav`
 
@@ -685,7 +748,7 @@
 | `source_pages` | string | `nominal` | Exact printed page(s) in the cited NSI publication | 0 | `p. 81 (PDF p. 103)`, `p. 84 (PDF p. 106)`, `p. 85 (PDF p. 109)` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `SG 1990 Ch. IV Table 6 (p. 81): gr`, `SG 1990 Ch. IV Table 8 (p. 81): of`, `SG 1990 Ch. IV Table 13 (p. 84): d` |
 
-### 20. `02_censuses_and_surveys/tables/sociology_01_town_and_village_1986.csv` (625 rows × 12 columns)
+### 22. `02_censuses_and_surveys/tables/sociology_01_town_and_village_1986.csv` (625 rows × 12 columns)
 - **Title:** PRB Sociological Survey 'Town and Village - 86': Class, Religiosity, BKP & Culture (1986)
 - **SPSS file:** `02_censuses_and_surveys/spss/sociology_01_town_and_village_1986.sav`
 
@@ -704,7 +767,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010004148_p288_pdf289`, `NSI010004148_p60_pdf061`, `NSI010004148_p35_pdf036` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `Town and Village 86 empirical soci`, `Town and Village 68 vs 86 comparis`, `Town and Village 86 empirical soci` |
 
-### 21. `03_regions/tables/cities_01_urban_population_1946_1991.csv` (52 rows × 12 columns)
+### 23. `03_regions/tables/cities_01_urban_population_1946_1991.csv` (52 rows × 12 columns)
 - **Title:** PRB Major Cities Population Panel (>=20,000 inh., 52 Cities, 1946-1991)
 - **SPSS file:** `03_regions/spss/cities_01_urban_population_1946_1991.sav`
 
@@ -723,7 +786,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010001872_p24_pdf038;NSI0100044`, `NSI010001872_p24_pdf038;NSI0100044`, `NSI010001872_p23_pdf037;NSI0100044` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `All cities with end-of-year 1991 p`, `All cities with end-of-year 1991 p`, `All cities with end-of-year 1991 p` |
 
-### 22. `03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv` (45 rows × 25 columns)
+### 24. `03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv` (45 rows × 25 columns)
 - **Title:** PRB Regional Panel: 9 Oblasti Socioeconomic & Demographic Series (1987-1991)
 - **SPSS file:** `03_regions/spss/oblasti_01_9_oblasti_panel_1987_1991.sav`
 
@@ -755,7 +818,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010004118_p448_pdf502;NSI010004`, `NSI010004248_p440_pdf501;NSI010004`, `NSI010004298_p406_pdf452;NSI010004` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `End-of-year permanent population (`, `End-of-year permanent population (`, `End-of-year permanent population (` |
 
-### 23. `03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv` (196 rows × 25 columns)
+### 25. `03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv` (196 rows × 25 columns)
 - **Title:** PRB Regional Panel: 28 Okruzi Socioeconomic & Demographic Series (1960-1986)
 - **SPSS file:** `03_regions/spss/okruzi_01_28_okruzi_panel_1960_1986.sav`
 
@@ -787,7 +850,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010002762_p1_pdf015; NSI0100027`, `NSI010002762_p1_pdf015; NSI0100027`, `NSI010002762_p1_pdf015; NSI0100027` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `Harmonized to 28-Okrug boundaries `, `area_km2 per harmonized 1970 offic`, `area_km2 per harmonized 1970 offic` |
 
-### 24. `03_regions/tables/region_crosswalk_1946_1991.csv` (28 rows × 16 columns)
+### 26. `03_regions/tables/region_crosswalk_1946_1991.csv` (28 rows × 16 columns)
 - **Title:** PRB Administrative Boundary Crosswalk: 13 Okruzi -> 28 Okruzi -> 9 Oblasti (1946-1991)
 - **SPSS file:** `03_regions/spss/region_crosswalk_1946_1991.sav`
 
@@ -810,7 +873,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010004058_p458_pdf516; NSI01000` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `Exact 1-to-1 nesting into Sofia Ci`, `Exact 1-to-1 nesting into Sofia Ob`, `Exact 1-to-1 nesting into Burgas O` |
 
-### 25. `04_international/tables/intl_01_cmea_oecd_macro_living_standards_1960_1990.csv` (240 rows × 23 columns)
+### 27. `04_international/tables/intl_01_cmea_oecd_macro_living_standards_1960_1990.csv` (240 rows × 23 columns)
 - **Title:** International Comparative Review: CMEA & OECD Output, Energy & Nutrition (1960-1990)
 - **SPSS file:** `04_international/spss/intl_01_cmea_oecd_macro_living_standards_1960_1990.sav`
 
@@ -840,7 +903,7 @@
 | `source_ref` | string | `nominal` | Primary archival source citation (NSI ID, printed page & PDF page) | 0 | `NSI010003535_p595_pdf652; NSI01000`, `NSI010003535_p595_pdf652; NSI01000`, `NSI010003535_p595_pdf652; NSI01000` |
 | `source_note` | string | `nominal` | Archival footnote, scope caveat, or documented print quirk | 0 | `Secondary UN/FAO/CMEA compilation `, `Secondary UN/FAO/CMEA compilation `, `Secondary UN/FAO/CMEA compilation ` |
 
-### 26. `04_international/tables/intl_02_world_vital_stats_comparative_1960_1990.csv` (396 rows × 17 columns)
+### 28. `04_international/tables/intl_02_world_vital_stats_comparative_1960_1990.csv` (396 rows × 17 columns)
 - **Title:** International Comparative Review: World Vital Statistics & Life Expectancy (1960-1990)
 - **SPSS file:** `04_international/spss/intl_02_world_vital_stats_comparative_1960_1990.sav`
 
