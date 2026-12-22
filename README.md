@@ -74,3 +74,8 @@ To preserve strict institutional and methodological separation across political-
 
 ### Cross-DOI Companion Guide (`1880–1991`)
 See [`CROSS_DOI_GUIDE.md`](CROSS_DOI_GUIDE.md) for the domain-by-domain table mapping across all three companion repositories (`DOI #1` Yearbooks `1880–1942`, `DOI #2` Censuses & Surveys `1880–1944`, and `DOI #3` PRB `1943–1991`) and key regime/currency/boundary bridging rules.
+
+## Citation
+
+> Valovski, V. (2026). *Statistical Dataset Collection of the People's Republic of Bulgaria (1943–1991)* (0.9.0-alpha) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25501525  
+> **Zenodo Community (all 3 collections):** https://zenodo.org/communities/bulgaria-statistics
