@@ -1,19 +1,21 @@
-# Audit Trail & Source Verification Guide (DOI #3: People's Republic of Bulgaria, 1943–1991)
+# Verification & Audit Registry (`datasets/audit/`, `v1.0.0`)
 
-## Zero Third-Party Image Redistribution Policy
-In strict compliance with open-data licensing hygiene, **no scanned page images (PNG/JPEG) or PDF copies from the National Statistical Institute of Bulgaria (NSI) Digital Library are committed or redistributed in this repository**.
+## Why No Embedded NSI Page Scans Are Redistributed
+To maintain strict licensing hygiene, offline HTML files containing embedded page-scan crops from the original NSI Digital Library PDFs are **never committed to public GitHub or Zenodo distributions**:
+
+- The curator's **CC BY 4.0** license covers **only** the structured CSV/Excel/SPSS datasets, schemas, verification code, and documentation authored by the curator.
+- Original scanned pages of the *Official TsSU / NSI Publications of the People's Republic of Bulgaria (1943–1991)* remain official public publications of the National Statistical Institute of Bulgaria (`https://statlib.nsi.bg/bg`) and are **not** re-licensed under CC BY 4.0.
+- Every CSV row carries an exact primary-source citation (volume, printed page, and PDF page), allowing any reviewer to open the exact original scan directly on `statlib.nsi.bg` via `catalog.csv`.
 
 ## Three-Layer Public Verification Protocol
-1. **Deterministic Arithmetic & Cross-Layer Verification (`../verify_all.py`):**
-   - Executes **`2,407` deterministic checks** across all `28` primary CSVs (`0` errors, `11` documented original TsSU/NSI print quirks).
-2. **Permanent Cross-Artifact Integrity Gate (`../audit_integrity.py`):**
-   - Enforces CSV hygiene, UNGEGN (2012) transliteration consistency, 1:1 `CODEBOOK.md` column coverage, R/Python loader path integrity, zero third-party scan leaks, and full `SHA256SUMS.txt` cryptographic verification (`0` errors).
+1. **Deterministic Arithmetic & Structural Verification (`../verify_all.py`):**
+   - Executes **`2,408` independent arithmetic, horizontal/vertical sum, cross-table, and provenance checks** across all **`28` primary CSVs** (`0` errors; documented original primary-source print quirks preserved diplomatically).
+2. **Cross-Artifact Integrity Gate (`../audit_integrity.py`):**
+   - Executes **`1,859+` automated checks** enforcing CSV hygiene, UNGEGN (2012) transliteration consistency, 1:1 `CODEBOOK.md` column & 4-type `Origin` provenance coverage, loader path integrity, zero third-party scan leaks, and full LF `SHA256SUMS.txt` cryptographic verification (`0` errors).
 3. **Reproducible Seeded Stratified Blind Visual Audit (`sample_blind_audit.py`):**
-   - **Reproduce exact sample:** Run `python datasets/audit/sample_blind_audit.py --out audit_sample_seed2026_n300.csv` to deterministically reproduce the exact `n = 300` independent non-summing primary cell coordinates (`seed = 2026`) across all `26` eligible primary CSVs (excluding `prb_master_panel_1943_1991.csv` and `region_crosswalk_1946_1991.csv`).
-   - **Archival zero-cell rule:** A printed dash (`—` or `-`) in a numeric count cell denotes a true zero (`0`).
-   - **Statistical precision:** Cell-level verbatim accuracy is reported with exact conservative **95% Clopper–Pearson binomial confidence intervals** prior to tagging frozen `v1.0.0` on Zenodo.
-
-## How to Independently Audit Any Cell
-1. Look up the NSI identifier (`NSI01000xxxx`) in [`../../catalog.csv`](../../catalog.csv).
-2. Open the direct NSI Digital Library URL (`https://statlib.nsi.bg/bg/lister.php?iid=NSI01000xxxx`).
-3. Navigate to the printed page cited in `source_ref` / `source_pages`.
+   - **Reproducible sampling script:** Run `python datasets/audit/sample_blind_audit.py --out audit_sample_seed2026_n150.csv` to deterministically reproduce the exact `n = 150` sampled primary cell coordinates (`seed = 2026`; **`450` pooled cells** across the three companion DOIs covering `60,848` eligible primary cells).
+   - **Zero-leak sampling frame & exclusions:** Excludes derived summary panels (`master_panel`), boundary crosswalks, aggregate/total rows whenever non-total rows exist, all Type 3 curator-derived columns (`*_calc`, `trade_balance`, `surplus_deficit`, `enp`), all Type 4 structural/plotting keys (`period_midyear`, `year_end`, `children_under14`, `hh_size`, `lower_leva`, `upper_leva`, flags, codes), and all Type 2 printed totals/rates/percentages/averages from Tier 1 (falling back to Tier 2 printed rates/averages *only* for tables whose published numeric columns contain no Tier 1 primary counts).
+   - **Stratification (Bankier 1988 $\sqrt{N_h}$ power allocation):** Guarantees coverage across **100% of eligible primary CSVs (`26/26` tables, `N = 15,685` eligible cells: `84 L01 · 32 L02 · 19 L03 · 15 L04`)**, allocating remaining quota proportionally to $\sqrt{N_h}$ with deterministic largest-remainder tie-breaking and Python stdlib `random.Random(2026)`. Exact stratum sizes (`stratum_N`, `stratum_n`) are exported for Horvitz–Thompson population-weighted estimation.
+   - **Archival zero-cell rule:** In printed NSI tables, a printed dash (`—` or `-`) in a numeric count cell denotes a true zero (`0`); matching `0` against a printed dash in that exact row and column counts as a verbatim match.
+   - **Statistical precision:** Cell-level verbatim accuracy is reported with exact conservative **95% Clopper–Pearson binomial confidence intervals** (`[97.57%, 100.00%]` per DOI and `[99.18%, 100.00%]` pooled across all `450` cells at `0` errors) alongside the Horvitz–Thompson design-weighted estimate (and Korn–Graubard 1998 modified CI if any error occurs).
+   - Prior to freezing `v1.0.0` on Zenodo, the completed pure-text audit log (`audit_sample_seed2026_n150.csv`, zero scan images) and verified benchmark will be committed to this directory.

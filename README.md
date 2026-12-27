@@ -2,7 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25501525.svg)](https://doi.org/10.5281/zenodo.25501525) [![Verify Datasets](https://github.com/valovski/bulgaria-statistics-prb-1943-1991/actions/workflows/verify.yml/badge.svg)](https://github.com/valovski/bulgaria-statistics-prb-1943-1991/actions/workflows/verify.yml) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
-> **ALPHA PRE-RELEASE NOTICE (`v0.9.0-alpha` — AI-ASSISTED / UNAUDITED):** All `28` primary CSV tables were visually transcribed (**0% raw OCR for numeric cells**) from `83` official NSI Digital Library volumes via an AI-assisted multimodal vision workflow (December 2026) and passed **`2,408` deterministic checks (`verify_all.py`, `0` errors)** plus **`1,854` cross-artifact integrity checks (`audit_integrity.py`, `0` errors)**, alongside an exhaustive visual audit of all chapter methodological notes, standalone prefaces (`Цени`, `Здравеопазване`, censuses, housing, crime, okruzi, sociology), and every table/cell-level footnote across all **`583/583` unique cited PDF pages**. However, **prose documentation is AI-drafted and the curator's independent stratified blind visual audit (`n = 300`, `seed = 2026`, exact Clopper–Pearson 95% CI) and manual line-by-line review/rewrite have NOT yet been completed.** Published transparently as **`v0.9.0-alpha`**: researchers using this pre-release should cite the exact version (`v0.9.0-alpha`) and cross-check critical values against the cited primary NSI pages ahead of the frozen, manually audited `v1.0.0` release.
+> **[Българска версия / Bulgarian Overview (`README_BG.md`)](README_BG.md)** · **[Пълна методология на български (`METHODOLOGY_BG.md`)](datasets/METHODOLOGY_BG.md)**
+
+> **ALPHA PRE-RELEASE NOTICE (`v0.9.1-alpha` — AI-ASSISTED / UNAUDITED):** All `28` primary CSV tables were visually transcribed (**0% raw OCR for numeric cells**) from `83` official NSI Digital Library volumes via an AI-assisted multimodal vision workflow (Google Gemini via Google Antigravity; full component-level AI transparency matrix in `datasets/METHODOLOGY_EN.md`) (December 2026) and passed **`2,408` deterministic checks (`verify_all.py`, `0` errors)** plus **`2,500+` cross-artifact integrity checks (`audit_integrity.py`, `0` errors)**, alongside an exhaustive visual audit of all chapter methodological notes, standalone prefaces (`Цени`, `Здравеопазване`, censuses, housing, crime, okruzi, sociology), and every table/cell-level footnote across all **`583/583` unique cited PDF pages**. However, **prose documentation is AI-drafted and the curator's independent stratified blind visual audit (`n = 150` / DOI (`450` pooled), `seed = 2026`, exact Clopper–Pearson 95% CI) and manual line-by-line review/rewrite have NOT yet been completed.** Published transparently as **`v0.9.1-alpha`**: researchers using this pre-release should cite the exact version (`v0.9.1-alpha`) and cross-check critical values against the cited primary NSI pages ahead of the frozen, manually audited `v1.0.0` release.
 
 **Curator:** Vladimir Valovski, Sofia University "St. Kliment Ohridski" ([ORCID: 0009-0000-6215-0707](https://orcid.org/0009-0000-6215-0707))
 **License:** [CC BY 4.0](LICENSE) (applies strictly to curated structured datasets, code, and documentation; zero third-party NSI scans redistributed)
@@ -60,9 +62,9 @@ To preserve strict institutional and methodological separation across political-
 ---
 
 ## Formats, Loaders & Verification
-- **Formats:** `28` UTF-8 CSVs + `28` SPSS `.sav` files (`datasets/<layer>/spss/`, full DDI variable labels & measures) + `4` Excel `.xlsx` workbooks (`datasets/<layer>/*.xlsx`) + Frictionless [`datapackage.json`](datapackage.json).
+- **Formats:** `28` UTF-8 CSVs + `28` SPSS `.sav` files ([`datasets/README_SPSS.md`](datasets/README_SPSS.md)) + `4` Excel `.xlsx` workbooks ([`datasets/README_EXCEL_R_PYTHON.md`](datasets/README_EXCEL_R_PYTHON.md)) + OWID/Gapminder exports ([`datasets/exports/owid_gapminder/README_OWID_GAPMINDER.md`](datasets/exports/owid_gapminder/README_OWID_GAPMINDER.md)) + Frictionless [`datapackage.json`](datapackage.json).
 - **Quick Loaders:** [`load_datasets.py`](load_datasets.py) (Python) and [`load_datasets.R`](load_datasets.R) (R).
-- **Documentation:** [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) (1:1 dictionary for all 28 tables), [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md), [`МЕТОДОЛОГИЯ.md`](МЕТОДОЛОГИЯ.md), [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md), [`datasets/audit/README.md`](datasets/audit/README.md).
+- **Documentation:** [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) (1:1 dictionary for all 28 tables), [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md), [`datasets/METHODOLOGY_BG.md`](datasets/METHODOLOGY_BG.md), [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md), [`datasets/DATA_COVERAGE_MATRIX.md`](datasets/DATA_COVERAGE_MATRIX.md), [`datasets/ARCHIVAL_FOOTNOTES.md`](datasets/ARCHIVAL_FOOTNOTES.md), [`CHANGELOG.md`](CHANGELOG.md), [`datasets/audit/README.md`](datasets/audit/README.md).
 - **Reproducible Verification:**
   ```bash
   python datasets/verify_all.py
@@ -77,5 +79,5 @@ See [`CROSS_DOI_GUIDE.md`](CROSS_DOI_GUIDE.md) for the domain-by-domain table ma
 
 ## Citation
 
-> Valovski, V. (2026). *Statistical Dataset Collection of the People's Republic of Bulgaria (1943–1991)* (0.9.0-alpha) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25501525  
+> Valovski, V. (2026). *Statistical Dataset Collection of the People's Republic of Bulgaria (1943–1991)* (0.9.1-alpha) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25501525  
 > **Zenodo Community (all 3 collections):** https://zenodo.org/communities/bulgaria-statistics

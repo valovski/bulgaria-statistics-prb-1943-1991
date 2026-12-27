@@ -45,7 +45,10 @@ jobs:
           assert len(glob.glob("datasets/0*/spss/*.sav")) == 28
           assert len(glob.glob("datasets/0*/*.xlsx")) == 4
           assert os.path.exists("catalog.csv")
-          assert os.path.exists("МЕТОДОЛОГИЯ.md")
+          assert os.path.exists("README_BG.md")
+          assert os.path.exists("datasets/METHODOLOGY_BG.md")
+          assert os.path.exists("CHANGELOG.md")
+          assert os.path.exists("datasets/ARCHIVAL_FOOTNOTES.md")
           print("[OK] All 28 CSV schemas, 28 SPSS .sav, 4 Excel workbooks & catalog verified!")
           EOF
 
