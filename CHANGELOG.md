@@ -23,7 +23,7 @@ All notable methodological revisions, archival discoveries, verification milesto
 
 ---
 
-## [v0.9.0-alpha] — 2026-12-21 / 2026-12-22
+## [v0.9.0-alpha] — 2026-12-21 – 2026-12-22
 - **100% Visual Footnote, Preface, Seam & Errata Audit (`2026-12-21`):**
   - Visually audited **every table and cell-level footnote across all `583 / 583` unique cited PDF pages** spanning all `28` primary CSVs (`83` NSI Digital Library volumes), integrating chapter methodological notes from `SG 1947–1992` plus standalone prefaces from *Цени* (*Prices*), *Здравеопазване* (*Healthcare*), population/housing censuses, crime statistics, okrug yearbooks, and *Градът и селото – 86* (*Town and Village – 86*, `N = 10,381`).
   - Verified and corrected BAN life-table dates (`demography_02`) and the `1962` physician-abroad definitional cutoff (synced across `CROSS_DOI_GUIDE.md` in all 3 DOIs).
@@ -36,12 +36,14 @@ All notable methodological revisions, archival discoveries, verification milesto
 
 ---
 
-## Historical Build Diary (`2026-12-15` – `2026-12-21`)
-
-### 2026-12-21 (`v0.9.0-rc1` — Complete Initial 4-Layer PRB Collection: 26 CSVs, SPSS, Excel & FAIR Suite)
+## [v0.9.0-rc1] — 2026-12-21
+*(Complete Initial 4-Layer PRB Collection: 26 CSVs, SPSS, Excel & FAIR Suite)*
 - Completed visual transcription (`0%` raw OCR for numeric cells) across all 4 layers: Layer 01 national time series (`14` initial tables + `49 × 117` Master Panel), Layer 02 censuses & surveys (`census_01`, `households_01`, `housing_01`, `living_standards_02`, `sociology_01`), Layer 03 regions (`region_crosswalk_1946_1991`, `okruzi_01` 28 Okruzi `1960–1986`, `oblasti_01` 9 Oblasti `1987–1991`, `cities_01` 52 cities `1946–1991`), and Layer 04 international (`intl_01` CMEA/OECD macro & living standards `1960–1990`, `intl_02` world vital statistics `1960–1990`).
 - Generated `26` DDI-labeled SPSS `.sav` files, `4` multi-sheet Excel workbooks, `datapackage.json`, `load_datasets.py`, `load_datasets.R`, `datasets/audit/sample_blind_audit.py`, `datasets/verify_all.py` (`2,163` initial checks, `0` errors), and `datasets/audit_integrity.py` (`1,718` initial checks, `0` errors).
 
-### 2026-12-15 – 2026-12-20 (Wave 1–2 Core Extraction & Layer Architecture)
+---
+
+## [v0.1.0-pre] — 2026-12-15 – 2026-12-20
+*(Wave 1–2 Core Extraction & Layer Architecture)*
 - Standardized the 4-layer unit-of-analysis folder layout (`01_national_time_series`, `02_censuses_and_surveys`, `03_regions`, `04_international`) matching DOIs #1 and #2.
 - Visually transcribed and verified the core Layer 01 national time series (`14/14` initial tables covering demography, life tables/fertility, MPS NMP & SNA GDP bridge, industry, collectivization/agriculture, CMEA/West foreign trade, employment/wages, female employment/pensions, living standards/durables, education, health, culture, crime/convictions, elections/BKP/mass organizations) and `census_01_population_ethnicity_education_1946_1985.csv` (documenting all 5 PRB censuses and the 1985 Revival Process ethnicity omission).
