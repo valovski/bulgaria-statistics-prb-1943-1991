@@ -665,7 +665,9 @@
             "description": "Death sentences"
           }
         ]
-      }
+      },
+      "bytes": 30375,
+      "hash": "sha256:6b566159717610d2d487a1364e0727bb31e9bbd33c9057c9c4d5e3f34bead2bd"
     },
     {
       "name": "agriculture_01_collectivization_yields_1944_1991",
@@ -797,7 +799,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 9794,
+      "hash": "sha256:6ec44ed13e8fb01ef27a4cfd4fd67064299b26796ecfcf8415fb77c3aa4e85e4"
     },
     {
       "name": "culture_01_press_books_cinemas_chitalishta_tv_1944_1991",
@@ -929,7 +933,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 13408,
+      "hash": "sha256:25ffae669b7a9f134688e5c8021df7e06838c6515f2e46bb44400c48be58f7c0"
     },
     {
       "name": "demography_01_population_vital_1943_1991",
@@ -1061,7 +1067,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 14673,
+      "hash": "sha256:16016c19ba4753b80b0ee1773cf8aeac1543a17e43de5980e70a39e56a93daf5"
     },
     {
       "name": "demography_02_life_expectancy_fertility_1946_1991",
@@ -1243,7 +1251,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 15642,
+      "hash": "sha256:17fb20dd80aca965742ae7e89e7cc2a1d730dbf1e07f3dd027a53bbf0c4aa2ef"
     },
     {
       "name": "economy_01_prices_retail_trade_1952_1991",
@@ -1345,7 +1355,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 11535,
+      "hash": "sha256:85967f31ec8f3bc7556d843ccc4946e050a18628b4907c5fd73ae1dbd22aceb3"
     },
     {
       "name": "education_01_schools_universities_1944_1991",
@@ -1487,7 +1499,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 19167,
+      "hash": "sha256:2c8e381c3106280125f85f2d09c0bb424757a2ed56ae8d4388723cb31b4c4d3f"
     },
     {
       "name": "health_01_hospitals_doctors_morbidity_1944_1991",
@@ -1624,7 +1638,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 13995,
+      "hash": "sha256:d9d27999fb66cf5eb5b1a810a8a65f194d9128b75185d337e430de134aadc5f2"
     },
     {
       "name": "health_02_causes_of_death_1960_1991",
@@ -1741,7 +1757,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 12060,
+      "hash": "sha256:0e943892ed0f415630651401d98a82841b5ce832426fd004472330ff1aaec61b"
     },
     {
       "name": "industry_01_output_energy_physical_1944_1991",
@@ -1848,7 +1866,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 8493,
+      "hash": "sha256:f194a143c5ae5eaa3a2e062d0e1f3ee54521595cddb564a24fa450e7cbbf9377"
     },
     {
       "name": "justice_01_crime_convictions_juveniles_1944_1991",
@@ -2025,7 +2045,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 14466,
+      "hash": "sha256:991e16708b7e3dfcdbd2d79b68ef81d9f643be075fb360d6fa1b43fb2e561f93"
     },
     {
       "name": "labor_01_employment_wages_sectors_1948_1991",
@@ -2217,7 +2239,9 @@
             "description": "Curator source note"
           }
         ]
-      }
+      },
+      "bytes": 16073,
+      "hash": "sha256:cee782961ce289e12c43100ab909d3196ec46345033528f5395e9c6f35c1143f"
     },
     {
       "name": "labor_02_female_employment_pensions_1948_1991",
@@ -2424,7 +2448,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 17502,
+      "hash": "sha256:98aacda65cb2f792eae459a5cefa4a66c1d77a3b7033c1f125b77aa9be89727b"
     },
     {
       "name": "living_standards_01_consumption_durables_savings_1952_1991",
@@ -2561,7 +2587,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 11005,
+      "hash": "sha256:dc7a59e12294b5d910ece64491bbee60102425fb5b7948d426909e62d588127d"
     },
     {
       "name": "macro_01_nmp_gdp_accumulation_1948_1991",
@@ -2693,7 +2721,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 11671,
+      "hash": "sha256:07b539e3a50ac7e93c5c955553f21d2ba0ab670b31610b4754f93c5bb7ec370a"
     },
     {
       "name": "politics_01_elections_bkp_mass_orgs_1945_1991",
@@ -2770,7 +2800,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 76793,
+      "hash": "sha256:5bac456f8870b59ff370b3f39a72c37d643492aae3a315df5b6195aac46956dc"
     },
     {
       "name": "trade_01_foreign_trade_cmea_west_1944_1991",
@@ -2887,7 +2919,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 10285,
+      "hash": "sha256:610f9b4f1352b29b11dfe1d3317f67b420fb646a3e44106a7df2578912128443"
     },
     {
       "name": "census_01_population_ethnicity_education_1946_1985",
@@ -2964,7 +2998,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 101847,
+      "hash": "sha256:89759c913d2f6583ce1bffe8a8b0a2d3deaca870805e45e734e66d3f33ed2c9f"
     },
     {
       "name": "households_01_budgets_social_groups_1965_1990",
@@ -3041,7 +3077,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 264572,
+      "hash": "sha256:e3082ba5cfb24e80e68a6ef4e2c3f541baacb0cbac8cb254fc507e46ad16bb13"
     },
     {
       "name": "housing_01_dwellings_utilities_censuses_1956_1985",
@@ -3128,7 +3166,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 122897,
+      "hash": "sha256:23f2a6d593b323b85af16c5db8293174b0125c6f47837749484a3f4b088d389d"
     },
     {
       "name": "living_standards_02_wage_income_inequality_1989",
@@ -3205,7 +3245,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 62367,
+      "hash": "sha256:8a79b78facf44f15a7ef7c84fbb7372f42e6f383f2fa4caca5d4c4fa99c2cc69"
     },
     {
       "name": "sociology_01_town_and_village_1986",
@@ -3277,7 +3319,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 282864,
+      "hash": "sha256:0bd1fea345fb52fbf6add061a47570b61b44c055ea4a25b368cf089a5ac2d1f4"
     },
     {
       "name": "cities_01_urban_population_1946_1991",
@@ -3349,7 +3393,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 23282,
+      "hash": "sha256:9a2a1ef917f2af947b242dbe087d6b302a4b05209efda19d1a9b7a05a917e5c3"
     },
     {
       "name": "oblasti_01_9_oblasti_panel_1987_1991",
@@ -3486,7 +3532,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 28374,
+      "hash": "sha256:b61200484907ec46cdb32a83bfb4823e0203ceadddc6fd9c43e5578f5a120c31"
     },
     {
       "name": "okruzi_01_28_okruzi_panel_1960_1986",
@@ -3623,7 +3671,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 116682,
+      "hash": "sha256:333dd39202f0349b91e3e3be1390c19bbdaa97975ec12a51cf71541ab1643d0a"
     },
     {
       "name": "region_crosswalk_1946_1991",
@@ -3715,7 +3765,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 11740,
+      "hash": "sha256:a7e5f967044700e83ffd45910e4835b5b1d7a5ac846db1d90e43d26d60308805"
     },
     {
       "name": "intl_01_cmea_oecd_macro_living_standards_1960_1990",
@@ -3842,7 +3894,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 136900,
+      "hash": "sha256:f8f9aeaef465405f81b785df2658f113886bfe52b7b34cb4c13f518d68be4123"
     },
     {
       "name": "intl_02_world_vital_stats_comparative_1960_1990",
@@ -3939,7 +3993,9 @@
             "description": "Source note"
           }
         ]
-      }
+      },
+      "bytes": 143520,
+      "hash": "sha256:8769eacfc336d8bcb1e1e5556fc657d77a7972cb6f4471e9084a0fce18a0eb20"
     }
   ]
 }

@@ -2,12 +2,31 @@ Creative Commons Attribution 4.0 International (CC BY 4.0)
 
 Copyright (c) 2026 Vladimir Valovski, Sofia University "St. Kliment Ohridski"
 ORCID: https://orcid.org/0009-0000-6215-0707
+Concept DOI: https://doi.org/10.5281/zenodo.25501525
 
-This CC BY 4.0 license applies strictly to the curated structured datasets (CSV,
-SPSS, Excel), schemas, verification scripts, and documentation authored by the
-curator. Original primary printed publications of the Central Statistical Office
-(TsSU) / National Statistical Institute of Bulgaria (NSI Digital Library:
-https://statlib.nsi.bg/bg) remain official public state statistical acts; no
-third-party NSI page scans or PDFs are redistributed in this repository.
+Scope of License & Public-Domain Source Carve-Out
+--------------------------------------------------
+This Creative Commons Attribution 4.0 International (CC BY 4.0) license applies
+exclusively to the curated tabular datasets (CSV, Excel, SPSS .sav, OWID/Gapminder derived exports), schemas
+(datapackage.json, codebook_master.csv), verification/ETL scripts, and
+documentation authored for this repository.
+
+You are free to:
+- Share — copy and redistribute the material in any medium or format for any
+  purpose, even commercially.
+- Adapt — remix, transform, and build upon the material for any purpose, even
+  commercially.
+
+Under the following terms:
+- Attribution — You must give appropriate credit (cite Vladimir Valovski, 2026,
+  https://doi.org/10.5281/zenodo.25501525, and the Central Statistical Office (TsSU) / National Statistical Institute of Bulgaria (NSI)), provide a link to the license,
+  and indicate if changes were made.
+
+No original third-party page scans or facsimile PDFs from the National
+Statistical Institute of Bulgaria (NSI) Digital Library are redistributed in this
+repository. The underlying historical publications (1943–1991) are official state
+statistical publications in the public domain under Article 4 of the Bulgarian
+Copyright and Neighboring Rights Act (ЗАПСП), accessible directly at
+https://statlib.nsi.bg/bg via the source URLs in catalog.csv.
 
 Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
