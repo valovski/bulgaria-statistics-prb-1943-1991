@@ -3,7 +3,7 @@ type: dataset
 message: "If you use this dataset collection in academic research, please cite it using the metadata below."
 title: "Statistical Dataset Collection of the People's Republic of Bulgaria (1943–1991)"
 version: "0.9.1-alpha"
-date-released: "2026-12-21"
+date-released: "2026-12-27"
 doi: "10.5281/zenodo.25501525"
 url: "https://doi.org/10.5281/zenodo.25501525"
 license: CC-BY-4.0
