@@ -21,7 +21,7 @@
 | 8 | `electricity_mln_kwh` | integer | `scale` | `printed_primary` | Електроенергия (Милиони киловатчасове) | — | Electricity production (million kWh) | — | — | 3 | `4657`, `19513`, `25235` |
 | 9 | `electricity_per_capita_kwh` | integer | `scale` | `curator_derived` | — | — | Electricity production per capita (kWh, derived from total and mid-year population) | **D2:** 1000 * electricity_mln_kwh / pop_mid_ths | — | 3 | `592`, `2298`, `2894` |
 | 10 | `steel_ths_t` | integer | `scale` | `printed_primary` | Стомана (Хиляди тонове) | — | Steel production (thousand tonnes) | — | — | 49 | `253`, `1800`, `2265` |
-| 11 | `steel_per_capita_kg` | integer | `scale` | `curator_derived` | — | — | Steel production per capita (kg, derived from total and mid-year population) | **D2:** 1000 * crude_steel_ths_t / pop_mid_ths | — | 49 | `32`, `212`, `260` |
+| 11 | `steel_per_capita_kg` | integer | `scale` | `curator_derived` | — | — | Steel production per capita (kg, derived from total and mid-year population) | **D2:** 1000 * steel_ths_t / pop_mid_ths | — | 49 | `32`, `212`, `260` |
 | 12 | `cement_ths_t` | integer | `scale` | `printed_primary` | Цимент (Хиляди тонове) | — | Cement production (thousand tonnes) | — | — | 4 | `1586`, `3668`, `4358` |
 | 13 | `wheat_yield_kg_ha` | integer | `scale` | `printed_agg_rate` | — | — | Wheat yield (kg per hectare) | — | — | 90 | `3290`, `3970`, `2870` |
 | 14 | `meat_ths_t` | integer | `scale` | `printed_primary` | — | — | Meat production (thousand tonnes) | — | — | 60 | `553`, `651`, `723` |
@@ -40,6 +40,6 @@
 The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
 
 - **`electricity_per_capita_kwh` (`D2`):** 1000 * electricity_mln_kwh / pop_mid_ths
-- **`steel_per_capita_kg` (`D2`):** 1000 * crude_steel_ths_t / pop_mid_ths
+- **`steel_per_capita_kg` (`D2`):** 1000 * steel_ths_t / pop_mid_ths
 - **`meat_per_capita_kg` (`D2`):** 1000 * meat_ths_t / pop_mid_ths
 - **`milk_per_capita_kg` (`D2`):** 1000 * milk_ths_t / pop_mid_ths
