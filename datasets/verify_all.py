@@ -173,7 +173,7 @@ assert_true(len(ed1) == 47, f"education_01 expected 47 rows, got {len(ed1)}")
 for r in ed1:
     yr = int(r["year"])
     stu_parts = [ival(r, c) for c in ("general_students_n", "special_students_n", "vocational_tech_students_n", "technicum_art_students_n", "semi_higher_students_n", "higher_edu_students_total")]
-    tot_stu = ival(r, "total_students_all_levels")
+    tot_stu = ival(r, "total_students_excl_kindergartens")
     if all(x is not None for x in stu_parts) and tot_stu is not None:
         assert_true(sum(stu_parts) == tot_stu, f"education_01 {yr}: student sum {sum(stu_parts)} != {tot_stu}")
 quirk("L01.10 Education 01: 1946/47 printed total schools incl. KG=10,022 vs category sum 10,017; SG 1960/1963/1970 minor sub-row typos verified via later SG revisions")

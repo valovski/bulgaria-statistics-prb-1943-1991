@@ -1,0 +1,58 @@
+# Per-Table Diplomatic Codebook: `labor_02_female_employment_pensions_1948_1991.csv`
+
+- **Primary CSV:** [`datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv`](../../01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv) (`44` rows × `39` columns)
+- **Layer:** `01_national_time_series`
+- **Printed Title (BG):** 2. Пенсии (SG 1959, p. 226); 4. Изплатени пенсии, брой и среден годишен размер на пенсиите (SG 1962, p. 325); 2. Относително тегло на жените от общия брой на работниците и служещите по отрасли (SG 1960, p. 71); 3. Жени — работници и служещи на 1. VIII. по отрасли (SG 1970, p. 68)
+- **Printed Title (FR):** —
+- **Source Volume / Pages:** NSI010001872_p226_pdf256; NSI010002039_p325_pdf361; NSI010001872_p226_pdf256; NSI010001934_p71_pdf089; NSI010001872_p226_pdf256; NSI010001934_p71_pdf089; NSI010001872_p226_pdf256; NSI010002039_p325_pdf361 (+ 24 more refs)
+- **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
+
+## Variable Dictionary (1:1 Diplomatic Column Mapping)
+
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+|---:|---|---|---|---:|---|---|---|---|---|---:|---|
+| 1 | `year` | integer | `scale` | `structural_key` | Години | — | Years | — | — | 0 | `1948`, `1949`, `1950` |
+| 2 | `flag_currency_regime` | string | `nominal` | `structural_key` | — | — | Currency regime flag (curator-assigned) | — | — | 0 | `pre_1952_old_lev`, `1952_1961_reform_lev`, `1962_1991_new_lev` |
+| 3 | `female_workers_employees_total_n` | integer | `scale` | `printed_agg_rate` | Жени — работници и служещи на 1. VIII.: Общо | — | Women — workers and employees as of 1 August: total (persons) | — | — | 14 | `237172`, `329238`, `437268` |
+| 4 | `female_workers_employees_total_pct` | numeric | `scale` | `printed_agg_rate` | Относително тегло на жените от общия брой на работниците и служещите: Общо (Проценти) | — | Relative share of women in total number of workers and employees: total (%) | — | — | 7 | `27.4`, `25.8`, `27.7` |
+| 5 | `female_workers_employees_industry_n` | integer | `scale` | `printed_primary` | Жени — работници и служещи на 1. VIII.: Промишленост | — | Women — workers and employees as of 1 August: industry (persons) | — | — | 19 | `199336`, `290208`, `378306` |
+| 6 | `female_workers_employees_industry_pct` | numeric | `scale` | `printed_agg_rate` | Относително тегло на жените от общия брой на работниците и служещите: Промишленост (Проценти) | — | Relative share of women in total number of workers and employees: industry (%) | — | — | 12 | `27.8`, `30.3`, `32.8` |
+| 7 | `female_workers_employees_construction_n` | integer | `scale` | `printed_primary` | Жени — работници и служещи на 1. VIII.: Строителство | — | Women — workers and employees as of 1 August: construction (persons) | — | — | 19 | `6607`, `13602`, `27547` |
+| 8 | `female_workers_employees_construction_pct` | numeric | `scale` | `printed_agg_rate` | Относително тегло на жените от общия брой на работниците и служещите: Строителство (Проценти) | — | Relative share of women in total number of workers and employees: construction (%) | — | — | 12 | `4.2`, `4.5`, `6.1` |
+| 9 | `female_workers_employees_agriculture_n` | integer | `scale` | `printed_primary` | Жени — работници и служещи на 1. VIII.: Селско стопанство | — | Women — workers and employees as of 1 August: agriculture (persons) | — | — | 19 | `26803`, `66017`, `144220` |
+| 10 | `female_workers_employees_agri_forestry_pct` | numeric | `scale` | `printed_agg_rate` | Относително тегло на жените от общия брой на работниците и служещите: Селско и горско стопанство (Проценти) | — | Relative share of women in total number of workers and employees: agriculture and forestry (%) | — | — | 12 | `23.2`, `18.9`, `19.7` |
+| 11 | `female_workers_employees_transport_n` | integer | `scale` | `printed_primary` | Жени — работници и служещи на 1. VIII.: Транспорт | — | Women — workers and employees as of 1 August: transport (persons) | — | — | 19 | `7901`, `10873`, `19563` |
+| 12 | `female_workers_employees_transport_pct` | numeric | `scale` | `printed_agg_rate` | Относително тегло на жените от общия брой на работниците и служещите: Транспорт (Проценти) | — | Relative share of women in total number of workers and employees: transport (%) | — | — | 12 | `13.8`, `9.7`, `6.9` |
+| 13 | `female_workers_employees_trade_supply_n` | integer | `scale` | `printed_primary` | Жени — работници и служещи на 1. VIII.: Търговия, материално-техническо снабдяване и изкупуване | — | Women — workers and employees as of 1 August: trade, material-technical supply and procurement (persons) | — | — | 19 | `44423`, `61918`, `97881` |
+| 14 | `female_workers_employees_trade_supply_pct` | numeric | `scale` | `printed_agg_rate` | Относително тегло на жените от общия брой на работниците и служещите: Търговия, изкупуване и мат.-техн. снабдяване (Проценти) | — | Relative share of women in total number of workers and employees: trade, procurement and material-technical supply (%) | — | — | 12 | `23.0`, `33.8`, `33.9` |
+| 15 | `female_workers_employees_education_culture_n` | integer | `scale` | `printed_primary` | Жени — работници и служещи на 1. VIII.: Просвета, култура и изкуство | — | Women — workers and employees as of 1 August: education, culture and arts (persons) | — | — | 19 | `66251`, `79390`, `112748` |
+| 16 | `female_workers_employees_educ_sci_culture_pct` | numeric | `scale` | `printed_agg_rate` | Относително тегло на жените от общия брой на работниците и служещите: Просвета, наука, изкуство и култура (Проценти) | — | Relative share of women in total number of workers and employees: education, science, arts and culture (%) | — | — | 21 | `51.6`, `54.3`, `56.8` |
+| 17 | `female_workers_employees_education_only_pct` | numeric | `scale` | `printed_agg_rate` | — | — | Share of women in workers and employees: education only (%) | — | — | 32 | `68.9`, `72.0`, `74.5` |
+| 18 | `female_workers_employees_culture_only_pct` | numeric | `scale` | `printed_agg_rate` | — | — | Share of women in workers and employees: culture only (%) | — | — | 32 | `47.0`, `53.2`, `56.6` |
+| 19 | `female_workers_employees_health_social_n` | integer | `scale` | `printed_primary` | Жени — работници и служещи на 1. VIII.: Здравеопазване, социално осигуряване и физкултура | — | Women — workers and employees as of 1 August: healthcare, social insurance and physical culture (persons) | — | — | 19 | `32972`, `41837`, `61587` |
+| 20 | `female_workers_employees_health_social_pct` | numeric | `scale` | `printed_agg_rate` | Относително тегло на жените от общия брой на работниците и служещите: Здравеопазване, физкултура и социално осигуряване (Проценти) | — | Relative share of women in total number of workers and employees: healthcare, physical culture and social insurance (%) | — | — | 12 | `57.9`, `60.6`, `61.2` |
+| 21 | `female_workers_employees_admin_n` | integer | `scale` | `printed_primary` | Жени — работници и служещи на 1. VIII.: Управление | — | Women — workers and employees as of 1 August: administration (persons) | — | — | 19 | `14879`, `13407`, `13395` |
+| 22 | `female_workers_employees_admin_pct` | numeric | `scale` | `printed_agg_rate` | Относително тегло на жените от общия брой на работниците и служещите: Управление (Проценти) | — | Relative share of women in total number of workers and employees: administration (%) | — | — | 12 | `24.5`, `26.2`, `25.6` |
+| 23 | `total_pensions_ths` | integer | `scale` | `printed_agg_rate` | Пенсии (хиляди броя): Общо | — | Pensions: total (thousands) | — | — | 0 | `763`, `779`, `795` |
+| 24 | `work_service_old_age_disability_pensions_ths` | integer | `scale` | `printed_primary` | Изслужено време, инвалидност поради общо заболяване и трудова злополука | — | Length of service, disability due to general illness and occupational injury pensions (thousands) | — | — | 0 | `85`, `91`, `99` |
+| 25 | `old_age_only_pensions_ths` | integer | `scale` | `printed_primary` | — | — | Old-age only pensions (thousands) | — | — | 34 | `67`, `71`, `76` |
+| 26 | `general_work_disability_pensions_ths` | integer | `scale` | `printed_primary` | — | — | General and work disability pensions (thousands) | — | — | 34 | `18`, `20`, `23` |
+| 27 | `agricultural_tkzs_pensions_ths` | integer | `scale` | `printed_primary` | Земеделски | — | Agricultural pensions (thousands) | — | — | 0 | `585`, `594`, `601` |
+| 28 | `war_civil_disability_pensions_ths` | integer | `scale` | `curator_derived` | Военноинвалидни; Гражданскоинвалидни | — | War-disabled and civil-disabled pensions (thousands) | **D1:** Sum of printed war-disabled (Военноинвалидни) + civil-disabled (Гражданскоинвалидни) pension series | — | 0 | `84`, `83`, `75` |
+| 29 | `peoples_merit_pensions_ths` | integer | `scale` | `printed_primary` | Народни и за особени заслуги | — | People's and special merit pensions (thousands) | — | — | 0 | `8`, `9`, `10` |
+| 30 | `social_pensions_ths` | integer | `scale` | `printed_primary` | — | — | Social pensions (thousands) | — | — | 25 | `13`, `33`, `36` |
+| 31 | `total_pension_expenditure_mln_leva` | numeric | `scale` | `printed_agg_rate` | Изплатени пенсии — милиони лева: Общо | — | Paid pensions: total (million leva) | — | — | 0 | `45.3`, `54.2`, `63.2` |
+| 32 | `work_service_pension_exp_mln_leva` | numeric | `scale` | `printed_primary` | Изплатени пенсии — милиони лева: Изслужено време, инвалидност поради общо заболяване и трудова злополука | — | Paid pensions: length of service, disability due to general illness and occupational injury (million leva) | — | — | 0 | `12.5`, `18.2`, `23.8` |
+| 33 | `agricultural_pension_exp_mln_leva` | numeric | `scale` | `printed_primary` | Изплатени пенсии — милиони лева: Земеделски | — | Paid pensions: agricultural (million leva) | — | — | 0 | `22.5`, `22.8`, `23.1` |
+| 34 | `avg_annual_pension_leva` | integer | `scale` | `printed_agg_rate` | Изплатени пенсии, брой и среден годишен размер на пенсиите | — | Average annual amount of pensions (leva) | — | — | 5 | `59`, `85`, `98` |
+| 35 | `avg_annual_pension_incl_comp_leva` | integer | `scale` | `printed_agg_rate` | — | — | Average annual amount of pensions including compensations (leva) | — | — | 42 | `1680`, `5157` |
+| 36 | `avg_annual_pension_work_service_leva` | integer | `scale` | `printed_agg_rate` | — | — | Average annual amount of length-of-service/old-age/disability pensions (leva) | — | — | 6 | `147`, `247`, `345` |
+| 37 | `avg_annual_pension_agricultural_leva` | integer | `scale` | `printed_agg_rate` | — | — | Average annual amount of agricultural pensions (leva) | — | — | 6 | `38`, `24`, `64` |
+| 38 | `source_ref` | string | `nominal` | `structural_key` | — | — | Source reference identifier | — | — | 0 | `NSI010001872_p226_pdf256; NS...`, `NSI010001872_p226_pdf256`, `NSI010001934_p71_pdf089; NSI...` |
+| 39 | `source_note` | string | `nominal` | `structural_key` | — | — | Source note | — | — | 0 | `[Pensions] SG 1959 breaks ou...`, `[Pensions] SG 1959 old-age=7...`, `[Female emp] Female total as...` |
+
+## Curator-Derived Variables in This Table (4-Class Policy D1–D4)
+
+The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
+
+- **`war_civil_disability_pensions_ths` (`D1`):** Sum of printed war-disabled (Военноинвалидни) + civil-disabled (Гражданскоинвалидни) pension series

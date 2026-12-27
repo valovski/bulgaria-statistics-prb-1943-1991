@@ -27,7 +27,7 @@
 ## Готови формати и документация
 
 - **Формати за анализ:** `28` UTF-8 CSV таблици · `28` IBM SPSS `.sav` файла ([`README_SPSS.md`](datasets/README_SPSS.md)) · `4` Excel `.xlsx` книги + `load_datasets.py` / `load_datasets.R` ([`README_EXCEL_R_PYTHON.md`](datasets/README_EXCEL_R_PYTHON.md)) · OWID & Gapminder експорти ([`README_OWID_GAPMINDER.md`](datasets/exports/owid_gapminder/README_OWID_GAPMINDER.md)) · [`datapackage.json`](datapackage.json) · [`SHA256SUMS.txt`](SHA256SUMS.txt).
-- **Основна документация:** [`datasets/METHODOLOGY_BG.md`](datasets/METHODOLOGY_BG.md) (пълна методология на български) · [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md) (английска методология) · [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) · [`datasets/ARCHIVAL_FOOTNOTES.md`](datasets/ARCHIVAL_FOOTNOTES.md) · [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md) · [`datasets/DATA_COVERAGE_MATRIX.md`](datasets/DATA_COVERAGE_MATRIX.md) · [`CHANGELOG.md`](CHANGELOG.md) · [`CROSS_DOI_GUIDE.md`](CROSS_DOI_GUIDE.md).
+- **Основна документация:** [`datasets/METHODOLOGY_BG.md`](datasets/METHODOLOGY_BG.md) (пълна методология на български) · [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md) (английска методология) · [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) + [`datasets/codebook_master.csv`](datasets/codebook_master.csv) (`datasets/codebooks/`) · [`datasets/ARCHIVAL_FOOTNOTES.md`](datasets/ARCHIVAL_FOOTNOTES.md) · [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md) · [`datasets/DATA_COVERAGE_MATRIX.md`](datasets/DATA_COVERAGE_MATRIX.md) · [`CHANGELOG.md`](CHANGELOG.md) · [`CROSS_DOI_GUIDE.md`](CROSS_DOI_GUIDE.md).
 
 ## Цитиране и лиценз
 

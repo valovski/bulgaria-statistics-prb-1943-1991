@@ -50,7 +50,7 @@ Always check the panel-filter and currency-regime rules below before running `SU
 GET FILE='01_national_time_series/spss/labor_02_female_employment_pensions_1948_1991.sav'.
 TEMPORARY.
 SELECT IF (flag_currency_regime = '1962_1991_new_lev').
-DESCRIPTIVES VARIABLES=female_emp_total_pct avg_pension_annual_leva.
+DESCRIPTIVES VARIABLES=female_workers_employees_total_pct avg_pension_annual_leva.
 
 * Example 2: 28-Okruzi regional urbanization in 1985.
 GET FILE='03_regions/spss/okruzi_01_28_okruzi_panel_1960_1986.sav'.
