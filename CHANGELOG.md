@@ -4,7 +4,13 @@ All notable methodological revisions, archival discoveries, verification milesto
 
 ---
 
-## [v0.9.1-alpha] — 2026-12-27
+## [v0.9.1-alpha] — 2026-12-28
+
+### 100% Verbatim Header Backfill, Semantic-Drift Remediation, Source-Hallucination Audit & 1:1 Doc Unification (2026-12-28)
+- **100.00% Verbatim Printed Header Coverage (`498/498` printed variables):** Completed full visual backfill across all `28` DOI #3 tables (`0` missing or placeholder BG headers anywhere in `codebook_master.csv`, including all `10` off-crop tables and full Master Panel inheritance).
+- **Semantic-Drift & `curator_derived` Remediation:** Renamed `cons_bread_flour_kg` → `cons_bread_bakery_kg` (`Хляб и хлебни изделия — кг`) atomically across `living_standards_01`, `prb_master_panel`, `master_panel_provenance.csv`, `.sav`, `.xlsx`, `datapackage.json`, and codebooks; reclassified `19` source columns (+ `10` mirrored Master Panel columns) involving deterministic unit scaling (`D3`: `wheat_yield_kg_ha`, `gdp_real_growth_prev_yr_pct`, `retail_trade_mln_leva`, `radio/tv_subscribers_ths`, `divorce_rate_per1000`, `tobacco_products_ths_t`, `employed_total_ths`, `chem_fertilizers_active_ths_t`, `savings_total_mln_leva`), multi-row sums (`D1`: `nmp_share_transport_comms_pct`, `emp_other_persons`, `deaths_tb`, `deaths_other`, `general_work_disability_pensions_ths`), or ratio derivations (`D2`: `unemployment_rate_pct`, `socialist_sector_arable_land_pct`, `personal_private_plots_arable_land_pct`) to `curator_derived` with exact formulas (100% excluded from `sample_blind_audit.py`). Documented the `1980` `emp_education_persons` structural break, `rpi_prev_yr_pct` 3-index stitch, and `chem_fertilizers` deliveries→consumption shift in `codebook_master.csv` and `ARCHIVAL_FOOTNOTES.md`.
+- **Source-Citation & Hallucination Audit (`12,214` NSI IDs + `20,704` page checks):** Verified all `83/83` `catalog.csv` PDFs physically on disk (`0` missing/out-of-bounds) and normalized `"SG 1949"` shorthand to `"SG 1947-1948 (pub. 1949)"` in `codebook_master.csv`.
+- **1:1 Cross-DOI Documentation Unification:** Unified `README.md`, `README_BG.md`, `datasets/METHODOLOGY_EN.md`, and `datasets/METHODOLOGY_BG.md` across DOIs #1–#3 into an identical 10-section / 22-subsection (`1.1–10.2`) and 5-table architecture; regenerated all `28` standalone codebooks, consolidated `CODEBOOK.md`, and refreshed pure-LF `SHA256SUMS.txt`.
 
 ### Diplomatic Header Audit, Semantic-Drift Elimination & Standalone Codebooks (2026-12-27)
 - **100% Visual Printed-Header Audit (Google Gemini Hydrogen, Dec 2026):** Audited rendered header crops for all **`27` primary source tables** (`590` source columns) in DOI #3 as part of the pooled `135`-table (`2,768`-column) archive-wide visual check (pre-fix drift in DOI #3: **`49/590` columns = `8.31%`** across `10/27` tables = `37.0%`; pooled 3-DOI drift: `148/2,768` = `5.35%`).

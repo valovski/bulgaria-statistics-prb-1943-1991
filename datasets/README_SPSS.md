@@ -1,4 +1,4 @@
-# IBM SPSS Statistics — User Guide & Variable Specification (`v1.0.0`, 28 `.sav` Files)
+# IBM SPSS Statistics — User Guide & Variable Specification — DOI #3 (`v0.9.1-alpha`, 28 `.sav` Files)
 
 All **28 `.sav` files** across `01_national_time_series/spss/`, `02_censuses_and_surveys/spss/`, `03_regions/spss/`, and `04_international/spss/` are native UTF-8 IBM SPSS datasets built and verified 1:1 against their primary CSV tables via `pyreadstat`.
 

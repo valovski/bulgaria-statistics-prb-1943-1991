@@ -1,4 +1,4 @@
-# CSV, Excel, R, Python & Frictionless Data Guide (`v1.0.0`)
+# CSV, Excel, R, Python & Frictionless Data Guide — DOI #3 (`v0.9.1-alpha`)
 
 This guide specifies file formats, encodings, missing-value semantics, Excel workbook layout, OWID/Gapminder exports, and reproducible loading workflows for `bulgaria-statistics-prb-1943-1991` (DOI #3, `1943–1991`).
 
@@ -73,7 +73,7 @@ okruzi_sav <- read_sav("datasets/03_regions/spss/okruzi_01_28_okruzi_panel_1960_
 
 ---
 
-## 6. Frictionless Data Package (`datapackage.json`) & Checksums (`SHA256SUMS.txt`)
+## 6. Frictionless Data Package (`datapackage.json`), Verification & Checksums (`SHA256SUMS.txt`)
 
 - [`../datapackage.json`](../datapackage.json) follows **Frictionless Data Package 1.0**, declaring field types, `missingValues: [""]`, row counts, CC BY 4.0 license, and creator ORCID for all 28 primary CSVs.
 - [`../SHA256SUMS.txt`](../SHA256SUMS.txt) provides Unix-LF SHA-256 checksums for every primary CSV, Excel workbook, SPSS `.sav`, OWID/Gapminder export, `datapackage.json`, and `catalog.csv`.

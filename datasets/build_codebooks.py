@@ -28,7 +28,7 @@ IS_DOI1 = os.path.exists(os.path.join(HERE, "exports", "gapminder"))
 IS_DOI3 = os.path.exists(os.path.join(HERE, "01_national_time_series", "prb_master_panel_1943_1991.csv"))
 
 
-DERIVATION_POLICY_BLOCK = """## Diplomatic Codebook Standard & 4-Class Derivation Policy (D1–D4)
+DERIVATION_POLICY_BLOCK = """## 2. Diplomatic Codebook Standard & 4-Class Derivation Policy (D1–D4)
 
 Every variable across all primary CSVs is governed by two strict archival standards enforced by `datasets/audit_integrity.py` and generated deterministically from [`codebook_master.csv`](codebook_master.csv) via [`build_codebooks.py`](build_codebooks.py):
 
@@ -121,11 +121,9 @@ def main():
     # 2. Regenerate consolidated datasets/CODEBOOK.md
     old_cb = open(CODEBOOK_MD, encoding="utf-8").read()
     if IS_DOI1:
-        marker = "## 7. Complete 1:1 Per-Table Variable Dictionary"
-    elif IS_DOI3:
-        marker = "## Complete 1:1 Per-Table Variable Dictionary"
+        marker = "## 6. Complete 1:1 Per-Table Variable Dictionary"
     else:
-        marker = "## 3. Complete Variable Inventory"
+        marker = "## 5. Complete 1:1 Per-Table Variable Dictionary"
 
     idx = old_cb.find(marker)
     if idx == -1:
@@ -133,7 +131,7 @@ def main():
     prefix = old_cb[:idx].rstrip()
 
     # Replace or insert Diplomatic Codebook Standard & 4-Class Derivation Policy cleanly
-    pol_marker = "## Diplomatic Codebook Standard & 4-Class Derivation Policy (D1–D4)"
+    pol_marker = "## 2. Diplomatic Codebook Standard & 4-Class Derivation Policy (D1–D4)"
     if pol_marker in prefix:
         p_start = prefix.find(pol_marker)
         # Find next ## heading after p_start
@@ -145,7 +143,7 @@ def main():
             prefix = prefix[:p_start].rstrip() + "\n\n" + DERIVATION_POLICY_BLOCK.strip()
     else:
         # Insert right after Variable Provenance Taxonomy table (before next ## )
-        vpt = prefix.find("## Variable Provenance Taxonomy")
+        vpt = prefix.find("## 1. Variable Provenance Taxonomy")
         if vpt != -1:
             m_next = re.search(r"\n## ", prefix[vpt + 10:])
             if m_next:

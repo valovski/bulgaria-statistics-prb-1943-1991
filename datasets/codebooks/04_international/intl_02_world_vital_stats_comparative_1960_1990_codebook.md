@@ -21,11 +21,11 @@
 | 8 | `death_rate_per_1000` | numeric | `scale` | `printed_agg_rate` | Умрели на 1 000 души от населението | — | Deaths per 1,000 population | — | — | 17 | `8.6`, `8.8`, `9.0` |
 | 9 | `natural_increase_per_1000` | numeric | `scale` | `curator_derived` | — | — | Natural increase per 1,000 population (birth rate minus death rate) | **D2:** birth_rate_per_1000 - death_rate_per_1000 | — | 22 | `13.8`, `10.9`, `11.6` |
 | 10 | `infant_mortality_per_1000` | numeric | `scale` | `printed_agg_rate` | Умрели деца на възраст до 1 година на 1 000 живородени | — | Deaths of children under age 1 year per 1,000 live births | — | — | 70 | `20.2`, `18.5`, `17.9` |
-| 11 | `marriage_rate_per_1000` | numeric | `scale` | `printed_agg_rate` | — | — | Marriage rate per 1,000 population | — | — | 93 | `7.3`, `8.3`, `9.3` |
-| 12 | `divorce_rate_per_1000` | numeric | `scale` | `printed_agg_rate` | — | — | Divorce rate per 1,000 population | — | — | 145 | `0.65`, `0.75`, `0.98` |
+| 11 | `marriage_rate_per_1000` | numeric | `scale` | `printed_agg_rate` | I. ТЕРИТОРИЯ И НАСЕЛЕНИЕ  /  11. Бракове и бракоразводи  /  (На 1000 човека от населението)  /  Сключени бракове | — | Marriage rate per 1,000 population | — | — | 93 | `7.3`, `8.3`, `9.3` |
+| 12 | `divorce_rate_per_1000` | numeric | `scale` | `printed_agg_rate` | I. ТЕРИТОРИЯ И НАСЕЛЕНИЕ  /  11. Бракове и бракоразводи  /  (На 1000 човека от населението)  /  Бракоразводи | — | Divorce rate per 1,000 population | — | SG 1980 p. 606 footnote 1: Законът не предвижда „развод“ в смисъла, използуван тук (for selected countries). | 145 | `0.65`, `0.75`, `0.98` |
 | 13 | `life_exp_period` | string | `nominal` | `structural_key` | — | — | Life expectancy reference period | — | — | 258 | `1960-62`, `1965-67`, `1987` |
-| 14 | `life_exp_male` | numeric | `scale` | `printed_agg_rate` | — | — | Life expectancy at birth, male (years) | — | — | 258 | `67.92`, `67.63`, `73.03` |
-| 15 | `life_exp_female` | numeric | `scale` | `printed_agg_rate` | — | — | Life expectancy at birth, female (years) | — | — | 258 | `74.18`, `74.15`, `79.46` |
+| 14 | `life_exp_male` | numeric | `scale` | `printed_agg_rate` | I. ТЕРИТОРИЯ И НАСЕЛЕНИЕ  /  10. Средна продължителност на предстоящия живот  /  Години на  /  мъжете | — | Life expectancy at birth, male (years) | — | — | 258 | `67.92`, `67.63`, `73.03` |
+| 15 | `life_exp_female` | numeric | `scale` | `printed_agg_rate` | I. ТЕРИТОРИЯ И НАСЕЛЕНИЕ  /  10. Средна продължителност на предстоящия живот  /  Години на  /  жените | — | Life expectancy at birth, female (years) | — | — | 258 | `74.18`, `74.15`, `79.46` |
 | 16 | `source_ref` | string | `nominal` | `structural_key` | — | — | Source reference identifier | — | — | 0 | `NSI010003535_p595_pdf652; NS...`, `NSI010004437_p372_pdf404; NS...`, `NSI010004437_p372_pdf404` |
 | 17 | `source_note` | string | `nominal` | `structural_key` | — | — | Source note | — | — | 0 | `Secondary UN Demographic Yea...` |
 

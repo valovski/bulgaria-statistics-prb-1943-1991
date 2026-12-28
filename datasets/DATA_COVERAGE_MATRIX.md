@@ -1,4 +1,4 @@
-# Data Coverage Matrix — People's Republic of Bulgaria (1943–1991)
+# Data Coverage Matrix — DOI #3: People's Republic of Bulgaria (`1943–1991`, `v0.9.1-alpha`)
 
 Summary of thematic, temporal, and geographic coverage across all **`28` primary CSV tables** in `bulgaria-statistics-prb-1943-1991`. For the complete 83-volume NSI source inventory and variable-level Master Panel provenance, see [`PROVENANCE_AND_EXCLUSIONS.md`](PROVENANCE_AND_EXCLUSIONS.md) and [`master_panel_provenance.csv`](master_panel_provenance.csv).
 

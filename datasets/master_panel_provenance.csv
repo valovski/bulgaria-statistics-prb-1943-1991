@@ -80,7 +80,7 @@ cons_meat_kg,01_national_time_series/tables/living_standards_01_consumption_dura
 cons_milk_liters,01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv,cons_milk_liters,liters/capita,36,1952,1991,Annual per-capita consumption of milk and dairy (liters)
 cons_eggs_n,01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv,cons_eggs_n,eggs/capita,38,1952,1991,Annual per-capita consumption of eggs (count)
 cons_sugar_kg,01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv,cons_sugar_kg,kg/capita,36,1952,1991,Annual per-capita consumption of sugar (kg)
-cons_bread_flour_kg,01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv,cons_bread_flour_kg,kg/capita,22,1952,1991,Annual per-capita consumption of bread and flour products (kg)
+cons_bread_bakery_kg,01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv,cons_bread_bakery_kg,kg/capita,22,1952,1991,Annual per-capita consumption of bread and flour products (kg)
 durables_tvs_per100hh,01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv,durables_tvs_per100hh,per 100 households,16,1965,1991,Television sets per 100 households
 durables_washers_per100hh,01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv,durables_washers_per100hh,per 100 households,16,1965,1991,Washing machines per 100 households
 durables_fridges_per100hh,01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv,durables_fridges_per100hh,per 100 households,16,1965,1991,Refrigerators per 100 households

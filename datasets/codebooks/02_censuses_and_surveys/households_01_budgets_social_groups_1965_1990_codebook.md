@@ -20,7 +20,7 @@
 | 7 | `item_en` | string | `nominal` | `structural_key` | — | — | Budget item in English | — | — | 0 | `Grand total (total income pl...`, `Total income`, `Wages and salaries` |
 | 8 | `leva_per_household` | integer | `scale` | `printed_agg_rate` | СРЕДНО НА ДОМАКИНСТВО — ЛЕВОВЕ | — | Average per household (leva) | — | — | 0 | `2486`, `2246`, `1453` |
 | 9 | `leva_per_capita` | integer | `scale` | `printed_agg_rate` | СРЕДНО НА ЛИЦЕ — ЛЕВОВЕ | — | Average per person (leva) | — | — | 0 | `691`, `624`, `403` |
-| 10 | `pct_share` | numeric | `scale` | `printed_agg_rate` | — | — | Percentage share (%) | — | — | 234 | `100.0`, `64.6`, `0` |
+| 10 | `pct_share` | numeric | `scale` | `printed_agg_rate` | 12. СТРУКТУРА НА ОБЩИЯ ДОХОД НА ДОМАКИНСТВАТА ПО ИЗТОЧНИЦИ (Проценти)  /  <Година>; 28. СТРУКТУРА НА ОБЩИЯ РАЗХОД НА ДОМАКИНСТВАТА ПО ВИДОВЕ (Проценти)  /  <Година>; 10. СТРУКТУРА НА ОБЩИЯ ДОХОД НА ДОМАКИНСТВАТА ПО ИЗТОЧНИЦИ (Проценти)  /  <Година>; 22. СТРУКТУРА НА ОБЩИЯ РАЗХОД НА ДОМАКИНСТВАТА ПО ГРУПИ РАЗХОДИ (Проценти)  /  <Година> | — | Percentage share (%) | — | — | 234 | `100.0`, `64.6`, `0` |
 | 11 | `source_nsi_id` | string | `nominal` | `structural_key` | — | — | NSI source publication identifier | — | — | 0 | `NSI010004302`, `NSI010004365` |
 | 12 | `source_pages` | string | `nominal` | `structural_key` | — | — | Source page numbers | — | — | 0 | `p. 21 (Tables 11-12)`, `p. 20 (Tables 9-10)`, `p. 22 (Tables 13-14)` |
 | 13 | `source_note` | string | `nominal` | `structural_key` | — | — | Source note | — | — | 0 | `In cash and kind; up to 1981...`, `In cash and kind; 1991 price...`, `In cash and kind; comparable...` |

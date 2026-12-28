@@ -435,7 +435,7 @@
             "description": "Per capita consumption of sugar (kg)"
           },
           {
-            "name": "cons_bread_flour_kg",
+            "name": "cons_bread_bakery_kg",
             "type": "number",
             "description": "Per capita consumption of bread and flour (kg)"
           },
@@ -666,8 +666,8 @@
           }
         ]
       },
-      "bytes": 30375,
-      "hash": "sha256:6b566159717610d2d487a1364e0727bb31e9bbd33c9057c9c4d5e3f34bead2bd"
+      "bytes": 30376,
+      "hash": "sha256:f5aa4715c97d10a02bf80636bdf4c4d2f401263d7632735b914c274e2b563ffa"
     },
     {
       "name": "agriculture_01_collectivization_yields_1944_1991",
@@ -2502,7 +2502,7 @@
             "description": "Per capita consumption of sugar (kg)"
           },
           {
-            "name": "cons_bread_flour_kg",
+            "name": "cons_bread_bakery_kg",
             "type": "number",
             "description": "Per capita consumption of bread and flour (kg)"
           },
@@ -2588,8 +2588,8 @@
           }
         ]
       },
-      "bytes": 11005,
-      "hash": "sha256:dc7a59e12294b5d910ece64491bbee60102425fb5b7948d426909e62d588127d"
+      "bytes": 11006,
+      "hash": "sha256:01b67ec861f77580781e41fdbfd8ab72cac5ca863df226384393a9c3bc628ac3"
     },
     {
       "name": "macro_01_nmp_gdp_accumulation_1948_1991",

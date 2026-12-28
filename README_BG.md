@@ -1,12 +1,12 @@
 # Статистически масиви от данни за Народна република България (1943–1991)
 
-> **[English Version (README.md)](README.md)** · **[Пълна методология на български (METHODOLOGY_BG.md)](datasets/METHODOLOGY_BG.md)** · **[Authoritative English Methodology (METHODOLOGY_EN.md)](datasets/METHODOLOGY_EN.md)**
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25501525.svg)](https://doi.org/10.5281/zenodo.25501525) [![Verify Datasets](https://github.com/valovski/bulgaria-statistics-prb-1943-1991/actions/workflows/verify.yml/badge.svg)](https://github.com/valovski/bulgaria-statistics-prb-1943-1991/actions/workflows/verify.yml) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25501525.svg)](https://doi.org/10.5281/zenodo.25501525) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+> **[English Version (`README.md`)](README.md)** · **[Пълна методология на български (`METHODOLOGY_BG.md`)](datasets/METHODOLOGY_BG.md)** · **[Authoritative English Methodology (`METHODOLOGY_EN.md`)](datasets/METHODOLOGY_EN.md)**
 
-> **Алфа предварително издание (`v0.9.1-alpha` — с AI помощ / неодитирано ръчно):** Всички `28` основни CSV таблици (`4 504` реда, `80 342` клетки от `83` официални тома на ЦСУ/НСИ) са транскрибирани визуално с Google Gemini Neon (`High` ниво, първоначално `Gemini 4 Neon`, дек. 2026 г.) и Google Gemini Hydrogen (дек. 2026 г. — `100%` визуален одит на печатните заглавия на всички `135` таблици; `0%` суров OCR за числа; пълна матрица по компоненти в `datasets/METHODOLOGY_BG.md`) и преминават `2 408` детерминистични проверки (`verify_all.py`) и `4 300+` междуфайлови проверки (`audit_integrity.py`) с `0` грешки, заедно със `100%` визуален одит на уводните методологични бележки и бележките под линия по всички `583/583` уникални цитирани страници. Текстовата документация е чернова с AI помощ, а независимият стратифициран сляп визуален одит от автора (`n = 150` на DOI / `450` общо, `seed = 2026`, 95% ДИ на Clopper–Pearson + тегла на Horvitz–Thompson) и авторската редакция предстоят преди финалната версия `v1.0.0`.
+> **АЛФА ПРЕДВАРИТЕЛНО ИЗДАНИЕ (`v0.9.1-alpha` — С AI ПОМОЩ / НЕОДИТИРАНО РЪЧНО):** Всички `28` основни CSV таблици (`4 504` реда, `80 342` клетки от `83` официални тома на ЦСУ/НСИ) са транскрибирани визуално с **Google Gemini Neon** (ниво `High` — първоначално `Gemini 4 Neon`, дек. 2026 г.) и **Google Gemini Hydrogen** (дек. 2026 г. — визуален одит на печатните заглавия; `0%` суров OCR за числа; пълна матрица в [`datasets/METHODOLOGY_BG.md`](datasets/METHODOLOGY_BG.md)) и преминават `2 408` детерминистични проверки (`verify_all.py`) и `4 300+` междуфайлови проверки (`audit_integrity.py`) с `0` грешки, заедно със `100%` визуален одит на уводните методологични бележки и бележките под линия по всички `583/583` уникални цитирани страници. Текстовата документация е чернова с AI помощ, а независимият стратифициран сляп визуален одит от автора (`n = 150` на DOI / `450` общо за 3-DOI архива, `seed = 2026`, 95% ДИ на Clopper–Pearson + тегла на Horvitz–Thompson) и авторската редакция предстоят преди финалната версия `v1.0.0`.
 
-## Общ преглед на колекцията (DOI #3 · `1943–1991`)
+## 1. Общ преглед на колекцията (DOI #3 · `1943–1991`)
 
 Настоящата колекция предоставя структурирани, машинночетими историко-статистически данни за периода **1943–1991 г.** (военен преход, Народна република България `1946–1990` и начален преход `1990–1991`), извлечени визуално от **83 официални издания на Централното статистическо управление (ЦСУ) и НСИ** ([Дигитална библиотека на НСИ](https://statlib.nsi.bg/bg), описани в [`catalog.csv`](catalog.csv)).
 
@@ -15,21 +15,21 @@
 2. **DOI #2 (`1880–1944`):** Преброявания, анкети и тематични статистически издания — [`10.5281/zenodo.25501203`](https://doi.org/10.5281/zenodo.25501203)
 3. **DOI #3 (`1943–1991`, това хранилище):** Статистически масиви за Народна република България — [`10.5281/zenodo.25501525`](https://doi.org/10.5281/zenodo.25501525)
 
-## Структура на данните (`28` основни CSV таблици в 4 слоя)
+## 2. Структура на данните (`28` основни CSV таблици в 4 слоя)
 
-| Слой | Директория | Брой таблици | Основни теми и времеви обхват |
-|---|---|---:|---|
+| Слой | Директория | Таблици | Основни теми и времеви обхват |
+| :---: | :--- | :---: | :--- |
 | **Слой 01** | `datasets/01_national_time_series/` | `17` | Национален обобщен панел (`1943–1991`, `127` променливи) + 16 годишни серии: население и естествено движение, таблици за смъртност и плодовитост (`1946–1991`), макроикономика (БНС и мост към БВП `1980–1991`), цени и стокооборот на дребно (`1952–1991`), промишленост и енергетика, колективизация и ТКЗС, външна търговия (СИВ/СССР/Запад), заетост и заплати, женски труд и пенсии, жизнен стандарт и спестявания в ДСК, образование, здравеопазване, причини за смъртност (`1960–1991`, МКБ-5/7/8/9), култура/печат/ТВ, престъпност и осъдени, избори/БКП/масови организации |
 | **Слой 02** | `datasets/02_censuses_and_surveys/` | `5` | Всички 5 преброявания на населението (`1946, 1956, 1965, 1975, 1985` — вкл. архивна документация за невключването на етническата принадлежност през `1975/1985`), домакински бюджети по социални групи (`1965–1991`), 4 жилищни преброявания (`1956–1985`), разпределение на заплатите и доходите (`1989`), национално ЕСИ „Градът и селото – 86“ (`N = 10 381`) |
 | **Слой 03** | `datasets/03_regions/` | `4` | Панел на `28` окръга (`1960–1986`), панел на `9` области (`1987–1991`), `52` града с население `≥ 20 000` (`1946–1991`), географски ключ (`13` окръга → `28` окръга → `9` области) |
 | **Слой 04** | `datasets/04_international/` | `2` | Международни сравнителни таблици (СИВ/ОИСР/ООН през ЦСУ): макроикономика и жизнен стандарт (`30` държави, `1960–1990`) и световна демография (`44` държави, `1960–1990`) |
 
-## Готови формати и документация
+## 3. Готови формати и документация
 
-- **Формати за анализ:** `28` UTF-8 CSV таблици · `28` IBM SPSS `.sav` файла ([`README_SPSS.md`](datasets/README_SPSS.md)) · `4` Excel `.xlsx` книги + `load_datasets.py` / `load_datasets.R` ([`README_EXCEL_R_PYTHON.md`](datasets/README_EXCEL_R_PYTHON.md)) · OWID & Gapminder експорти ([`README_OWID_GAPMINDER.md`](datasets/exports/owid_gapminder/README_OWID_GAPMINDER.md)) · [`datapackage.json`](datapackage.json) · [`SHA256SUMS.txt`](SHA256SUMS.txt).
+- **Формати за анализ:** `28` UTF-8 CSV таблици · `28` IBM SPSS `.sav` файла ([`README_SPSS.md`](datasets/README_SPSS.md)) · `4` Excel `.xlsx` книги + `load_datasets.py` / `load_datasets.R` ([`README_EXCEL_R_PYTHON.md`](datasets/README_EXCEL_R_PYTHON.md)) · OWID & Gapminder експорти ([`README_OWID_GAPMINDER.md`](datasets/exports/owid_gapminder/README_OWID_GAPMINDER.md)) · Frictionless [`datapackage.json`](datapackage.json) · [`SHA256SUMS.txt`](SHA256SUMS.txt).
 - **Основна документация:** [`datasets/METHODOLOGY_BG.md`](datasets/METHODOLOGY_BG.md) (пълна методология на български) · [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md) (английска методология) · [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) + [`datasets/codebook_master.csv`](datasets/codebook_master.csv) (`datasets/codebooks/`) · [`datasets/ARCHIVAL_FOOTNOTES.md`](datasets/ARCHIVAL_FOOTNOTES.md) · [`datasets/PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md) · [`datasets/DATA_COVERAGE_MATRIX.md`](datasets/DATA_COVERAGE_MATRIX.md) · [`CHANGELOG.md`](CHANGELOG.md) · [`CROSS_DOI_GUIDE.md`](CROSS_DOI_GUIDE.md).
 
-## Цитиране и лиценз
+## 4. Цитиране и лиценз
 
 Курираните данни, схеми, скриптове и документация се разпространяват под лиценз [CC BY 4.0](LICENSE). Оригиналните официални статистически издания на ЦСУ/НСИ (`1943–1991 г.`) са официални документи в обществено достояние (ЗАПСП, чл. 4) и не се преразпространяват като PDF сканове; всеки ред цитира точния каталожен номер (`NSI01000xxxx`) и страница в [`catalog.csv`](catalog.csv).
 
