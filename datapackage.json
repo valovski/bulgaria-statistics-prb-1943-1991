@@ -1500,8 +1500,8 @@
           }
         ]
       },
-      "bytes": 19167,
-      "hash": "sha256:2c8e381c3106280125f85f2d09c0bb424757a2ed56ae8d4388723cb31b4c4d3f"
+      "bytes": 19164,
+      "hash": "sha256:d43f651331810c6925286b607902c3c11b8de90f7422eacae2089b737be0b4fa"
     },
     {
       "name": "health_01_hospitals_doctors_morbidity_1944_1991",
@@ -1639,8 +1639,8 @@
           }
         ]
       },
-      "bytes": 13995,
-      "hash": "sha256:d9d27999fb66cf5eb5b1a810a8a65f194d9128b75185d337e430de134aadc5f2"
+      "bytes": 13992,
+      "hash": "sha256:1cfbe02eeba908db2f964e9caa91924c86d3635d9864c096b3cc274f7f4fee13"
     },
     {
       "name": "health_02_causes_of_death_1960_1991",
@@ -2046,8 +2046,8 @@
           }
         ]
       },
-      "bytes": 14466,
-      "hash": "sha256:991e16708b7e3dfcdbd2d79b68ef81d9f643be075fb360d6fa1b43fb2e561f93"
+      "bytes": 14463,
+      "hash": "sha256:004afdfca707bc9ffbcf079e5a3844b6484358dd74e057671937382a5213ce60"
     },
     {
       "name": "labor_01_employment_wages_sectors_1948_1991",
