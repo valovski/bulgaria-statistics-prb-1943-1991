@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `cities_01_urban_population_1946_1991.csv`
+# Per-Table Codebook: `cities_01_urban_population_1946_1991.csv`
 
 - **Primary CSV:** [`datasets/03_regions/tables/cities_01_urban_population_1946_1991.csv`](../../03_regions/tables/cities_01_urban_population_1946_1991.csv) (`52` rows × `12` columns)
 - **Layer:** `03_regions`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010001872_p24_pdf038;NSI010004445_p189_pdf195;NSI010004361_p28_pdf052;NSI010004437_p22_pdf040; NSI010001872_p24_pdf038;NSI010004445_p195_pdf201;NSI010004361_p28_pdf052;NSI010004437_p22_pdf040; NSI010001872_p23_pdf037;NSI010004445_p190_pdf196;NSI010004361_p28_pdf052;NSI010004437_p22_pdf040; NSI010001872_p23_pdf037;NSI010004445_p189_pdf195;NSI010004361_p28_pdf052;NSI010004437_p22_pdf040 (+ 25 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

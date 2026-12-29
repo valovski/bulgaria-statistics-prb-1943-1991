@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `okruzi_01_28_okruzi_panel_1960_1986.csv`
+# Per-Table Codebook: `okruzi_01_28_okruzi_panel_1960_1986.csv`
 
 - **Primary CSV:** [`datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv`](../../03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv) (`196` rows × `25` columns)
 - **Layer:** `03_regions`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010002762_p1_pdf015; NSI010002762_p6-7_pdf020-021; NSI010002762_p10-11_pdf024-025; NSI010001991_p385_pdf421; NSI010002762_p497_pdf511; NSI010002762_p338_pdf352; NSI010002762_p349_pdf363; NSI010002762_p371-373_pdf385-387; NSI010001991_p517_pdf561; NSI010001991_p523_pdf567; NSI010002762_p1_pdf015; NSI010002762_p6-7_pdf020-021; NSI010002257_p371_pdf427; NSI010002762_p10-11_pdf024-025; NSI010002257_p385_pdf441; NSI010002762_p497_pdf511; NSI010002762_p338_pdf352; NSI010002762_p349_pdf363; NSI010002762_p371-373_pdf385-387; NSI010002257_p482_pdf546; NSI010002257_p492_pdf556; NSI010002762_p516_pdf530; NSI010002762_p1_pdf015; NSI010002762_p5-7_pdf019-021; NSI010002762_p10-11_pdf024-025; NSI010002762_p126_pdf140; NSI010002762_p497_pdf511; NSI010002762_p338_pdf352; NSI010002762_p349_pdf363; NSI010002762_p371-373_pdf385-387; NSI010002743_p497_pdf527; NSI010002762_p434_pdf448; NSI010002762_p516_pdf530; NSI010003176_p433_pdf489; NSI010003176_p435_pdf491; NSI010003176_p447_pdf503; NSI010003176_p452_pdf508; NSI010003176_p495_pdf557; NSI010003176_p496_pdf558; NSI010003176_p510_pdf574; NSI010003176_p517_pdf581; NSI010003176_p535_pdf601 (+ 3 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
@@ -19,7 +19,7 @@
 | 6 | `pop_total` | integer | `scale` | `printed_agg_rate` | I. НАСЕЛЕНИЕ  /  2. Население, територия и гъстота на населението през 1975 година  /  Население към края на годината  /  общо | — | Total population (persons) | — | — | 0 | `766386`, `295152`, `366511` |
 | 7 | `pop_urban` | integer | `scale` | `printed_agg_rate` | В градовете: общо | — | Population in towns: total (persons) | — | — | 0 | `692377`, `88049`, `146936` |
 | 8 | `pop_rural` | integer | `scale` | `printed_agg_rate` | В селата: общо | — | Population in villages: total (persons) | — | — | 0 | `74009`, `207103`, `219575` |
-| 9 | `pop_density_per_km2` | numeric | `scale` | `printed_agg_rate` | I. НАСЕЛЕНИЕ  /  2. Население, територия и гъстота на населението през 1975 година  /  Гъстота на населението на км² към края на годината | — | Population density (persons per km2) | — | — | 0 | `738.3`, `45.7`, `50.0` |
+| 9 | `pop_density_per_km2` | numeric | `scale` | `curator_derived` | I. НАСЕЛЕНИЕ  /  2. Население, територия и гъстота на населението през 1975 година  /  Гъстота на населението на км² към края на годината | — | Population density (persons per km2) | **D2:** Rule 4 hybrid ratio: 1960 (28 okruzi) = pop_total / area_km2 rounded to 3 decimals (NSI010002762 prints density for 1970 only); 1965-1986 directly printed 1:1 (incl. verbatim 1985 Sofia-city 100.4 printer typo on SG 1986 p.450) | — | 0 | `738.3`, `45.7`, `50.0` |
 | 10 | `marriages_per_1000` | numeric | `scale` | `printed_agg_rate` | Брачност на 1000 души от населението | — | Marriage rate per 1,000 population | — | — | 0 | `8.2`, `9.2`, `8.9` |
 | 11 | `birth_rate_per_1000` | numeric | `scale` | `printed_agg_rate` | Раждаемост на 1000 души от населението | — | Birth rate per 1,000 population | — | — | 0 | `13.4`, `25.3`, `19.4` |
 | 12 | `death_rate_per_1000` | numeric | `scale` | `printed_agg_rate` | Смъртност на 1000 души от населението | — | Death rate per 1,000 population | — | — | 0 | `6.3`, `6.7`, `7.9` |
@@ -41,4 +41,5 @@
 
 The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
 
+- **`pop_density_per_km2` (`D2`):** Rule 4 hybrid ratio: 1960 (28 okruzi) = pop_total / area_km2 rounded to 3 decimals (NSI010002762 prints density for 1970 only); 1965-1986 directly printed 1:1 (incl. verbatim 1985 Sofia-city 100.4 printer typo on SG 1986 p.450)
 - **`retail_trade_mln_leva` (`D3`):** Printed retail trade turnover in thousand leva (Хиляди левове) divided by 1,000 to million leva

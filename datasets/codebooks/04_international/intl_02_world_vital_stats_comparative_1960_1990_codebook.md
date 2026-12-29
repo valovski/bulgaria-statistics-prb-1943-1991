@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `intl_02_world_vital_stats_comparative_1960_1990.csv`
+# Per-Table Codebook: `intl_02_world_vital_stats_comparative_1960_1990.csv`
 
 - **Primary CSV:** [`datasets/04_international/tables/intl_02_world_vital_stats_comparative_1960_1990.csv`](../../04_international/tables/intl_02_world_vital_stats_comparative_1960_1990.csv) (`396` rows × `17` columns)
 - **Layer:** `04_international`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010003535_p595_pdf652; NSI010003535_p601_pdf658; NSI010003535_p602_pdf659; NSI010003535_p603_pdf660; NSI010003535_p604_pdf661; NSI010003535_p606_pdf663; NSI010003535_p605_pdf662; NSI010003535_p595_pdf652; NSI010003535_p601_pdf658; NSI010003535_p602_pdf659; NSI010003535_p603_pdf660; NSI010003535_p604_pdf661; NSI010003535_p606_pdf663; NSI010004437_p372_pdf404; NSI010004437_p378_pdf410; NSI010004437_p379_pdf411; NSI010004437_p380_pdf412; NSI010004437_p381_pdf413; NSI010004361_p501_pdf553; NSI010004437_p372_pdf404; NSI010004437_p378_pdf410; NSI010004437_p379_pdf411; NSI010004437_p380_pdf412; NSI010004437_p381_pdf413; NSI010004361_p501_pdf553; NSI010004437_p382_pdf414 (+ 40 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

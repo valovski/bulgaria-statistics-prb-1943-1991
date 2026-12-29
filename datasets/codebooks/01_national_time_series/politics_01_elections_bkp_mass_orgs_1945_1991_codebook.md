@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `politics_01_elections_bkp_mass_orgs_1945_1991.csv`
+# Per-Table Codebook: `politics_01_elections_bkp_mass_orgs_1945_1991.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv`](../../01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv) (`323` rows × `13` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010001498_p434-438_pdf452-456; NSI010001567_p316-319_pdf328-331; NSI010004058_p14-16_pdf032-034; NSI010004118_p14-16_pdf030-032; NSI010004058_p14-16_pdf032-034 (+ 8 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

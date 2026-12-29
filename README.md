@@ -4,7 +4,7 @@
 
 > **[Българска версия / Bulgarian Overview (`README_BG.md`)](README_BG.md)** · **[Пълна методология на български (`METHODOLOGY_BG.md`)](datasets/METHODOLOGY_BG.md)**
 
-> **ALPHA PRE-RELEASE NOTICE (`v0.9.1-alpha` — AI-ASSISTED / UNAUDITED):** All `28` primary CSV tables (`83` official CSO/NSI Digital Library volumes) were visually transcribed (**0% raw OCR for numeric cells**) via an AI-assisted multimodal vision workflow (primary visual transcription & engineering: **Google Gemini Neon**, `High` thinking level — initially designated `Gemini 4 Neon`, Dec 2026; visual printed-header & semantic-drift audit: **Google Gemini Hydrogen**, Dec 2026; full AI transparency matrix in [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md)) and passed **`2,408` deterministic arithmetic/cross-layer checks (`verify_all.py`, `0` errors)** plus **`5,600+` cross-artifact integrity checks (`audit_integrity.py`, `0` errors)**, alongside an exhaustive visual audit of all chapter methodological notes, standalone prefaces (`Цени`, `Здравеопазване`, censuses, housing, crime, okruzi, sociology), and every table/cell-level footnote across all **`583/583` unique cited PDF pages**. However, **prose documentation is AI-drafted and the curator's independent stratified blind visual audit (`n = 150` / DOI [`450` pooled across DOIs #1–#3], `seed = 2026`, exact Clopper–Pearson 95% CI + Horvitz–Thompson weighting) and manual line-by-line review/rewrite have NOT yet been completed.** Published transparently as a versioned Alpha pre-release (`v0.9.1-alpha`): researchers using this pre-release should cite this exact version and cross-check critical values against the cited primary NSI pages ahead of the frozen, manually audited `v1.0.0` release.
+> **ALPHA PRE-RELEASE NOTICE (`v0.9.1-alpha`; AI-ASSISTED / UNAUDITED):** All `28` primary CSV tables (`83` official CSO/NSI Digital Library volumes) were visually transcribed (**0% raw OCR for numeric cells**) via an AI-assisted multimodal vision workflow (primary visual transcription & engineering: **Google Gemini Neon**, `High` thinking level; initially designated `Gemini 4 Neon`, Dec 2026; visual printed-header & semantic-drift audit: **Google Gemini Hydrogen**, Dec 2026; full AI transparency matrix in [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md)) and passed **`2,408` deterministic arithmetic/cross-layer checks (`verify_all.py`, `0` errors)** plus **`5,600+` cross-artifact integrity checks (`audit_integrity.py`, `0` errors)**, alongside an complete visual audit of all chapter methodological notes, standalone prefaces (`Цени`, `Здравеопазване`, censuses, housing, crime, okruzi, sociology), and every table/cell-level footnote across all **`583/583` unique cited PDF pages**. However, **prose documentation is AI-drafted and the curator's independent stratified blind visual audit (`n = 150` / DOI [`450` pooled across DOIs #1–#3], `seed = 2026`, exact Clopper–Pearson 95% CI + Horvitz–Thompson weighting) and manual line-by-line review/rewrite have NOT yet been completed.** Published transparently as a versioned Alpha pre-release (`v0.9.1-alpha`): researchers using this pre-release should cite this exact version and cross-check critical values against the cited primary NSI pages ahead of the frozen, manually audited `v1.0.0` release.
 
 This repository contains structured, machine-readable statistical datasets covering Bulgaria from `1943` through `1991` (wartime transition, the People's Republic of Bulgaria `1946–1990`, and initial post-socialist transition `1990–1991`), visually digitized (**0% raw OCR for numeric cells**) from **83 official publications** of the Central Statistical Office (CSO / ЦСУ) and the National Statistical Institute of Bulgaria (NSI; [NSI Digital Library](https://statlib.nsi.bg/bg)). Original NSI archival PDFs and scanned page images are **not** redistributed here; bibliographic metadata and exact catalog identifiers (`NSI01000xxxx`) for all 83 volumes are recorded in [`catalog.csv`](catalog.csv).
 
@@ -20,7 +20,7 @@ This repository contains structured, machine-readable statistical datasets cover
 | **Primary CSV Tables** | **28** UTF-8 (no BOM, LF) CSVs across **4 Unit-of-Analysis layers** |
 | **Total Structured Data** | **4,504** data rows · **80,342** cells · **717** documented variables |
 | **Primary Source Volumes** | **83** official CSO/NSI Yearbooks, censuses & thematic volumes indexed in [`catalog.csv`](catalog.csv) (`583` cited pages) |
-| **Deterministic Verification** | **`2,408`** arithmetic/cross-layer checks ([`verify_all.py`](datasets/verify_all.py)) + **`5,600+`** integrity checks ([`audit_integrity.py`](datasets/audit_integrity.py)) — **`0` errors** |
+| **Deterministic Verification** | **`2,408`** arithmetic/cross-layer checks ([`verify_all.py`](datasets/verify_all.py)) + **`5,600+`** integrity checks ([`audit_integrity.py`](datasets/audit_integrity.py)): **`0` errors** |
 | **Confirmed Source Quirks** | **11** original CSO/NSI printing/addition/reporting quirks preserved diplomatically & documented |
 | **Distribution Formats** | Primary CSV · 4 multi-sheet Excel `.xlsx` · 28 DDI-labeled SPSS `.sav` · OWID/Gapminder exports · Frictionless [`datapackage.json`](datapackage.json) |
 | **Release Version & DOI** | **`v0.9.1-alpha`** · Concept DOI [`10.5281/zenodo.25501525`](https://doi.org/10.5281/zenodo.25501525) |
@@ -56,42 +56,42 @@ All **28 primary CSV tables** are strictly separated by **Unit of Analysis** int
 <details>
 <summary>Complete Table Index (all 28 primary CSVs)</summary>
 
-**Layer 01 — National Time Series (`datasets/01_national_time_series/`, 17 CSVs)**
+**Layer 01; National Time Series (`datasets/01_national_time_series/`, 17 CSVs)**
 - **Master Panel:** [`prb_master_panel_1943_1991.csv`](datasets/01_national_time_series/prb_master_panel_1943_1991.csv) (`49 × 127`)
 - **16 Primary Annual Tables (`tables/`):**
-  1. `demography_01_population_vital_1943_1991.csv` (`49 × 24`) — population, urban/rural, vital events & rates
-  2. `demography_02_life_expectancy_fertility_1946_1991.csv` (`65 × 34`) — all 10 postwar life tables (`e0..e60, q0`), annual TFR/NRR, urban/rural ASFR
-  3. `macro_01_nmp_gdp_accumulation_1948_1991.csv` (`44 × 24`) — GSP, NMP, sectoral shares, consumption/accumulation, and 1980–1991 SNA GDP bridge
-  4. `economy_01_prices_retail_trade_1952_1991.csv` (`40 × 18`) — retail trade turnover & volume indices, state RPI, cooperative farmers' market price index, and 1990–1991 CPI liberalization shock
-  5. `industry_01_output_energy_physical_1944_1991.csv` (`40 × 19`) — industrial output indices, Group A/B shares, electricity, coal, steel, cement, textiles, food
-  6. `agriculture_01_collectivization_yields_1944_1991.csv` (`39 × 24`) — TKZS collectivization, socialist vs. personal plots, crops, yields, livestock, tractors
-  7. `trade_01_foreign_trade_cmea_west_1944_1991.csv` (`39 × 21`) — valuta-leva turnover/balance & CMEA/USSR/OECD bloc shares (incl. 1944→1945 USSR pivot `0.6% → 90.1%`)
-  8. `labor_01_employment_wages_sectors_1948_1991.csv` (`42 × 36`) — total & sectoral employment, nominal/real wages, minimum wage, 1990–1991 unemployment
-  9. `labor_02_female_employment_pensions_1948_1991.csv` (`44 × 39`) — female labor-force share across sectors (`25.8% → 50.2%`) & full 44-year pension system
-  10. `living_standards_01_consumption_durables_savings_1952_1991.csv` (`40 × 25`) — real income index, per-capita food/goods, TV/fridge/washer/car saturation, DSK savings
-  11. `education_01_schools_universities_1944_1991.csv` (`47 × 26`) — kindergartens, general, vocational, technicums, semi-higher & university institutions/students/graduates
-  12. `health_01_hospitals_doctors_morbidity_1944_1991.csv` (`47 × 25`) — hospitals, beds, physicians, dentists, nurses, creches & 6 infectious diseases
-  13. `health_02_causes_of_death_1960_1991.csv` (`32 × 21`) — national causes of death (cardiovascular, cancer, respiratory, digestive, infectious/TB, external & suicides) across ICD-5/7/8/9 revisions
-  14. `culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv` (`45 × 24`) — theaters, cinemas, chitalishta, libraries, books, press, museums, radio & TV
-  15. `justice_01_crime_convictions_juveniles_1944_1991.csv` (`48 × 33`) — unbroken annual convictions, political offenses ("crimes against the Republic"), juveniles, recidivists, socialist vs. personal theft, prison & death sentences
-  16. `politics_01_elections_bkp_mass_orgs_1945_1991.csv` (`323 × 13`) — 1945/1946 legislative elections, 1956–1964 People's Councils & 16 political/mass organizations, 1986/1988 party/sex/class composition
+  1. `demography_01_population_vital_1943_1991.csv` (`49 × 24`); population, urban/rural, vital events & rates
+  2. `demography_02_life_expectancy_fertility_1946_1991.csv` (`65 × 34`); all 10 postwar life tables (`e0..e60, q0`), annual TFR/NRR, urban/rural ASFR
+  3. `macro_01_nmp_gdp_accumulation_1948_1991.csv` (`44 × 24`); GSP, NMP, sectoral shares, consumption/accumulation, and 1980–1991 SNA GDP bridge
+  4. `economy_01_prices_retail_trade_1952_1991.csv` (`40 × 18`); retail trade turnover & volume indices, state RPI, cooperative farmers' market price index, and 1990–1991 CPI liberalization shock
+  5. `industry_01_output_energy_physical_1944_1991.csv` (`40 × 19`); industrial output indices, Group A/B shares, electricity, coal, steel, cement, textiles, food
+  6. `agriculture_01_collectivization_yields_1944_1991.csv` (`39 × 24`); TKZS collectivization, socialist vs. personal plots, crops, yields, livestock, tractors
+  7. `trade_01_foreign_trade_cmea_west_1944_1991.csv` (`39 × 21`); valuta-leva turnover/balance & CMEA/USSR/OECD bloc shares (incl. 1944→1945 USSR pivot `0.6% → 90.1%`)
+  8. `labor_01_employment_wages_sectors_1948_1991.csv` (`42 × 36`); total & sectoral employment, nominal/real wages, minimum wage, 1990–1991 unemployment
+  9. `labor_02_female_employment_pensions_1948_1991.csv` (`44 × 39`); female labor-force share across sectors (`25.8% → 50.2%`) & full 44-year pension system
+  10. `living_standards_01_consumption_durables_savings_1952_1991.csv` (`40 × 25`); real income index, per-capita food/goods, TV/fridge/washer/car saturation, DSK savings
+  11. `education_01_schools_universities_1944_1991.csv` (`47 × 26`); kindergartens, general, vocational, technicums, semi-higher & university institutions/students/graduates
+  12. `health_01_hospitals_doctors_morbidity_1944_1991.csv` (`47 × 25`); hospitals, beds, physicians, dentists, nurses, creches & 6 infectious diseases
+  13. `health_02_causes_of_death_1960_1991.csv` (`32 × 21`); national causes of death (cardiovascular, cancer, respiratory, digestive, infectious/TB, external & suicides) across ICD-5/7/8/9 revisions
+  14. `culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv` (`45 × 24`); theaters, cinemas, chitalishta, libraries, books, press, museums, radio & TV
+  15. `justice_01_crime_convictions_juveniles_1944_1991.csv` (`48 × 33`); unbroken annual convictions, political offenses ("crimes against the Republic"), juveniles, recidivists, socialist vs. personal theft, prison & death sentences
+  16. `politics_01_elections_bkp_mass_orgs_1945_1991.csv` (`323 × 13`); 1945/1946 legislative elections, 1956–1964 People's Councils & 16 political/mass organizations, 1986/1988 party/sex/class composition
 
-**Layer 02 — Censuses & Surveys (`datasets/02_censuses_and_surveys/tables/`, 5 CSVs)**
-1. `census_01_population_ethnicity_education_1946_1985.csv` (`286 × 13`) — all 5 PRB censuses (`1946, 1956, 1965, 1975, 1985`): sex/residence, age, harmonized Age 8+ education, social group, marital status, 1946 religion, 1946/1956 national + 1965 cities-only ethnicity
-2. `households_01_budgets_social_groups_1965_1990.csv` (`942 × 13`) — household income & expenditure budgets by social group (workers, employees, collective farmers; incl. 1991 price-liberalization shock)
-3. `housing_01_dwellings_utilities_censuses_1956_1985.csv` (`438 × 15`) — 4 housing censuses (`1956–1985`): construction materials, periods, rooms, water/sewer/bath/heating, state vs. private ownership, m²/capita
-4. `living_standards_02_wage_income_inequality_1989.csv` (`223 × 13`) — late-socialist wage and household-income bracket distributions (`1989`)
-5. `sociology_01_town_and_village_1986.csv` (`625 × 12`) — national *Градът и селото – 86* sociological survey (`N = 10,381`): class structure, 1962/1968/1986 religiosity & denominations, BKP social composition, informal plot/canning economy, media & internal migration
+**Layer 02; Censuses & Surveys (`datasets/02_censuses_and_surveys/tables/`, 5 CSVs)**
+1. `census_01_population_ethnicity_education_1946_1985.csv` (`286 × 13`); all 5 PRB censuses (`1946, 1956, 1965, 1975, 1985`): sex/residence, age, harmonized Age 8+ education, social group, marital status, 1946 religion, 1946/1956 national + 1965 cities-only ethnicity
+2. `households_01_budgets_social_groups_1965_1990.csv` (`942 × 13`); household income & expenditure budgets by social group (workers, employees, collective farmers; incl. 1991 price-liberalization shock)
+3. `housing_01_dwellings_utilities_censuses_1956_1985.csv` (`438 × 15`); 4 housing censuses (`1956–1985`): construction materials, periods, rooms, water/sewer/bath/heating, state vs. private ownership, m²/capita
+4. `living_standards_02_wage_income_inequality_1989.csv` (`223 × 13`); late-socialist wage and household-income bracket distributions (`1989`)
+5. `sociology_01_town_and_village_1986.csv` (`625 × 12`); national *Градът и селото – 86* sociological survey (`N = 10,381`): class structure, 1962/1968/1986 religiosity & denominations, BKP social composition, informal plot/canning economy, media & internal migration
 
-**Layer 03 — Regions (`datasets/03_regions/tables/`, 4 CSVs)**
-1. `region_crosswalk_1946_1991.csv` (`28 × 16`) — boundary harmonization from 13 Okruzi (`1949–1958`) → 28 Okruzi (`1959–1987`) → 9 Oblasti (`1987–1999`), documenting exact 1-to-1 nesting vs. 2 minor 1987 splits
-2. `okruzi_01_28_okruzi_panel_1960_1986.csv` (`196 × 25`) — all 28 Okruzi across 7 benchmark years (`1960, 1965, 1970, 1975, 1980, 1985, 1986`), summing cleanly to published national totals
-3. `oblasti_01_9_oblasti_panel_1987_1991.csv` (`45 × 25`) — all 9 Oblasti across `1987–1991` (incl. 1991 registered unemployment), summing cleanly to published national totals
-4. `cities_01_urban_population_1946_1991.csv` (`52 × 12`) — all 52 Bulgarian cities with `≥ 20,000` inhabitants in 1991 across `1946–1991`
+**Layer 03; Regions (`datasets/03_regions/tables/`, 4 CSVs)**
+1. `region_crosswalk_1946_1991.csv` (`28 × 16`); boundary harmonization from 13 Okruzi (`1949–1958`) → 28 Okruzi (`1959–1987`) → 9 Oblasti (`1987–1999`), documenting exact 1-to-1 nesting vs. 2 minor 1987 splits
+2. `okruzi_01_28_okruzi_panel_1960_1986.csv` (`196 × 25`); all 28 Okruzi across 7 benchmark years (`1960, 1965, 1970, 1975, 1980, 1985, 1986`), summing cleanly to published national totals
+3. `oblasti_01_9_oblasti_panel_1987_1991.csv` (`45 × 25`); all 9 Oblasti across `1987–1991` (incl. 1991 registered unemployment), summing cleanly to published national totals
+4. `cities_01_urban_population_1946_1991.csv` (`52 × 12`); all 52 Bulgarian cities with `≥ 20,000` inhabitants in 1991 across `1946–1991`
 
-**Layer 04 — International (`datasets/04_international/tables/`, 2 CSVs)**
-1. `intl_01_cmea_oecd_macro_living_standards_1960_1990.csv` (`240 × 23`) — 30 CMEA/OECD/global countries × 8 benchmark years (secondary UN/FAO/CMEA compilations republished by CSO/NSI)
-2. `intl_02_world_vital_stats_comparative_1960_1990.csv` (`396 × 17`) — 44 countries × 9 benchmark years (vital rates & life expectancy)
+**Layer 04; International (`datasets/04_international/tables/`, 2 CSVs)**
+1. `intl_01_cmea_oecd_macro_living_standards_1960_1990.csv` (`240 × 23`); 30 CMEA/OECD/global countries × 8 benchmark years (secondary UN/FAO/CMEA compilations republished by CSO/NSI)
+2. `intl_02_world_vital_stats_comparative_1960_1990.csv` (`396 × 17`); 44 countries × 9 benchmark years (vital rates & life expectancy)
 
 </details>
 
@@ -128,11 +128,11 @@ okruzi <- load_table("okruzi_01_28_okruzi_panel_1960_1986")
 
 ---
 
-## 5. Documentation & Diplomatic Codebooks
+## 5. Documentation & Verbatim Codebooks
 
 | Document | Purpose | Link |
 | :--- | :--- | :--- |
-| **Diplomatic Codebooks** | 1:1 variable dictionary with verbatim printed BG headers, literal EN labels, `Origin` tags & `D1–D4` derivation formulas (`build_codebooks.py` from `codebook_master.csv` + `28` standalone per-table codebooks in `datasets/codebooks/`) | [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) · [`codebook_master.csv`](datasets/codebook_master.csv) |
+| **Verbatim Codebooks** | 1:1 variable dictionary with verbatim printed BG headers, literal EN labels, `Origin` tags & `D1–D4` derivation formulas (`build_codebooks.py` from `codebook_master.csv` + `28` standalone per-table codebooks in `datasets/codebooks/`) | [`datasets/CODEBOOK.md`](datasets/CODEBOOK.md) · [`codebook_master.csv`](datasets/codebook_master.csv) |
 | **Methodology (EN & BG)** | Full archival provenance, digitization/verification protocol, official CSO/NSI definitions, seam audits, epistemology, CARE ethics & 2026 AI disclosure matrix | [`datasets/METHODOLOGY_EN.md`](datasets/METHODOLOGY_EN.md) · [`datasets/METHODOLOGY_BG.md`](datasets/METHODOLOGY_BG.md) |
 | **Provenance, Coverage & Footnotes** | Volume/table inclusion & exclusion registry (`83` CSO/NSI vols.), Master Panel lineage, coverage matrix & table/cell-level archival footnotes (`583/583` pages) | [`PROVENANCE_AND_EXCLUSIONS.md`](datasets/PROVENANCE_AND_EXCLUSIONS.md) · [`DATA_COVERAGE_MATRIX.md`](datasets/DATA_COVERAGE_MATRIX.md) · [`ARCHIVAL_FOOTNOTES.md`](datasets/ARCHIVAL_FOOTNOTES.md) |
 | **Blind Visual Audit Protocol** | Reproducible stratified random audit (`seed = 2026`, `n = 150 / DOI`, Clopper–Pearson 95% CI + Horvitz–Thompson weighting; zero NSI scans redistributed) | [`datasets/audit/README.md`](datasets/audit/README.md) |

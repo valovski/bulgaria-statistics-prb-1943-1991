@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `demography_01_population_vital_1943_1991.csv`
+# Per-Table Codebook: `demography_01_population_vital_1943_1991.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv`](../../01_national_time_series/tables/demography_01_population_vital_1943_1991.csv) (`49` rows × `24` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010004298; NSI010001934; NSI010001498 pp. NSI010004298:pp.33,35-36; NSI010001934:p.46; NSI010001498:p.33; NSI010004298; NSI010001934 pp. NSI010004298:pp.33,35-36; NSI010001934:p.46; NSI010004298 pp. NSI010004298:pp.33,35-36; NSI010004298:p.68; NSI010004298; NSI010002657; NSI010003535 pp. NSI010004298:pp.33,35-36; NSI010002657:p.48; NSI010003535:p.100 (+ 18 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
@@ -17,7 +17,7 @@
 | 4 | `pop_end_female` | integer | `scale` | `printed_primary` | 6. Население към края на годината  /  Общо  /  жени | — | Year-end population, female | — | — | 0 | `3421400`, `3451500`, `3481900` |
 | 5 | `pop_end_urban` | integer | `scale` | `printed_primary` | 6. Население към края на годината  /  В градовете  /  всичко | — | Year-end population, urban | — | — | 0 | `1634100`, `1665500`, `1702500` |
 | 6 | `pop_end_rural` | integer | `scale` | `printed_primary` | 6. Население към края на годината  /  В селата  /  всичко | — | Year-end population, rural | — | — | 0 | `5221900`, `5247800`, `5268600` |
-| 7 | `urban_share_pct` | numeric | `scale` | `printed_agg_rate` | 6. Население към края на годината  /  Относителен дял на градското население от общото население на страната | — | Urban population share, percent | — | — | 0 | `23.8`, `24.1`, `24.4` |
+| 7 | `urban_share_pct` | numeric | `scale` | `curator_derived` | 6. Население към края на годината  /  Относителен дял на градското население от общото население на страната | — | Urban population share, percent | **D2:** Rule 4 hybrid ratio: 1943-1990 directly printed 1:1 (SG 1990 p.33, SG 1991 p.31); 1991 = 100 * pop_end_urban / pop_end_total rounded to 3 decimals (SG 1992 p.23 drops urban share column) | — | 0 | `23.8`, `24.1`, `24.4` |
 | 8 | `marriages` | integer | `scale` | `printed_primary` | 9. Сключени бракове, живородени, умрели и естествен прираст на населението  /  Сключени бракове | — | Marriages | — | — | 0 | `68687`, `63050`, `82826` |
 | 9 | `live_births` | integer | `scale` | `printed_primary` | 9. Сключени бракове, живородени, умрели и естествен прираст на населението  /  Живородени  /  общо | — | Live births | — | — | 0 | `148840`, `151013`, `166960` |
 | 10 | `deaths` | integer | `scale` | `printed_primary` | 9. Сключени бракове, живородени, умрели и естествен прираст на населението  /  Умрели  /  общо | — | Deaths | — | — | 0 | `88386`, `94082`, `103591` |
@@ -40,4 +40,5 @@
 
 The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
 
+- **`urban_share_pct` (`D2`):** Rule 4 hybrid ratio: 1943-1990 directly printed 1:1 (SG 1990 p.33, SG 1991 p.31); 1991 = 100 * pop_end_urban / pop_end_total rounded to 3 decimals (SG 1992 p.23 drops urban share column)
 - **`divorce_rate_per1000` (`D3`):** Printed crude divorce rate per 10,000 population in Table 22 divided by 10 to per 1,000 (e.g., 12.3 -> 1.23 in 1991)

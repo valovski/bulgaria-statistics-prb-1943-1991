@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `economy_01_prices_retail_trade_1952_1991.csv`
+# Per-Table Codebook: `economy_01_prices_retail_trade_1952_1991.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv`](../../01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv) (`40` rows × `18` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010002084_p272_pdf302; NSI010003944_p336_pdf382; NSI010002758_p1_pdf011; NSI010002758_p2_pdf012; NSI010002758_p3_pdf013; NSI010001991_p270_pdf298; NSI010002758_p1_pdf011; NSI010002758_p2_pdf012; NSI010002758_p3_pdf013; NSI010002758_p16_pdf026; NSI010002084_p272_pdf302; NSI010002758_p1_pdf011; NSI010002758_p2_pdf012; NSI010002758_p3_pdf013; NSI010002758_p16_pdf026; NSI010002084_p272_pdf302; NSI010003944_p336_pdf382; NSI010002758_p1_pdf011; NSI010002758_p2_pdf012; NSI010002758_p3_pdf013; NSI010002758_p16_pdf026; NSI010004248_p341_pdf392 (+ 19 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

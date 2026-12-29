@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `households_01_budgets_social_groups_1965_1990.csv`
+# Per-Table Codebook: `households_01_budgets_social_groups_1965_1990.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/households_01_budgets_social_groups_1965_1990.csv`](../../02_censuses_and_surveys/tables/households_01_budgets_social_groups_1965_1990.csv) (`942` rows × `13` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010004302 pp. p. 21 (Tables 11-12); NSI010004365 pp. p. 20 (Tables 9-10); NSI010004302 pp. p. 22 (Tables 13-14); NSI010004302 pp. p. 23 (Tables 15-16) (+ 10 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

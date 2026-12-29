@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `industry_01_output_energy_physical_1944_1991.csv`
+# Per-Table Codebook: `industry_01_output_energy_physical_1944_1991.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv`](../../01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv) (`40` rows × `19` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010001934;NSI010004298 pp. SG_1960:93,96-98;SG_1990:163; NSI010001934 pp. SG_1960:93,96-98; NSI010004298;NSI010002657 pp. SG_1990:16,18,163;SG_1970:117,125; NSI010004298 pp. SG_1990:163 (+ 10 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

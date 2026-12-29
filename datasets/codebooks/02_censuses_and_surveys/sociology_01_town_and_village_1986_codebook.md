@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `sociology_01_town_and_village_1986.csv`
+# Per-Table Codebook: `sociology_01_town_and_village_1986.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/sociology_01_town_and_village_1986.csv`](../../02_censuses_and_surveys/tables/sociology_01_town_and_village_1986.csv) (`625` rows × `12` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010004148_p288_pdf289; NSI010004148_p60_pdf061; NSI010004148_p35_pdf036; NSI010004148_p36_pdf037 (+ 18 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

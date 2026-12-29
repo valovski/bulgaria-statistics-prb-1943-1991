@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `intl_01_cmea_oecd_macro_living_standards_1960_1990.csv`
+# Per-Table Codebook: `intl_01_cmea_oecd_macro_living_standards_1960_1990.csv`
 
 - **Primary CSV:** [`datasets/04_international/tables/intl_01_cmea_oecd_macro_living_standards_1960_1990.csv`](../../04_international/tables/intl_01_cmea_oecd_macro_living_standards_1960_1990.csv) (`240` rows × `23` columns)
 - **Layer:** `04_international`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010003535_p595_pdf652; NSI010003535_p608_pdf665; NSI010003535_p614_pdf671; NSI010003535_p618_pdf675; NSI010003535_p595_pdf652; NSI010003535_p608_pdf665; NSI010003535_p614_pdf671; NSI010003535_p618_pdf675; NSI010003535_p661_pdf718; NSI010003535_p595_pdf652; NSI010003535_p608_pdf665; NSI010003535_p614_pdf671; NSI010003535_p618_pdf675; NSI010003535_p632_pdf689; NSI010003535_p650_pdf707; NSI010003535_p651_pdf708; NSI010003535_p661_pdf718; NSI010004437_p372_pdf404; NSI010004437_p383_pdf415; NSI010004437_p384_pdf416; NSI010004437_p390_pdf422; NSI010004437_p393_pdf425; NSI010004437_p410_pdf442; NSI010004437_p435_pdf467; NSI010004437_p436_pdf468; NSI010004437_p445_pdf475; NSI010004437_p450_pdf480 (+ 68 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

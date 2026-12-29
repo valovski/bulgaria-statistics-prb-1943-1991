@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `oblasti_01_9_oblasti_panel_1987_1991.csv`
+# Per-Table Codebook: `oblasti_01_9_oblasti_panel_1987_1991.csv`
 
 - **Primary CSV:** [`datasets/03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv`](../../03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv) (`45` rows × `25` columns)
 - **Layer:** `03_regions`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010004118_p448_pdf502;NSI010004118_p457_pdf511;NSI010004118_p465_pdf519;NSI010004118_p470_pdf524;NSI010004118_p472_pdf526;NSI010004118_p526_pdf582;NSI010004118_p539_pdf595;NSI010004118_p552_pdf608; NSI010004248_p440_pdf501;NSI010004248_p449_pdf510;NSI010004248_p457_pdf518;NSI010004248_p461_pdf522;NSI010004248_p463_pdf524;NSI010004248_p506_pdf569;NSI010004248_p518_pdf581;NSI010004248_p530_pdf593; NSI010004298_p406_pdf452;NSI010004298_p415_pdf461;NSI010004298_p421_pdf467;NSI010004298_p425_pdf471;NSI010004298_p427_pdf473;NSI010004298_p461_pdf509;NSI010004298_p473_pdf521;NSI010004298_p482_pdf530; NSI010004361_p406_pdf458;NSI010004361_p415_pdf465;NSI010004361_p421_pdf471;NSI010004361_p423_pdf473;NSI010004361_p454_pdf506;NSI010004361_p466_pdf518;NSI010004361_p475_pdf527;NSI010004361_p479_pdf531 (+ 1 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

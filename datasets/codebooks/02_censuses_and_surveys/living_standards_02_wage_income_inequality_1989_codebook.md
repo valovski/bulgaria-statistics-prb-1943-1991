@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `living_standards_02_wage_income_inequality_1989.csv`
+# Per-Table Codebook: `living_standards_02_wage_income_inequality_1989.csv`
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv`](../../02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv) (`223` rows × `13` columns)
 - **Layer:** `02_censuses_and_surveys`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010004298 pp. p. 81 (PDF p. 103); NSI010004298 pp. p. 84 (PDF p. 106); NSI010004298 pp. p. 85 (PDF p. 109); NSI010004298 pp. p. 87 (PDF p. 111)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

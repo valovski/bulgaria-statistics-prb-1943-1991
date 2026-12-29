@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `education_01_schools_universities_1944_1991.csv`
+# Per-Table Codebook: `education_01_schools_universities_1944_1991.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv`](../../01_national_time_series/tables/education_01_schools_universities_1944_1991.csv) (`47` rows × `26` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010003087_p343_pdf385; NSI010002202_p330_pdf380; NSI010002202_p341_pdf391; NSI010001567_p294_pdf306; NSI010001934_p290_pdf324; NSI010001934_p291_pdf325; NSI010001934_p293_pdf327; NSI010001934_p294_pdf328; NSI010001934_p296_pdf330; NSI010001934_p298_pdf332; NSI010001934_p299_pdf333; NSI010001934_p290_pdf324; NSI010001934_p291_pdf325; NSI010001934_p298_pdf332 (+ 25 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
@@ -21,8 +21,8 @@
 | 8 | `general_students_n` | integer | `scale` | `printed_primary` | Общообразователни трудово-политехн. училища — учащи се [p.343] | — | General labor-polytechnic schools, students | — | — | 0 | `1052566`, `1090633`, `1075506` |
 | 9 | `special_schools_n` | integer | `scale` | `printed_primary` | Училища за бавноразвиващи се, трудновъзпитаеми, глухонеми, слепи и с говорни недостатъци деца — учебни заведения [p.343] | Ecoles spéciales / Instituts pour enfants à infirmités physiques [p.294] | Schools for mentally handicapped, hard-to-educate, deaf-mute, blind, and speech-impaired children, establishments | — | — | 1 | `4`, `5`, `9` |
 | 10 | `special_students_n` | integer | `scale` | `printed_primary` | Училища за бавноразвиващи се, трудновъзпитаеми, глухонеми, слепи и с говорни недостатъци деца — учащи се [p.343] | — | Schools for mentally handicapped, hard-to-educate, deaf-mute, blind, and speech-impaired children, students | — | — | 1 | `208`, `327`, `362` |
-| 11 | `vocational_tech_schools_n` | integer | `scale` | `printed_primary` | Професион.-техн. училища — учебни заведения [p.343] | Ecoles professionnelles [p.294] | Vocational-technical schools, educational establishments | — | — | 3 | `323`, `131`, `187` |
-| 12 | `vocational_tech_students_n` | integer | `scale` | `printed_primary` | Професион.-техн. училища — учащи се [p.343] | — | Vocational-technical schools, students | — | — | 3 | `28018`, `32561`, `35724` |
+| 11 | `vocational_tech_schools_n` | integer | `scale` | `curator_derived` | Професион.-техн. училища — учебни заведения [p.343] | Ecoles professionnelles [p.294] | Vocational-technical schools, educational establishments | **D1:** Rule 1 hybrid sum: 1944-1964 directly printed 1:1; 1965-1991 = ПТУ + СПТУ printed rows summed (SG 1973 p.343 - SG 1992 p.252) | — | 3 | `323`, `131`, `187` |
+| 12 | `vocational_tech_students_n` | integer | `scale` | `curator_derived` | Професион.-техн. училища — учащи се [p.343] | — | Vocational-technical schools, students | **D1:** Rule 1 hybrid sum: 1944-1964 directly printed 1:1; 1965-1991 = ПТУ students + СПТУ students summed (SG 1973 p.343 - SG 1992 p.252) | — | 3 | `28018`, `32561`, `35724` |
 | 13 | `technicum_art_schools_n` | integer | `scale` | `printed_primary` | Техникуми и училища по изкуствата — учебни заведения [p.343] | — | Technicums and art schools, educational establishments | — | — | 3 | `62`, `205`, `175` |
 | 14 | `technicum_art_students_n` | integer | `scale` | `printed_primary` | Техникуми и училища по изкуствата — учащи се [p.343] | — | Technicums and art schools, students | — | — | 3 | `21212`, `52768`, `61594` |
 | 15 | `semi_higher_institutions_n` | integer | `scale` | `printed_primary` | Полувисши институти — учебни заведения [p.343] | Etablissements d'enseignement supérieur incomplet [p.294] | Semi-higher institutes, educational establishments | — | — | 0 | `9`, `11`, `20` |
@@ -37,3 +37,10 @@
 | 24 | `total_students_excl_kindergartens` | integer | `scale` | `printed_agg_rate` | Общо — учащи се [Table 3, p.343] | — | Total students (excluding kindergarten children) | — | — | 1 | `1130113`, `1187120`, `1181239` |
 | 25 | `source_ref` | string | `nominal` | `structural_key` | — | — | Source reference identifier and pages | — | — | 0 | `NSI010003087_p343_pdf385; NS...`, `NSI010001567_p294_pdf306`, `NSI010001934_p290_pdf324; NS...` |
 | 26 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator source note | — | — | 0 | `Kindergartens exclude minor ...`, `Pre-1948 classification: tea...`, `Category sums across SG1960 ...` |
+
+## Curator-Derived Variables in This Table (4-Class Policy D1–D4)
+
+The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
+
+- **`vocational_tech_schools_n` (`D1`):** Rule 1 hybrid sum: 1944-1964 directly printed 1:1; 1965-1991 = ПТУ + СПТУ printed rows summed (SG 1973 p.343 - SG 1992 p.252)
+- **`vocational_tech_students_n` (`D1`):** Rule 1 hybrid sum: 1944-1964 directly printed 1:1; 1965-1991 = ПТУ students + СПТУ students summed (SG 1973 p.343 - SG 1992 p.252)

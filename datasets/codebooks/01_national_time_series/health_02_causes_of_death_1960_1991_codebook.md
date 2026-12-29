@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `health_02_causes_of_death_1960_1991.csv`
+# Per-Table Codebook: `health_02_causes_of_death_1960_1991.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv`](../../01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv) (`32` rows × `21` columns)
 - **Layer:** `01_national_time_series`
@@ -7,20 +7,20 @@
 - **Source Volume / Pages:** NSI010001991_p54_pdf070; NSI010001991_p56_pdf072; NSI010001991_p58_pdf074; NSI010001991_p60_pdf076; NSI010001991_p62_pdf078; NSI010001991_p64_pdf080; NSI010002084_p54_pdf070; NSI010002084_p56_pdf072; NSI010002084_p58_pdf074; NSI010002084_p60_pdf076; NSI010002084_p62_pdf078; NSI010002084_p64_pdf080; NSI010002149_p54_pdf070; NSI010002202_p50_pdf066 (+ 24 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | 1958, 1959, 1960 [p.54] | — | Year | — | — | 0 | `1960`, `1961`, `1962` |
 | 2 | `icd_revision` | string | `nominal` | `structural_key` | — | — | ICD classification revision tag | — | — | 0 | `ICD-5_1938_short_Soviet1951`, `ICD-7_B_list`, `ICD-8_B_list` |
 | 3 | `deaths_total` | integer | `scale` | `printed_agg_rate` | Общо — Всичко — общо¹) — всичко [p.54] | — | Total deaths, all causes | — | — | 0 | `63665`, `62562`, `69640` |
-| 4 | `deaths_infectious_parasitic` | integer | `scale` | `printed_primary` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Инфекциозни болести и паразитози | — | Deaths from infectious and parasitic diseases | — | — | 0 | `2129`, `2100`, `2023` |
+| 4 | `deaths_infectious_parasitic` | integer | `scale` | `curator_derived` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Инфекциозни болести и паразитози | — | Deaths from infectious and parasitic diseases | **D1:** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total | — | 0 | `2129`, `2100`, `2023` |
 | 5 | `deaths_tb` | integer | `scale` | `curator_derived` | 24. Умрели през 1974 г.  /  Общо  /  всички  /  B 5 Туберкулоза на дихателната система (010—012) + B 6 Друга туберкулоза, вкл. късните последици (013—019) | — | Deaths from tuberculosis: total (sum of respiratory and other TB printed rows) | **D1:** Sum of two printed tuberculosis rows (respiratory tuberculosis + other tuberculosis; e.g., B5 + B6 in SG 1975 p. 54) | — | 17 | `1252`, `1345`, `1403` |
-| 6 | `deaths_neoplasms_cancer` | integer | `scale` | `printed_primary` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Новообразувания | — | Deaths from neoplasms | — | — | 0 | `9244`, `10113`, `10652` |
-| 7 | `deaths_circulatory_cardiovascular` | integer | `scale` | `printed_primary` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Болести на органите на кръвообращението | — | Deaths from diseases of the circulatory system | — | — | 0 | `24687`, `25796`, `29190` |
-| 8 | `deaths_respiratory` | integer | `scale` | `printed_primary` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Болести на дихателната система | — | Deaths from diseases of the respiratory system | — | — | 0 | `9203`, `5535`, `9691` |
-| 9 | `deaths_digestive` | integer | `scale` | `printed_primary` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Болести на храносмилателната система | — | Deaths from diseases of the digestive system | — | — | 0 | `2005`, `1457`, `1539` |
-| 10 | `deaths_external_accidents_poisonings` | integer | `scale` | `printed_primary` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Травми и отравяния | — | Deaths from external causes, accidents, and poisonings | — | — | 0 | `3603`, `3601`, `3897` |
+| 6 | `deaths_neoplasms_cancer` | integer | `scale` | `curator_derived` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Новообразувания | — | Deaths from neoplasms | **D1:** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total | — | 0 | `9244`, `10113`, `10652` |
+| 7 | `deaths_circulatory_cardiovascular` | integer | `scale` | `curator_derived` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Болести на органите на кръвообращението | — | Deaths from diseases of the circulatory system | **D1:** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total | — | 0 | `24687`, `25796`, `29190` |
+| 8 | `deaths_respiratory` | integer | `scale` | `curator_derived` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Болести на дихателната система | — | Deaths from diseases of the respiratory system | **D1:** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total | — | 0 | `9203`, `5535`, `9691` |
+| 9 | `deaths_digestive` | integer | `scale` | `curator_derived` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Болести на храносмилателната система | — | Deaths from diseases of the digestive system | **D1:** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total | — | 0 | `2005`, `1457`, `1539` |
+| 10 | `deaths_external_accidents_poisonings` | integer | `scale` | `curator_derived` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Травми и отравяния | — | Deaths from external causes, accidents, and poisonings | **D1:** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total | — | 0 | `3603`, `3601`, `3897` |
 | 11 | `deaths_suicides` | integer | `scale` | `printed_primary` | 24. Умрели през 1974 г.  /  Общо  /  всички  /  BE 49 Самоубийство и самонараняване (E 950—E 959) | — | Deaths from suicide | — | — | 17 | `595`, `688`, `638` |
 | 12 | `deaths_other` | integer | `scale` | `curator_derived` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Болести на ендокринните жлези, на храненето, обмяната и разстройства на имунитета + Болести на кръвта и кръвотворните органи + Психични разстройства + Болести на нервната система и сетивните органи + Болести на пикочо-половата система + Усложнения на бременността, раждането и послеродовия период + Болести на кожата и подкожната тъкан + Болести на костно-мускулната система и на съединителната тъкан + Вродени аномалии + Някои състояния, възникващи в перинаталния период + Симптоми, признаци и недобре определени състояния | — | Deaths from all other ICD causes (residual sum of remaining printed rows) | **D1:** Residual sum across the remaining printed ICD chapter rows not assigned to dedicated cause columns | — | 0 | `12794`, `13960`, `12648` |
 | 13 | `rate_total_per100k` | numeric | `scale` | `printed_agg_rate` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  НА 100000 ЧОВЕКА ОТ НАСЕЛЕНИЕТО  /  Общо  /  ОБЩО | — | Total mortality rate, per 100,000 population | — | — | 13 | `945.0`, `982.1`, `1031.7` |
@@ -37,5 +37,11 @@
 
 The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
 
+- **`deaths_infectious_parasitic` (`D1`):** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total
 - **`deaths_tb` (`D1`):** Sum of two printed tuberculosis rows (respiratory tuberculosis + other tuberculosis; e.g., B5 + B6 in SG 1975 p. 54)
+- **`deaths_neoplasms_cancer` (`D1`):** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total
+- **`deaths_circulatory_cardiovascular` (`D1`):** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total
+- **`deaths_respiratory` (`D1`):** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total
+- **`deaths_digestive` (`D1`):** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total
+- **`deaths_external_accidents_poisonings` (`D1`):** Rule 1 hybrid ICD-chapter sum: 1960-1972 summed from Soviet 1951 / ICD-7 / ICD-8 B-list rubrics; 1973-1991 directly printed 1:1 chapter total
 - **`deaths_other` (`D1`):** Residual sum across the remaining printed ICD chapter rows not assigned to dedicated cause columns

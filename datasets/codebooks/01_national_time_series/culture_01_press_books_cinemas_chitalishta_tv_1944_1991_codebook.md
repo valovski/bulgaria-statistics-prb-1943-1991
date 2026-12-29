@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv`
+# Per-Table Codebook: `culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv`](../../01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv) (`45` rows × `24` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010002202_p346_pdf398; NSI010002202_p349_pdf401; NSI010002202_p350_pdf402; NSI010002202_p351_pdf403; NSI010003087_p364_pdf406; NSI010003087_p368_pdf410; NSI010003087_p369_pdf411; NSI010003087_p371_pdf413; NSI010001774_p119_pdf131; NSI010003087_p267_pdf301; NSI010001774_p118_pdf130; NSI010001774_p119_pdf131; NSI010001774_p120_pdf132; NSI010002084_p358_pdf394; NSI010002486_p368_pdf418; NSI010002486_p371_pdf421; NSI010002486_p372_pdf422; NSI010002486_p373_pdf423; NSI010001774_p119_pdf131; NSI010002084_p358_pdf394 (+ 20 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

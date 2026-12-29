@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `health_01_hospitals_doctors_morbidity_1944_1991.csv`
+# Per-Table Codebook: `health_01_hospitals_doctors_morbidity_1944_1991.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv`](../../01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv) (`47` rows × `25` columns)
 - **Layer:** `01_national_time_series`
@@ -7,12 +7,12 @@
 - **Source Volume / Pages:** NSI010002202_p354_pdf410; NSI010002202_p355_pdf411; NSI010002202_p356_pdf412; NSI010002202_p357_pdf413; NSI010002084_p364_pdf402; NSI010002084_p363_pdf401; NSI010002084_p364_pdf402; NSI010003087_p376_pdf420; NSI010003087_p377_pdf421; NSI010003087_p378_pdf422; NSI010004298_p24_pdf042 (+ 27 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | 1939, 1944, 1948, ... [pp.354-357] | — | Year | — | — | 0 | `1944`, `1946`, `1947` |
-| 2 | `hospital_establishments_n` | integer | `scale` | `printed_agg_rate` | Болнични заведения — Общо — брой [Table 1, p.354] | — | Hospital establishments, total, number | — | — | 14 | `175`, `475`, `908` |
+| 2 | `hospital_establishments_n` | integer | `scale` | `curator_derived` | Болнични заведения — Общо — брой [Table 1, p.354] | — | Hospital establishments, total, number | **D1:** Rule 1 hybrid sum: 1953-1954 = Болници + Родилни домове + Стационари при НИИ (SG 1956 p.122); 1944, 1948, 1952, 1955-1991 directly printed 1:1 | — | 14 | `175`, `475`, `908` |
 | 3 | `hospital_beds_n` | integer | `scale` | `printed_agg_rate` | Болнични заведения — Общо — легла [Table 1, p.354] | — | Hospital establishments, total, beds | — | — | 2 | `11232`, `18717`, `20926` |
 | 4 | `sanatoria_beds_n` | integer | `scale` | `printed_agg_rate` | Санаторно-курортни заведения — Общо — легла [Table 1, p.355] | — | Sanatorium-resort establishments, total, beds | — | — | 2 | `2134`, `2356`, `4005` |
 | 5 | `total_beds_n` | integer | `scale` | `curator_derived` | [not printed as combined total on pp.354-355; sum of hospital_beds_n + sanatoria_beds_n] | — | Total hospital and sanatorium beds | **D1:** hospital_beds_n + sanatoria_beds_n | — | 2 | `13366`, `21073`, `24931` |
@@ -41,4 +41,5 @@
 
 The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
 
+- **`hospital_establishments_n` (`D1`):** Rule 1 hybrid sum: 1953-1954 = Болници + Родилни домове + Стационари при НИИ (SG 1956 p.122); 1944, 1948, 1952, 1955-1991 directly printed 1:1
 - **`total_beds_n` (`D1`):** hospital_beds_n + sanatoria_beds_n

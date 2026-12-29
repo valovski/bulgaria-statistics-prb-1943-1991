@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `living_standards_01_consumption_durables_savings_1952_1991.csv`
+# Per-Table Codebook: `living_standards_01_consumption_durables_savings_1952_1991.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv`](../../01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv) (`40` rows × `25` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010004298; NSI010002657 pp. NSI010004298:p.22; NSI010002657:p.413; NSI010002657:p.410; NSI010001934 pp. NSI010001934:p.283; NSI010001934:p.286; NSI010003535; NSI010001934 pp. NSI010003535:p.20; NSI010003535:pp.20,22; NSI010001934:p.283; NSI010001934:p.286; NSI010003535; NSI010002657 pp. NSI010003535:p.20; NSI010003535:pp.20,22; NSI010002657:p.413; NSI010002657:p.410 (+ 13 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|

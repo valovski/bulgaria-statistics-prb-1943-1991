@@ -1,4 +1,4 @@
-# Per-Table Diplomatic Codebook: `demography_02_life_expectancy_fertility_1946_1991.csv`
+# Per-Table Codebook: `demography_02_life_expectancy_fertility_1946_1991.csv`
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv`](../../01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv) (`65` rows × `34` columns)
 - **Layer:** `01_national_time_series`
@@ -7,7 +7,7 @@
 - **Source Volume / Pages:** NSI010002039_p66-67_pdf082-083; NSI010002202_p56_pdf072; NSI010002202_p56-57_pdf072-073; NSI010004437_p25_pdf043; NSI010002657_p58-59_pdf072-073; NSI010004437_p25_pdf043; NSI010003087_p60-61_pdf074-075; NSI010004437_p25_pdf043 (+ 13 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
 
-## Variable Dictionary (1:1 Diplomatic Column Mapping)
+## Variable Dictionary (1:1 Archival Column Mapping)
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
