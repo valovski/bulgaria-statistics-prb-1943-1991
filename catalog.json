@@ -1,0 +1,832 @@
+[
+  {
+    "nsi_id": "NSI010001498",
+    "pub_year": "1947",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народната република България, Година XXXV-XXXVIII : 1943-1946",
+    "pages": "487 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001498",
+    "datasets_derived": "datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv; datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010001567",
+    "pub_year": "1949",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народната република България, Година XXXIX-XL : 1947-1948",
+    "pages": "365 с.",
+    "language": "български; френски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001567",
+    "datasets_derived": "datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv; datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010001574",
+    "pub_year": "1949",
+    "series": "04_Population_Censuses",
+    "title": "Преброяване на населението на 31 декември 1946 г., Кн. I : Общи резултати. Възраст, семейно положение и вяра.",
+    "pages": "II, 212 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001574",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010001774",
+    "pub_year": "1957",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, Съкратено издание : 1956",
+    "pages": "160 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001774",
+    "datasets_derived": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010001872",
+    "pub_year": "1959",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1959 [с данни за 1958 година]",
+    "pages": "352 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001872",
+    "datasets_derived": "datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv; datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv; datasets/03_regions/tables/cities_01_urban_population_1946_1991.csv; datasets/03_regions/tables/region_crosswalk_1946_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010001878",
+    "pub_year": "1959",
+    "series": "06_Buildings_Housing",
+    "title": "Преброяване на жилищния фонд в Народна република България на 1 декември 1956 г.",
+    "pages": "XX, 220 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001878",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010001934",
+    "pub_year": "1960",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1960 [с данни за 1959 година]",
+    "pages": "566 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001934",
+    "datasets_derived": "datasets/01_national_time_series/tables/agriculture_01_collectivization_yields_1944_1991.csv; datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv; datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv; datasets/01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv; datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv; datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010001941",
+    "pub_year": "1960",
+    "series": "04_Population_Censuses",
+    "title": "Преброяване на населението в Народна република България на 1 декември 1956 година, Кн.3: Общи резултати. Занятие, обществени и възрастови групи и равнище на образование.",
+    "pages": "1067 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001941",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010001991",
+    "pub_year": "1961",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1961 [с данни за 1960 година]",
+    "pages": "607 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010001991",
+    "datasets_derived": "datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv; datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv"
+  },
+  {
+    "nsi_id": "NSI010002039",
+    "pub_year": "1962",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1962 [с данни за 1961 година]",
+    "pages": "600 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002039",
+    "datasets_derived": "datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002084",
+    "pub_year": "1963",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1963 [с данни за 1962 година]",
+    "pages": "614 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002084",
+    "datasets_derived": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002149",
+    "pub_year": "1964",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1964 [с данни за 1963 година]",
+    "pages": "608 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002149",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002202",
+    "pub_year": "1965",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1965 [с данни за 1964 година]",
+    "pages": "559 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002202",
+    "datasets_derived": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002257",
+    "pub_year": "1966",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1966 [с данни за 1965 година]",
+    "pages": "576 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002257",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv"
+  },
+  {
+    "nsi_id": "NSI010002296",
+    "pub_year": "1966",
+    "series": "06_Buildings_Housing",
+    "title": "Резултати от Преброяване на сградите и жилищата в НР България., Преброяване на жилищния фонд на 1. XII. 1965 година.",
+    "pages": "364 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002296",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010002387",
+    "pub_year": "1967",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1967 [с данни за 1966 година]",
+    "pages": "600 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002387",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010002486",
+    "pub_year": "1968",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1968 [с данни за 1967 година]",
+    "pages": "619 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002486",
+    "datasets_derived": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010002510",
+    "pub_year": "1968",
+    "series": "04_Population_Censuses",
+    "title": "Резултати от Преброяване на населението на 1. XII. 1965, Т. 1-3. Т.1.Ч.2. Общо за градовете в НР България.",
+    "pages": "348 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002510",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010002572",
+    "pub_year": "1969",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1969 [с данни за 1968 година]",
+    "pages": "620 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002572",
+    "datasets_derived": "datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002575",
+    "pub_year": "1969",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица",
+    "pages": "421 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002575",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002657",
+    "pub_year": "1970",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1970 [с данни за 1969 година]",
+    "pages": "640 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002657",
+    "datasets_derived": "datasets/01_national_time_series/tables/agriculture_01_collectivization_yields_1944_1991.csv; datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv; datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv; datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv; datasets/01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv; datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002675",
+    "pub_year": "1970",
+    "series": "04_Population_Censuses",
+    "title": "Резултати от преброяване на населението на 31 декември 1946 г., Кн. II",
+    "pages": "50 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002675",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010002743",
+    "pub_year": "1971",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1971 [с данни за 1970 година]",
+    "pages": "605.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002743",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv"
+  },
+  {
+    "nsi_id": "NSI010002746",
+    "pub_year": "1971",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица, [за 1970 г.]",
+    "pages": "417 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002746",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002749",
+    "pub_year": "1971",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, 1971 [с данни за 1970 г.]",
+    "pages": "256 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002749",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002758",
+    "pub_year": "1971",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Цени, [1952-1970 г.]",
+    "pages": "50 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002758",
+    "datasets_derived": "datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002762",
+    "pub_year": "1971",
+    "series": "17_Other_Statistical",
+    "title": "Окръзите в НР България, [С данни за периода 1960-1970 г.]",
+    "pages": "517 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002762",
+    "datasets_derived": "datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv"
+  },
+  {
+    "nsi_id": "NSI010002834",
+    "pub_year": "1972",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1972 [с данни за 1971 година]",
+    "pages": "606с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002834",
+    "datasets_derived": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002838",
+    "pub_year": "1972",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица, [за 1971г.]",
+    "pages": "162 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002838",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002925",
+    "pub_year": "1973",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1973 [с данни за 1972 година]",
+    "pages": "598 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002925",
+    "datasets_derived": "datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002931",
+    "pub_year": "1973",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица, [за 1972 г.]",
+    "pages": "162 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002931",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002940",
+    "pub_year": "1973",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Цени, [1952-1972 г.]",
+    "pages": "59 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002940",
+    "datasets_derived": "datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003002",
+    "pub_year": "1974",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1974 [с данни за 1973 година]",
+    "pages": "557 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003002",
+    "datasets_derived": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003006",
+    "pub_year": "1974",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица, [за 1973 г.]",
+    "pages": "162 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003006",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003087",
+    "pub_year": "1975",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1975 [с данни за 1974 година]",
+    "pages": "563 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003087",
+    "datasets_derived": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003092",
+    "pub_year": "1975",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица, [за 1974 г.]",
+    "pages": "168 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003092",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003176",
+    "pub_year": "1976",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, [1975]",
+    "pages": "616 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003176",
+    "datasets_derived": "datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv"
+  },
+  {
+    "nsi_id": "NSI010003179",
+    "pub_year": "1976",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица, [за 1975 г.]",
+    "pages": "180 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003179",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003181",
+    "pub_year": "1976",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, 1975 г.",
+    "pages": "256 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003181",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003270",
+    "pub_year": "1977",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, [1976]",
+    "pages": "636 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003270",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010003275",
+    "pub_year": "1977",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица, [за 1976 г.]",
+    "pages": "180 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003275",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003279",
+    "pub_year": "1977",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, 1976 г.",
+    "pages": "245 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003279",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003289",
+    "pub_year": "1977",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Цени, [1960-1976 г.]",
+    "pages": "124 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003289",
+    "datasets_derived": "datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003350",
+    "pub_year": "1978",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица",
+    "pages": "146 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003350",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003354",
+    "pub_year": "1978",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, Стат. сборник [за 1977 г.]",
+    "pages": "167 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003354",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003372",
+    "pub_year": "1978",
+    "series": "06_Buildings_Housing",
+    "title": "Домакинства и семейства в НР България, Преброяване на населението и жилищния фонд към 2 дек. 1975 г. : Т. IV -",
+    "pages": "340 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003372",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010003461",
+    "pub_year": "1979",
+    "series": "06_Buildings_Housing",
+    "title": "Население и жилищен фонд по окръзи и селищни системи, Преброяване на населението и жилищния фонд към 2 дек. 1975 г.",
+    "pages": "490 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003461",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv; datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010003535",
+    "pub_year": "1980",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1980 [С данни за 1979 година]",
+    "pages": "669 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003535",
+    "datasets_derived": "datasets/01_national_time_series/tables/agriculture_01_collectivization_yields_1944_1991.csv; datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv; datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv; datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv; datasets/01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv; datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv; datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv; datasets/04_international/tables/intl_01_cmea_oecd_macro_living_standards_1960_1990.csv; datasets/04_international/tables/intl_02_world_vital_stats_comparative_1960_1990.csv"
+  },
+  {
+    "nsi_id": "NSI010003542",
+    "pub_year": "1980",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, 1980 [за1979 г.]",
+    "pages": "155 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003542",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003618",
+    "pub_year": "1981",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1981 [с данни за 1980 година]",
+    "pages": "672 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003618",
+    "datasets_derived": "datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv"
+  },
+  {
+    "nsi_id": "NSI010003624",
+    "pub_year": "1981",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица, [за 1980 г.]",
+    "pages": "451 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003624",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003627",
+    "pub_year": "1981",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, 1981 [за 1980 г.]",
+    "pages": "146 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003627",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003723",
+    "pub_year": "1982",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, 1982 [за 1981 г.]",
+    "pages": "146 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003723",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003801",
+    "pub_year": "1983",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица, [за 1982 г.]",
+    "pages": "216 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003801",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003805",
+    "pub_year": "1983",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, [за 1982 г.]",
+    "pages": "181 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003805",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003878",
+    "pub_year": "1984",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица",
+    "pages": "232 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003878",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003898",
+    "pub_year": "1984",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Цени, [1978-1983 г.]",
+    "pages": "143 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003898",
+    "datasets_derived": "datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010003899",
+    "pub_year": "1984",
+    "series": "06_Buildings_Housing",
+    "title": "Програма за преброяване на населението и жилищния фонд на 4. XII.1985 година, Т.I. Ч.I. : Програма на изчерпателните наблюдения",
+    "pages": "434 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003899",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010003944",
+    "pub_year": "1985",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1985 [с данни за 1984 година]",
+    "pages": "681 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010003944",
+    "datasets_derived": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004009",
+    "pub_year": "1986",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1986 [с данни за 1985 година]",
+    "pages": "683 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004009",
+    "datasets_derived": "datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv; datasets/03_regions/tables/region_crosswalk_1946_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004016",
+    "pub_year": "1986",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, [за 1985 г.]",
+    "pages": "181 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004016",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004058",
+    "pub_year": "1987",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1987 [с данни за 1986 година]",
+    "pages": "710 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004058",
+    "datasets_derived": "datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv; datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv; datasets/03_regions/tables/region_crosswalk_1946_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004118",
+    "pub_year": "1988",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1988 [С данни за 1987 година]",
+    "pages": "644 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004118",
+    "datasets_derived": "datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv; datasets/03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv; datasets/03_regions/tables/region_crosswalk_1946_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004124",
+    "pub_year": "1988",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица",
+    "pages": "119 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004124",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004148",
+    "pub_year": "1988",
+    "series": "06_Buildings_Housing",
+    "title": "Емпирично социологическо изследване Градът и селото - 86 : [Преброяване на населението и жилищния фонд на 4. 12. 1985 г.], Т. III. Социологически анализи и обобщения",
+    "pages": "366 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004148",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv; datasets/02_censuses_and_surveys/tables/sociology_01_town_and_village_1986.csv"
+  },
+  {
+    "nsi_id": "NSI010004197",
+    "pub_year": "1989",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица",
+    "pages": "128 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004197",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004202",
+    "pub_year": "1989",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, [за 1987 г.]",
+    "pages": "157 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004202",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004215",
+    "pub_year": "1989",
+    "series": "06_Buildings_Housing",
+    "title": "Демографска и социално-икономическа характеристика на специалистите : [Преброяване на населението и жилищния фонд към 4. 12. 1985 г.], Т. IV.",
+    "pages": "421 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004215",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv"
+  },
+  {
+    "nsi_id": "NSI010004248",
+    "pub_year": "1990",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Народна република България, 1989 [с данни за 1988 година]",
+    "pages": "621 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004248",
+    "datasets_derived": "datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv; datasets/03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004255",
+    "pub_year": "1990",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, [за 1988 г.]",
+    "pages": "129 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004255",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004256",
+    "pub_year": "1990",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, [за 1989 г.]",
+    "pages": "133 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004256",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004298",
+    "pub_year": "1991",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Република България, 1990 [с данни за 1989 година]",
+    "pages": "565 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004298",
+    "datasets_derived": "datasets/01_national_time_series/tables/agriculture_01_collectivization_yields_1944_1991.csv; datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv; datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv; datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv; datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv; datasets/01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv; datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv; datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv; datasets/02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv; datasets/03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004302",
+    "pub_year": "1991",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Бюджети на домакинствата в България за 1990г., (1965-1990г.)",
+    "pages": "212с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004302",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/households_01_budgets_social_groups_1965_1990.csv"
+  },
+  {
+    "nsi_id": "NSI010004361",
+    "pub_year": "1992",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Република България, 1991 [с данни за 1990 година]",
+    "pages": "560 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004361",
+    "datasets_derived": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv; datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv; datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv; datasets/03_regions/tables/cities_01_urban_population_1946_1991.csv; datasets/03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv; datasets/04_international/tables/intl_01_cmea_oecd_macro_living_standards_1960_1990.csv; datasets/04_international/tables/intl_02_world_vital_stats_comparative_1960_1990.csv"
+  },
+  {
+    "nsi_id": "NSI010004365",
+    "pub_year": "1992",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Бюджети на домакинствата в Република България, (1985-1991г.)",
+    "pages": "166с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004365",
+    "datasets_derived": "datasets/02_censuses_and_surveys/tables/households_01_budgets_social_groups_1965_1990.csv"
+  },
+  {
+    "nsi_id": "NSI010004368",
+    "pub_year": "1992",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица",
+    "pages": "155 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004368",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004437",
+    "pub_year": "1993",
+    "series": "01_Statistical_Yearbooks",
+    "title": "Статистически годишник на Република България, 1992 [с данни за 1991 година]",
+    "pages": "455 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004437",
+    "datasets_derived": "datasets/01_national_time_series/tables/agriculture_01_collectivization_yields_1944_1991.csv; datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv; datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv; datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv; datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv; datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv; datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv; datasets/01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv; datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv; datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv; datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv; datasets/01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv; datasets/01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv; datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv; datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv; datasets/03_regions/tables/cities_01_urban_population_1946_1991.csv; datasets/03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv; datasets/04_international/tables/intl_01_cmea_oecd_macro_living_standards_1960_1990.csv; datasets/04_international/tables/intl_02_world_vital_stats_comparative_1960_1990.csv"
+  },
+  {
+    "nsi_id": "NSI010004443",
+    "pub_year": "1993",
+    "series": "13_Justice_Crime",
+    "title": "Престъпления и осъдени лица",
+    "pages": "191 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004443",
+    "datasets_derived": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004445",
+    "pub_year": "1993",
+    "series": "07_Demography_Vital_Stats",
+    "title": "Население, 1993 [за 1991 г.]",
+    "pages": "272 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004445",
+    "datasets_derived": "datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv; datasets/03_regions/tables/cities_01_urban_population_1946_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010004448",
+    "pub_year": "1993",
+    "series": "16_Economy_Finance_Social_Other",
+    "title": "Здравеопазване, [за 1991 г.]",
+    "pages": "137 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010004448",
+    "datasets_derived": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002042",
+    "pub_year": "1962",
+    "series": "Foreign_Trade",
+    "title": "Външна търговия на Народна република България : Статистически сборник. С данни за 1955-1961",
+    "pages": "176 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002042",
+    "datasets_derived": "datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002086",
+    "pub_year": "1963",
+    "series": "Foreign_Trade",
+    "title": "Външна търговия на Народна република България : Статистически сборник. С данни за 1956-1962",
+    "pages": "196 с.",
+    "language": "български",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002086",
+    "datasets_derived": "datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv"
+  },
+  {
+    "nsi_id": "NSI010002204",
+    "pub_year": "1965",
+    "series": "Foreign_Trade",
+    "title": "Външна търговия на Народна република България : Статистически сборник. С данни за 1939, 1945-1964",
+    "pages": "254 с.",
+    "language": "български; руски",
+    "nsi_digital_library_url": "https://statlib.nsi.bg/bg/lister.php?iid=NSI010002204",
+    "datasets_derived": "datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv"
+  }
+]
