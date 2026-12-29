@@ -44,7 +44,7 @@ Every column in this collection carries explicit provenance in [`codebook_master
 
 ## 5. Complete 1:1 Per-Table Variable Dictionary (All 28 Primary CSVs)
 
-*(Generated deterministically from [`codebook_master.csv`](codebook_master.csv) via [`build_codebooks.py`](build_codebooks.py). Every table also has a standalone diplomatic codebook under `datasets/codebooks/<layer>/<table_stem>_codebook.md` with full source-page locations and D1–D4 derivation formulas. Zero auto-generated placeholder stubs.)*
+*(Generated deterministically from [`codebook_master.csv`](codebook_master.csv) via [`build_codebooks.py`](build_codebooks.py). Every table also has a standalone verbatim codebook under `datasets/codebooks/<layer>/<table_stem>_codebook.md` with full source-page locations and D1–D4 derivation formulas. Zero auto-generated placeholder stubs.)*
 
 ### 1. `datasets/01_national_time_series/prb_master_panel_1943_1991.csv` (`49` rows × `127` columns)
 - **Standalone Codebook:** [`prb_master_panel_1943_1991_codebook.md`](codebooks/01_national_time_series/prb_master_panel_1943_1991_codebook.md) | **BG Title:** Обобщен национален панел на НР България (1943–1991) | **FR Title:** Panel national synthétique de la RP de Bulgarie (1943–1991)

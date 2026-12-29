@@ -666,8 +666,8 @@
           }
         ]
       },
-      "bytes": 30386,
-      "hash": "sha256:f625f0e44a052c2eb99d618def42a3a42943c38c8c6171bd89fd3e6c930bd6ee"
+      "bytes": 30486,
+      "hash": "sha256:53f62bcda90002eb6490dea00de6090ae5976b9d7f99e4eaec48acf9e777b155"
     },
     {
       "name": "agriculture_01_collectivization_yields_1944_1991",
@@ -800,8 +800,8 @@
           }
         ]
       },
-      "bytes": 9794,
-      "hash": "sha256:6ec44ed13e8fb01ef27a4cfd4fd67064299b26796ecfcf8415fb77c3aa4e85e4"
+      "bytes": 9797,
+      "hash": "sha256:296c43380606d7b22a5a48854240cfc1abf0831d16e821c019410735ed6e2558"
     },
     {
       "name": "culture_01_press_books_cinemas_chitalishta_tv_1944_1991",
@@ -1068,8 +1068,8 @@
           }
         ]
       },
-      "bytes": 14673,
-      "hash": "sha256:16016c19ba4753b80b0ee1773cf8aeac1543a17e43de5980e70a39e56a93daf5"
+      "bytes": 14675,
+      "hash": "sha256:30f5440a0ce688d2677b82ba2b4fddd79f2243c54ec33356d9aca0458882366d"
     },
     {
       "name": "demography_02_life_expectancy_fertility_1946_1991",
@@ -2240,8 +2240,8 @@
           }
         ]
       },
-      "bytes": 16073,
-      "hash": "sha256:cee782961ce289e12c43100ab909d3196ec46345033528f5395e9c6f35c1143f"
+      "bytes": 16081,
+      "hash": "sha256:33080c4476547f0fb36e28f6d6afd719147a1b98b3712aef1d4421a8465fdd4f"
     },
     {
       "name": "labor_02_female_employment_pensions_1948_1991",
@@ -2920,8 +2920,8 @@
           }
         ]
       },
-      "bytes": 10285,
-      "hash": "sha256:610f9b4f1352b29b11dfe1d3317f67b420fb646a3e44106a7df2578912128443"
+      "bytes": 10306,
+      "hash": "sha256:79fd9d1eba83f5f2340023d3ad165efaa46fbcab088b0fbf9418073394705571"
     },
     {
       "name": "census_01_population_ethnicity_education_1946_1985",
@@ -3672,8 +3672,8 @@
           }
         ]
       },
-      "bytes": 116682,
-      "hash": "sha256:333dd39202f0349b91e3e3be1390c19bbdaa97975ec12a51cf71541ab1643d0a"
+      "bytes": 116737,
+      "hash": "sha256:41030ca332478081a38ee7b4520ac25f5da3ae29beb50fc14c7388083468c2a3"
     },
     {
       "name": "region_crosswalk_1946_1991",
@@ -3895,8 +3895,8 @@
           }
         ]
       },
-      "bytes": 136900,
-      "hash": "sha256:f8f9aeaef465405f81b785df2658f113886bfe52b7b34cb4c13f518d68be4123"
+      "bytes": 139227,
+      "hash": "sha256:2bf4719d044b066740741c0273a86bb1d1d68bb8ec463379f3f88d8e02ca3c8e"
     },
     {
       "name": "intl_02_world_vital_stats_comparative_1960_1990",
@@ -3996,6 +3996,20 @@
       },
       "bytes": 143520,
       "hash": "sha256:8769eacfc336d8bcb1e1e5556fc657d77a7972cb6f4471e9084a0fce18a0eb20"
+    }
+  ],
+  "id": "https://doi.org/10.5281/zenodo.25501525",
+  "created": "2026-12-27",
+  "standards": [
+    "Frictionless Data Package 1.0",
+    "DDI-Codebook 2.5",
+    "FAIR Principles",
+    "Datasheets for Datasets (Gebru et al., 2021)"
+  ],
+  "sources": [
+    {
+      "title": "NSI Digital Library: 83 official Statistical Yearbooks, censuses, and thematic publications of the PRB (1943-1991)",
+      "path": "https://statlib.nsi.bg/bg"
     }
   ]
 }
