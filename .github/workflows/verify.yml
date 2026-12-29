@@ -49,6 +49,7 @@ jobs:
           assert os.path.exists("datasets/METHODOLOGY_BG.md")
           assert os.path.exists("CHANGELOG.md")
           assert os.path.exists("datasets/ARCHIVAL_FOOTNOTES.md")
+          assert os.path.exists("datasets/cell_derivation_manifest.csv")
           print("[OK] All 28 CSV schemas, 28 SPSS .sav, 4 Excel workbooks & catalog verified!")
           EOF
 
