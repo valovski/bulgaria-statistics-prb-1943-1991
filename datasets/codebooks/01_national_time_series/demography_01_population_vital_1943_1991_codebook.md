@@ -2,7 +2,7 @@
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv`](../../01_national_time_series/tables/demography_01_population_vital_1943_1991.csv) (`49` rows × `24` columns)
 - **Layer:** `01_national_time_series`
-- **Printed Title (BG):** IV. ДВИЖЕНИЕ НА НАСЕЛЕНИЕТО — 14. Умирания на деца на възраст до 1 година (детска смъртност) [SG 1960 p.46; SG 1990 crops pp.61,63,64 show monthly and age-specific deaths]
+- **Printed Title (BG):** III. НАСЕЛЕНИЕ — 6. Население към края на годината; 9. Сключени бракове, живородени, умрели и естествен прираст; 14. Умирания на деца до 1 година (SG 1960–1990)
 - **Printed Title (FR):** —
 - **Source Volume / Pages:** NSI010004298; NSI010001934; NSI010001498 pp. NSI010004298:pp.33,35-36; NSI010001934:p.46; NSI010001498:p.33; NSI010004298; NSI010001934 pp. NSI010004298:pp.33,35-36; NSI010001934:p.46; NSI010004298 pp. NSI010004298:pp.33,35-36; NSI010004298:p.68; NSI010004298; NSI010002657; NSI010003535 pp. NSI010004298:pp.33,35-36; NSI010002657:p.48; NSI010003535:p.100 (+ 18 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)

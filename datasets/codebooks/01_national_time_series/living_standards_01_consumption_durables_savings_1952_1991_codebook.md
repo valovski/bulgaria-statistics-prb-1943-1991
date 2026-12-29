@@ -2,7 +2,7 @@
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv`](../../01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv) (`40` rows × `25` columns)
 - **Layer:** `01_national_time_series`
-- **Printed Title (BG):** 10. Пенсии (SG 1970, p. 410; remaining crops off-page or blank)
+- **Printed Title (BG):** II. ОСНОВНИ ДАННИ ЗА СОЦИАЛНО-ИКОНОМИЧЕСКОТО РАЗВИТИЕ НА СТРАНАТА; IV. ЖИЗНЕНО РАВНИЩЕ — Потребление, спестявания и 10. Пенсии (SG 1960–1990)
 - **Printed Title (FR):** —
 - **Source Volume / Pages:** NSI010004298; NSI010002657 pp. NSI010004298:p.22; NSI010002657:p.413; NSI010002657:p.410; NSI010001934 pp. NSI010001934:p.283; NSI010001934:p.286; NSI010003535; NSI010001934 pp. NSI010003535:p.20; NSI010003535:pp.20,22; NSI010001934:p.283; NSI010001934:p.286; NSI010003535; NSI010002657 pp. NSI010003535:p.20; NSI010003535:pp.20,22; NSI010002657:p.413; NSI010002657:p.410 (+ 13 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)

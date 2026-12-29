@@ -2,7 +2,7 @@
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv`](../../01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv) (`44` rows × `24` columns)
 - **Layer:** `01_national_time_series`
-- **Printed Title (BG):** — (provided crops off-page)
+- **Printed Title (BG):** II. ОСНОВНИ ДАННИ ЗА СОЦИАЛНО-ИКОНОМИЧЕСКОТО РАЗВИТИЕ НА СТРАНАТА — Обществен продукт, национален доход, БВП и капитални вложения (SG 1980–1991)
 - **Printed Title (FR):** —
 - **Source Volume / Pages:** NSI010003535;NSI010004298;NSI010004361 pp. SG_1980 pp.12,138; SG_1990 p.120; SG_1991 p.12; NSI010002657 pp. SG_1970 p.88; NSI010003535;NSI010004361 pp. SG_1980 p.12; SG_1991 p.12; NSI010003535;NSI010004298;NSI010004361 pp. SG_1980 pp.12,14,138; SG_1990 p.120; SG_1991 pp.12,14 (+ 20 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)

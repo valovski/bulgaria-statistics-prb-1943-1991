@@ -2,7 +2,7 @@
 
 - **Primary CSV:** [`datasets/02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv`](../../02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv) (`223` rows × `13` columns)
 - **Layer:** `02_censuses_and_surveys`
-- **Printed Title (BG):** — (provided crops off-page or blank)
+- **Printed Title (BG):** IV. ЖИЗНЕНО РАВНИЩЕ НА НАСЕЛЕНИЕТО — 6. Разпределение на персонала, зает в народното стопанство, според месечния размер на работната заплата през месец декември 1989 г. по категории персонал (SG 1990, стр. 81)
 - **Printed Title (FR):** —
 - **Source Volume / Pages:** NSI010004298 pp. p. 81 (PDF p. 103); NSI010004298 pp. p. 84 (PDF p. 106); NSI010004298 pp. p. 85 (PDF p. 109); NSI010004298 pp. p. 87 (PDF p. 111)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)

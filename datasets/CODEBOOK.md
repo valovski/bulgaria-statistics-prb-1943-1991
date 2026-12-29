@@ -240,7 +240,7 @@ Every column in this collection carries explicit provenance in [`codebook_master
 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator source note | — | 30 | `1945-1947 not published in S...`, `Through 1954 museums_n inclu...`, `Libraries series begins 1951...` |
 
 ### 4. `datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv` (`49` rows × `24` columns)
-- **Standalone Codebook:** [`demography_01_population_vital_1943_1991_codebook.md`](codebooks/01_national_time_series/demography_01_population_vital_1943_1991_codebook.md) | **BG Title:** IV. ДВИЖЕНИЕ НА НАСЕЛЕНИЕТО — 14. Умирания на деца на възраст до 1 година (детска смъртност) [SG 1960 p.46; SG 1990 crops pp.61,63,64 show monthly and age-specific deaths] | **FR Title:** —
+- **Standalone Codebook:** [`demography_01_population_vital_1943_1991_codebook.md`](codebooks/01_national_time_series/demography_01_population_vital_1943_1991_codebook.md) | **BG Title:** III. НАСЕЛЕНИЕ — 6. Население към края на годината; 9. Сключени бракове, живородени, умрели и естествен прираст; 14. Умирания на деца до 1 година (SG 1960–1990) | **FR Title:** —
 
 | Column | Type | Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Official Source Definition | Missing | Examples |
 |---|---|---|---|---|---|---|---|---:|---|
@@ -488,7 +488,7 @@ Every column in this collection carries explicit provenance in [`codebook_master
 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator source note | — | 31 | `1951 Penal Code enacted (Feb...`, `1951 Penal Code chapters: so...`, `NSI010002575 p.200 prints ty...` |
 
 ### 12. `datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv` (`42` rows × `36` columns)
-- **Standalone Codebook:** [`labor_01_employment_wages_sectors_1948_1991_codebook.md`](codebooks/01_national_time_series/labor_01_employment_wages_sectors_1948_1991_codebook.md) | **BG Title:** XX. ЖИЗНЕНО РАВНИЩЕ НА НАСЕЛЕНИЕТО — 4. Средна годишна заплата на работниците и служещите по отрасли [SG 1970 p.408; other crops show p.91 investment indices and pp.43-44 mortality] | **FR Title:** —
+- **Standalone Codebook:** [`labor_01_employment_wages_sectors_1948_1991_codebook.md`](codebooks/01_national_time_series/labor_01_employment_wages_sectors_1948_1991_codebook.md) | **BG Title:** XX. ЖИЗНЕНО РАВНИЩЕ НА НАСЕЛЕНИЕТО — 4. Средна годишна заплата на работниците и служещите по отрасли; VII. ТРУД — Заети лица и средна работна заплата (SG 1960–1991) | **FR Title:** —
 
 | Column | Type | Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Official Source Definition | Missing | Examples |
 |---|---|---|---|---|---|---|---|---:|---|
@@ -575,7 +575,7 @@ Every column in this collection carries explicit provenance in [`codebook_master
 | `source_note` | string | `nominal` | `structural_key` | — | — | Source note | — | 0 | `[Pensions] SG 1959 breaks ou...`, `[Pensions] SG 1959 old-age=7...`, `[Female emp] Female total as...` |
 
 ### 14. `datasets/01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv` (`40` rows × `25` columns)
-- **Standalone Codebook:** [`living_standards_01_consumption_durables_savings_1952_1991_codebook.md`](codebooks/01_national_time_series/living_standards_01_consumption_durables_savings_1952_1991_codebook.md) | **BG Title:** 10. Пенсии (SG 1970, p. 410; remaining crops off-page or blank) | **FR Title:** —
+- **Standalone Codebook:** [`living_standards_01_consumption_durables_savings_1952_1991_codebook.md`](codebooks/01_national_time_series/living_standards_01_consumption_durables_savings_1952_1991_codebook.md) | **BG Title:** II. ОСНОВНИ ДАННИ ЗА СОЦИАЛНО-ИКОНОМИЧЕСКОТО РАЗВИТИЕ НА СТРАНАТА; IV. ЖИЗНЕНО РАВНИЩЕ — Потребление, спестявания и 10. Пенсии (SG 1960–1990) | **FR Title:** —
 
 | Column | Type | Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Official Source Definition | Missing | Examples |
 |---|---|---|---|---|---|---|---|---:|---|
@@ -606,7 +606,7 @@ Every column in this collection carries explicit provenance in [`codebook_master
 | `source_note` | string | `nominal` | `structural_key` | — | — | Source note | — | 19 | `Pensions in 1962 new leva (S...`, `SG_1960 p.283 pre-reform avg...`, `SG_1980 revised avg pension=...` |
 
 ### 15. `datasets/01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv` (`44` rows × `24` columns)
-- **Standalone Codebook:** [`macro_01_nmp_gdp_accumulation_1948_1991_codebook.md`](codebooks/01_national_time_series/macro_01_nmp_gdp_accumulation_1948_1991_codebook.md) | **BG Title:** — (provided crops off-page) | **FR Title:** —
+- **Standalone Codebook:** [`macro_01_nmp_gdp_accumulation_1948_1991_codebook.md`](codebooks/01_national_time_series/macro_01_nmp_gdp_accumulation_1948_1991_codebook.md) | **BG Title:** II. ОСНОВНИ ДАННИ ЗА СОЦИАЛНО-ИКОНОМИЧЕСКОТО РАЗВИТИЕ НА СТРАНАТА — Обществен продукт, национален доход, БВП и капитални вложения (SG 1980–1991) | **FR Title:** —
 
 | Column | Type | Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Official Source Definition | Missing | Examples |
 |---|---|---|---|---|---|---|---|---:|---|
@@ -741,7 +741,7 @@ Every column in this collection carries explicit provenance in [`codebook_master
 | `source_note` | string | `nominal` | `structural_key` | — | — | Source note | — | 0 | `1 Dec 1956 Housing Census, T...`, `1 Dec 1965 Housing Census (S...`, `1 Dec 1965 Census (1975 Cens...` |
 
 ### 21. `datasets/02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv` (`223` rows × `13` columns)
-- **Standalone Codebook:** [`living_standards_02_wage_income_inequality_1989_codebook.md`](codebooks/02_censuses_and_surveys/living_standards_02_wage_income_inequality_1989_codebook.md) | **BG Title:** — (provided crops off-page or blank) | **FR Title:** —
+- **Standalone Codebook:** [`living_standards_02_wage_income_inequality_1989_codebook.md`](codebooks/02_censuses_and_surveys/living_standards_02_wage_income_inequality_1989_codebook.md) | **BG Title:** IV. ЖИЗНЕНО РАВНИЩЕ НА НАСЕЛЕНИЕТО — 6. Разпределение на персонала, зает в народното стопанство, според месечния размер на работната заплата през месец декември 1989 г. по категории персонал (SG 1990, стр. 81) | **FR Title:** —
 
 | Column | Type | Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Official Source Definition | Missing | Examples |
 |---|---|---|---|---|---|---|---|---:|---|

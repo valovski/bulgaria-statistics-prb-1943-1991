@@ -2,7 +2,7 @@
 
 - **Primary CSV:** [`datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv`](../../01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv) (`42` rows × `36` columns)
 - **Layer:** `01_national_time_series`
-- **Printed Title (BG):** XX. ЖИЗНЕНО РАВНИЩЕ НА НАСЕЛЕНИЕТО — 4. Средна годишна заплата на работниците и служещите по отрасли [SG 1970 p.408; other crops show p.91 investment indices and pp.43-44 mortality]
+- **Printed Title (BG):** XX. ЖИЗНЕНО РАВНИЩЕ НА НАСЕЛЕНИЕТО — 4. Средна годишна заплата на работниците и служещите по отрасли; VII. ТРУД — Заети лица и средна работна заплата (SG 1960–1991)
 - **Printed Title (FR):** —
 - **Source Volume / Pages:** NSI010002657;NSI010003535 pp. SG_1970 p.66,p.408; SG_1980 pp.12-13; NSI010002039;NSI010002084;NSI010002202 pp. SG_1962:81,84;SG_1963:83,86;SG_1965:71; NSI010002657;NSI010001934;NSI010003535 pp. SG_1970 p.66,p.408; SG_1960 pp.71,322; SG_1980 pp.12-13; NSI010001934 pp. SG_1960 p.322 (+ 16 more refs)
 - **Master References:** [`CODEBOOK.md`](../../CODEBOOK.md) · [`codebook_master.csv`](../../codebook_master.csv)
