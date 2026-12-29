@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | Години | — | Years | — | — | 0 | `1960`, `1965`, `1970` |
 | 2 | `okrug_code` | string | `nominal` | `structural_key` | — | — | Okrug code (curator-assigned) | — | — | 0 | `SOF_C`, `BLG`, `BGS` |

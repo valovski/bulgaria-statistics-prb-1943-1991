@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `record_type` | string | `nominal` | `structural_key` | — | — | Record type | — | — | 0 | `period_life_table`, `annual_fertility`, `period_asfr_residence` |
 | 2 | `period_label` | string | `nominal` | `structural_key` | Периоди [Table 18 p.66 / Table 26 p.56] | — | Period label | — | — | 0 | `1956-1957`, `1960-1962`, `1965-1967` |

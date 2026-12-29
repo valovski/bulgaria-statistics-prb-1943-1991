@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | — | — | Year | — | — | 0 | `1948`, `1949`, `1950` |
 | 2 | `flag_accounting_regime` | string | `nominal` | `structural_key` | — | — | Accounting regime flag (MPS NMP vs SNA GDP) | — | — | 0 | `MPS_NMP_only`, `MPS_and_SNA_GDP_bridge` |

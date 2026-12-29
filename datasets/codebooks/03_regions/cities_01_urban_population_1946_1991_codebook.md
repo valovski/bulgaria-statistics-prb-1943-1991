@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `city_bg` | string | `nominal` | `structural_key` | Градове | — | City name in Bulgarian | — | — | 0 | `София`, `Пловдив`, `Варна` |
 | 2 | `city_en` | string | `nominal` | `structural_key` | — | — | City name in English | — | — | 0 | `Sofia`, `Plovdiv`, `Varna` |

@@ -1,14 +1,14 @@
-# IBM SPSS Statistics — User Guide & Variable Specification — DOI #3 (`v0.9.1-alpha`, 28 `.sav` Files)
+# IBM SPSS Statistics — User Guide and Variable Specification — DOI #3 (`v0.9.1-alpha`, 28 `.sav` Files)
 
 All **28 `.sav` files** across `01_national_time_series/spss/`, `02_censuses_and_surveys/spss/`, `03_regions/spss/`, and `04_international/spss/` are native UTF-8 IBM SPSS datasets built and verified 1:1 against their primary CSV tables via `pyreadstat`.
 
-## 1. Variable Naming, DDI Labels, Types & `SYSMIS` Guarantees
+## 1. Variable Naming, DDI Labels, Types and `SYSMIS` Guarantees
 
-- **Exact 1:1 Variable-Name & String Parity (Zero Truncation):** Every column across all `28` `.sav` files preserves its exact primary CSV variable name and full UTF-8 string width (verified cell-by-cell against CSVs).
-- **DDI Variable Labels, Value Labels & Measurement Levels:** Every variable carries a descriptive English DDI label with explicit units (`persons`, `thousand leva`, `valuta leva`, `%`, `per 1,000`, `sq. km`, etc.), native SPSS measurement levels (`scale` for numeric counts/rates/amounts; `nominal` or `ordinal` for codes, flags, and text), and Value Labels on coded flags (`flag_currency_regime`, `flag_accounting_regime`, etc.).
+- **Exact 1:1 Variable-Name and String Parity (Zero Truncation):** Every column across all `28` `.sav` files preserves its exact primary CSV variable name and full UTF-8 string width (verified cell-by-cell against CSVs).
+- **DDI Variable Labels, Value Labels and Measurement Levels:** Every variable carries a descriptive English DDI label with explicit units (`persons`, `thousand leva`, `valuta leva`, `%`, `per 1,000`, `sq. km`, etc.), native SPSS measurement levels (`scale` for numeric counts/rates/amounts; `nominal` or `ordinal` for codes, flags, and text), and Value Labels on coded flags (`flag_currency_regime`, `flag_accounting_regime`, etc.).
 - **Missingness Semantics (`SYSMIS`, All Rows Preserved):**
   - Original TsSU/NSI print **`—` (em-dash)** = true numeric **`0`**.
-  - Original print **`.` / `...` / blank / suppressed or uncollected category** (e.g., omitted `1975` & `1985` ethnic census tabulations) = SPSS System-Missing (**`SYSMIS`**) for numeric columns and `""` for string columns. Missing values are never imputed or zero-filled.
+  - Original print **`.` / `...` / blank / suppressed or uncollected category** (e.g., omitted `1975` and `1985` ethnic census tabulations) = SPSS System-Missing (**`SYSMIS`**) for numeric columns and `""` for string columns. Missing values are never imputed or zero-filled.
 
 ---
 
@@ -24,7 +24,7 @@ Always check the panel-filter and currency-regime rules below before running `SU
   - `demography_02_life_expectancy_fertility_1946_1991.sav` (`65 × 34`) — Filter `record_type` (`life_table` vs. `annual_fertility`) and `residence`.
   - `politics_01_elections_bkp_mass_orgs_1945_1991.sav` (`323 × 13`) — Filter `panel_section` and `year`.
 
-### Layer 02 — Censuses & Surveys (`02_censuses_and_surveys/spss/`, 5 files — MANDATORY Panel Filters)
+### Layer 02 — Censuses and Surveys (`02_censuses_and_surveys/spss/`, 5 files — MANDATORY Panel Filters)
 1. `census_01_population_ethnicity_education_1946_1985.sav` (`286 × 13`) — Filter ONE `panel_section`, ONE `census_year`, and ONE `universe_scope` before summing or applying `WEIGHT BY total.`.
 2. `households_01_budgets_social_groups_1965_1990.sav` (`942 × 13`) — Survey averages per household/capita; do NOT apply `WEIGHT BY`. Filter `social_group_en`, `budget_side` (`income` vs. `expenditure`), and `year`.
 3. `housing_01_dwellings_utilities_censuses_1956_1985.sav` (`438 × 15`) — Filter ONE `panel_section`, ONE `census_year`, and ONE `residence` (`total` vs. `urban`/`rural`).
@@ -39,7 +39,7 @@ Always check the panel-filter and currency-regime rules below before running `SU
 
 ### Layer 04 — International (`04_international/spss/`, 2 files — Do NOT use `WEIGHT BY`)
 1. `intl_01_cmea_oecd_macro_living_standards_1960_1990.sav` (`240 × 23`) — Secondary compiled UN/FAO/CMEA panel (`30` countries × `8` benchmark years).
-2. `intl_02_world_vital_stats_comparative_1960_1990.sav` (`396 × 17`) — Secondary compiled vital rates & life expectancy (`44` countries × `9` benchmark years).
+2. `intl_02_world_vital_stats_comparative_1960_1990.sav` (`396 × 17`) — Secondary compiled vital rates and life expectancy (`44` countries × `9` benchmark years).
 
 ---
 

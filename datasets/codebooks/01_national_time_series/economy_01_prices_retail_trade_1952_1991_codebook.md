@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | Години [p.336, Ceni_3 p.1] | — | Year | — | — | 0 | `1952`, `1953`, `1954` |
 | 2 | `flag_currency_regime` | string | `nominal` | `structural_key` | — | — | Currency regime flag (pre-1962 vs post-1962 lev) | — | — | 0 | `1952_1961_reform_lev`, `1962_1991_new_lev` |

@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | Години | — | Year | — | — | 0 | `1948`, `1949`, `1950` |
 | 2 | `tkzs_count` | integer | `scale` | `printed_primary` | 10. Показатели за развитието на трудово-кооперативните земеделски стопанства  /  Брой на ТКЗС в края на годината | — | Number of TKZS (collective farms) | — | — | 31 | `2747`, `2744`, `2723` |

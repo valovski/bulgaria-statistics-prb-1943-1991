@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | — | — | Year | — | — | 0 | `1965`, `1970`, `1975` |
 | 2 | `social_group_bg` | string | `nominal` | `structural_key` | домакинствата (общо / на работниците / на интелигенцията и служещите) | — | Social group in Bulgarian | — | — | 0 | `Общо`, `Работници`, `Интелигенция и служещи` |

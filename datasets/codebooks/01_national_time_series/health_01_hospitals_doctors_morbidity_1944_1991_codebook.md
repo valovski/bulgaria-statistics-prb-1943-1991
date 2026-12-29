@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | 1939, 1944, 1948, ... [pp.354-357] | — | Year | — | — | 0 | `1944`, `1946`, `1947` |
 | 2 | `hospital_establishments_n` | integer | `scale` | `curator_derived` | Болнични заведения — Общо — брой [Table 1, p.354] | — | Hospital establishments, total, number | **D1:** Rule 1 hybrid sum: 1953-1954 = Болници + Родилни домове + Стационари при НИИ (SG 1956 p.122); 1944, 1948, 1952, 1955-1991 directly printed 1:1 | — | 14 | `175`, `475`, `908` |

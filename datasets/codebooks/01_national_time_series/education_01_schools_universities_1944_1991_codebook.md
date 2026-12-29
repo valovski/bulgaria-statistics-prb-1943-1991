@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | [not printed separately; derived from school_year start] | — | Start calendar year of school year | — | — | 0 | `1944`, `1945`, `1946` |
 | 2 | `school_year` | string | `nominal` | `structural_key` | 1944/45 [Table 3 p.343, Table 1 p.330] / Години [p.294] | Années [p.294] | School year | — | — | 0 | `1944/45`, `1945/46`, `1946/47` |

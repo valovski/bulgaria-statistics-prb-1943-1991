@@ -1,4 +1,4 @@
-# OWID & Gapminder Visualization Exports — DOI #3 (`1943–1991`, `v0.9.1-alpha`)
+# OWID and Gapminder Visualization Exports — DOI #3 (`1943–1991`, `v0.9.1-alpha`)
 
 Ready-to-import visualization exports derived strictly from the verified primary CSVs in this collection (`0` imputation, `0` dead columns, `0` duplicate entity–year pairs):
 
@@ -10,7 +10,7 @@ Ready-to-import visualization exports derived strictly from the verified primary
 | :--- | :--- | :--- | :---: |
 | `owid_prb_national_1943_1991.csv` | **Our World in Data (OWID Grapher)** (`Entity, Code, Year`) | Bulgaria (`BGR`), `1943–1991` | 30 |
 | `gapminder_prb_28_okruzi_1960_1986.csv` | **Gapminder Offline** (`region, time`) | `28` PRB Okruzi, `1960–1986` | 8 |
-| `gapminder_prb_intl_cmea_oecd_1960_1990.csv` | **Gapminder Offline** (`country, time`) | CMEA & OECD countries, `1960–1990` | 9 |
+| `gapminder_prb_intl_cmea_oecd_1960_1990.csv` | **Gapminder Offline** (`country, time`) | CMEA and OECD countries, `1960–1990` | 9 |
 
 ---
 

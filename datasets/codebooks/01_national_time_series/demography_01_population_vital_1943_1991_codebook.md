@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | Години / Периоди [p.46] | — | Year | — | — | 0 | `1943`, `1944`, `1945` |
 | 2 | `pop_end_total` | integer | `scale` | `printed_agg_rate` | 6. Население към края на годината  /  Общо  /  всичко | — | Year-end population, total | — | — | 0 | `6856000`, `6913300`, `6971100` |

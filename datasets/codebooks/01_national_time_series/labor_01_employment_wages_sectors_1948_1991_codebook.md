@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | 1948, 1952, 1956, ... [p.408] | — | Year | — | — | 0 | `1948`, `1950`, `1952` |
 | 2 | `flag_currency_regime` | string | `nominal` | `structural_key` | — | — | Currency regime flag | — | — | 0 | `pre_1952_old_lev`, `1952_1961_reform_lev`, `1962_1991_new_lev` |

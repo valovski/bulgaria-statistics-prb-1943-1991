@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | [column headers by year: 1939, 1944, 1948, ...] | — | Year | — | — | 0 | `1944`, `1948`, `1949` |
 | 2 | `theaters_n` | integer | `scale` | `printed_primary` | Театри [p.346] | — | Theaters, number | — | — | 0 | `17`, `21`, `23` |

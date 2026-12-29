@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | 1939, 1948, 1949, ... [pp.93,96-98] | — | Year | — | — | 0 | `1948`, `1949`, `1950` |
 | 2 | `ind_gross_output_idx_1939` | integer | `scale` | `printed_agg_rate` | 3. Обща продукция на цялата промишленост — Индекси при база 1939 г. = 100 — Общо [p.93] | — | Gross output of all industry, index (base 1939 = 100), total | — | — | 29 | `203`, `268`, `309` |

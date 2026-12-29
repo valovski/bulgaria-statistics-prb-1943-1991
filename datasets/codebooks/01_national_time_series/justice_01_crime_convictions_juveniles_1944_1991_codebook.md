@@ -9,7 +9,7 @@
 
 ## Variable Dictionary (1:1 Archival Column Mapping)
 
-| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
+| # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) and Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | Година на влизане присъдата в сила [pp.14-16,20] | — | Year in which sentence entered into force | — | — | 0 | `1944`, `1945`, `1946` |
 | 2 | `penal_code_regime` | string | `nominal` | `structural_key` | — | — | Penal Code regime | — | — | 0 | `1896_criminal_law`, `1951_penal_code`, `1968_penal_code` |
