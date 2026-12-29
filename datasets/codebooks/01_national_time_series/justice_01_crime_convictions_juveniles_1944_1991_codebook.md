@@ -12,7 +12,7 @@
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | Година на влизане присъдата в сила [pp.14-16,20] | — | Year in which sentence entered into force | — | — | 0 | `1944`, `1945`, `1946` |
-| 2 | `penal_code_regime` | string | `nominal` | `structural_key` | [not in printed column header; derived from Наказателен кодекс regime] | — | Penal Code regime | — | — | 0 | `1896_criminal_law`, `1951_penal_code`, `1968_penal_code` |
+| 2 | `penal_code_regime` | string | `nominal` | `structural_key` | — | — | Penal Code regime | — | — | 0 | `1896_criminal_law`, `1951_penal_code`, `1968_penal_code` |
 | 3 | `crimes_convicted_total` | integer | `scale` | `printed_agg_rate` | Престъпления завършили с осъждане — общо [Table 2, p.16; equals с осъждане + с условно осъждане on p.14] | — | Crimes ending in conviction (including suspended sentences), total | — | — | 0 | `19211`, `36712`, `26761` |
 | 4 | `persons_convicted_total` | integer | `scale` | `printed_agg_rate` | Обвиняеми лица — осъдени лица — общо [Table 1, p.14] | — | Convicted persons, total | — | — | 0 | `19335`, `43685`, `26623` |
 | 5 | `persons_convicted_male` | integer | `scale` | `printed_primary` | 2. Осъдени лица според влезлите в сила присъди по групи възрасти и пол  /  Общо  /  Мъже | — | Convicted persons, male | — | — | 16 | `29198`, `29794`, `27496` |
@@ -42,5 +42,5 @@
 | 29 | `fine_sentences` | integer | `scale` | `printed_primary` | 4. Осъдени лица според влезлите в сила присъди по наложени наказания  /  Глоба | — | Sentences of fine | — | — | 16 | `5192`, `6197`, `4937` |
 | 30 | `mandatory_settlement_sentences` | integer | `scale` | `printed_primary` | 4. Осъдени лица според влезлите в сила присъди по наложени наказания  /  Задължително заселване | — | Sentences of mandatory settlement | — | — | 25 | `46`, `113`, `176` |
 | 31 | `juvenile_reform_school_tvu` | integer | `scale` | `printed_primary` | 4. Осъдени лица според влезлите в сила присъди по наложени наказания  /  Училища-интернати (ТВУ) | — | Placements in labor-educational schools (TVU) for juveniles | — | — | 16 | `615`, `511`, `418` |
-| 32 | `source_ref` | string | `nominal` | `structural_key` | [not in printed source — provenance metadata] | — | Source reference identifier and pages | — | — | 0 | `NSI010002575_pp14-16_pdf014-...`, `NSI010004443_pp25-28_pdf029-...` |
-| 33 | `source_note` | string | `nominal` | `structural_key` | [not in printed source — curator note] | — | Curator source note | — | — | 31 | `1951 Penal Code enacted (Feb...`, `1951 Penal Code chapters: so...`, `NSI010002575 p.200 prints ty...` |
+| 32 | `source_ref` | string | `nominal` | `structural_key` | — | — | Source reference identifier and pages | — | — | 0 | `NSI010002575_pp14-16_pdf014-...`, `NSI010004443_pp25-28_pdf029-...` |
+| 33 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator source note | — | — | 31 | `1951 Penal Code enacted (Feb...`, `1951 Penal Code chapters: so...`, `NSI010002575 p.200 prints ty...` |

@@ -33,8 +33,8 @@
 | 20 | `tv_broadcast_hours` | integer | `scale` | `printed_primary` | 12. Телевизионни програми  /  (Часове)  /  Обща програма | — | Television broadcasting hours | — | — | 28 | `3887`, `4397`, `4924` |
 | 21 | `museums_n` | integer | `scale` | `printed_primary` | 5. Музеи  /  Музеи | — | Museums, number | — | — | 0 | `73`, `68`, `70` |
 | 22 | `museum_exhibits_ths` | integer | `scale` | `printed_primary` | 5. Музеи  /  Експонати — хиляди | — | Museum exhibits, thousands | — | — | 14 | `1800`, `2006`, `2109` |
-| 23 | `source_ref` | string | `nominal` | `structural_key` | [not in printed source — provenance metadata] | — | Source reference identifier and pages | — | — | 0 | `NSI010002202_p346_pdf398; NS...`, `NSI010003087_p364_pdf406; NS...`, `NSI010001774_p118_pdf130; NS...` |
-| 24 | `source_note` | string | `nominal` | `structural_key` | [not in printed source — curator note] | — | Curator source note | — | — | 30 | `1945-1947 not published in S...`, `Through 1954 museums_n inclu...`, `Libraries series begins 1951...` |
+| 23 | `source_ref` | string | `nominal` | `structural_key` | — | — | Source reference identifier and pages | — | — | 0 | `NSI010002202_p346_pdf398; NS...`, `NSI010003087_p364_pdf406; NS...`, `NSI010001774_p118_pdf130; NS...` |
+| 24 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator source note | — | — | 30 | `1945-1947 not published in S...`, `Through 1954 museums_n inclu...`, `Libraries series begins 1951...` |
 
 ## Curator-Derived Variables in This Table (4-Class Policy D1–D4)
 

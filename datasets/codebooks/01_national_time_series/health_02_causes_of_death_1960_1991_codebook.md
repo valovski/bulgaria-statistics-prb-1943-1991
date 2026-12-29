@@ -12,7 +12,7 @@
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | 1958, 1959, 1960 [p.54] | — | Year | — | — | 0 | `1960`, `1961`, `1962` |
-| 2 | `icd_revision` | string | `nominal` | `structural_key` | [not in printed column header; table title mentions Кратка международна...] | — | ICD classification revision tag | — | — | 0 | `ICD-5_1938_short_Soviet1951`, `ICD-7_B_list`, `ICD-8_B_list` |
+| 2 | `icd_revision` | string | `nominal` | `structural_key` | — | — | ICD classification revision tag | — | — | 0 | `ICD-5_1938_short_Soviet1951`, `ICD-7_B_list`, `ICD-8_B_list` |
 | 3 | `deaths_total` | integer | `scale` | `printed_agg_rate` | Общо — Всичко — общо¹) — всичко [p.54] | — | Total deaths, all causes | — | — | 0 | `63665`, `62562`, `69640` |
 | 4 | `deaths_infectious_parasitic` | integer | `scale` | `printed_primary` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  БРОЙ  /  Общо  /  Инфекциозни болести и паразитози | — | Deaths from infectious and parasitic diseases | — | — | 0 | `2129`, `2100`, `2023` |
 | 5 | `deaths_tb` | integer | `scale` | `curator_derived` | 24. Умрели през 1974 г.  /  Общо  /  всички  /  B 5 Туберкулоза на дихателната система (010—012) + B 6 Друга туберкулоза, вкл. късните последици (013—019) | — | Deaths from tuberculosis: total (sum of respiratory and other TB printed rows) | **D1:** Sum of two printed tuberculosis rows (respiratory tuberculosis + other tuberculosis; e.g., B5 + B6 in SG 1975 p. 54) | — | 17 | `1252`, `1345`, `1403` |
@@ -30,8 +30,8 @@
 | 17 | `rate_respiratory_per100k` | numeric | `scale` | `printed_agg_rate` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  НА 100000 ЧОВЕКА ОТ НАСЕЛЕНИЕТО  /  Общо  /  Болести на дихателната система | — | Mortality rate from respiratory diseases, per 100,000 population | — | — | 13 | `108.3`, `107.5`, `139.5` |
 | 18 | `rate_digestive_per100k` | numeric | `scale` | `printed_agg_rate` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  НА 100000 ЧОВЕКА ОТ НАСЕЛЕНИЕТО  /  Общо  /  Болести на храносмилателната система | — | Mortality rate from digestive diseases, per 100,000 population | — | — | 13 | `22.7`, `24.6`, `25.3` |
 | 19 | `rate_external_accidents_poisonings_per100k` | numeric | `scale` | `printed_agg_rate` | 9. УМРЕЛИ ПО ПРИЧИНИ  /  НА 100000 ЧОВЕКА ОТ НАСЕЛЕНИЕТО  /  Общо  /  Травми и отравяния | — | Mortality rate from external causes, accidents, and poisonings, per 100,000 population | — | — | 13 | `54.2`, `54.3`, `57.2` |
-| 20 | `source_ref` | string | `nominal` | `structural_key` | [not in printed source — provenance metadata] | — | Source reference identifier and pages | — | — | 0 | `NSI010001991_p54_pdf070; NSI...`, `NSI010002084_p54_pdf070; NSI...`, `NSI010002149_p54_pdf070` |
-| 21 | `source_note` | string | `nominal` | `structural_key` | [not in printed source — curator note] | — | Curator source note | — | — | 0 | `1938 Short International Nom...`, `First year of ICD-7 (1955 re...`, `ICD-7 B-list (B1-B50): infec...` |
+| 20 | `source_ref` | string | `nominal` | `structural_key` | — | — | Source reference identifier and pages | — | — | 0 | `NSI010001991_p54_pdf070; NSI...`, `NSI010002084_p54_pdf070; NSI...`, `NSI010002149_p54_pdf070` |
+| 21 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator source note | — | — | 0 | `1938 Short International Nom...`, `First year of ICD-7 (1955 re...`, `ICD-7 B-list (B1-B50): infec...` |
 
 ## Curator-Derived Variables in This Table (4-Class Policy D1–D4)
 

@@ -34,8 +34,8 @@
 | 21 | `whooping_cough_cases` | integer | `scale` | `printed_primary` | 9. Регистрирани заболявания от заразни болести — Абсолютен брой — Лоша кашлица (коклюш) [p.357] | — | Registered infectious disease cases: whooping cough (pertussis), absolute number | — | — | 10 | `1053`, `2369`, `6643` |
 | 22 | `dysentery_cases` | integer | `scale` | `printed_primary` | 10. Регистрирани заболявания от заразни болести  /  Брой  /  Дизентерия | — | Registered infectious disease cases: dysentery, absolute number | — | — | 10 | `135`, `454`, `3043` |
 | 23 | `viral_hepatitis_cases` | integer | `scale` | `printed_primary` | 10. Регистрирани заболявания от заразни болести  /  Брой  /  Инфекциозен хепатит | — | Registered infectious disease cases: viral hepatitis, absolute number | — | — | 10 | `0`, `2138`, `12221` |
-| 24 | `source_ref` | string | `nominal` | `structural_key` | [not in printed source — provenance metadata] | — | Source reference identifier and pages | — | — | 0 | `NSI010002202_p354_pdf410; NS...`, `NSI010002084_p364_pdf402`, `NSI010002084_p363_pdf401; NS...` |
-| 25 | `source_note` | string | `nominal` | `structural_key` | [not in printed source — curator note] | — | Curator source note | — | — | 11 | `Includes private hospitals (...`, `Registered infectious diseas...`, `Medical personnel includes p...` |
+| 24 | `source_ref` | string | `nominal` | `structural_key` | — | — | Source reference identifier and pages | — | — | 0 | `NSI010002202_p354_pdf410; NS...`, `NSI010002084_p364_pdf402`, `NSI010002084_p363_pdf401; NS...` |
+| 25 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator source note | — | — | 11 | `Includes private hospitals (...`, `Registered infectious diseas...`, `Medical personnel includes p...` |
 
 ## Curator-Derived Variables in This Table (4-Class Policy D1–D4)
 

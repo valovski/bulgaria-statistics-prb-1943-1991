@@ -16,7 +16,7 @@
 | 3 | `country_en` | string | `nominal` | `structural_key` | — | — | Countries (English) | — | — | 0 | `Australia`, `Austria`, `Albania` |
 | 4 | `bloc` | string | `nominal` | `structural_key` | — | — | Geopolitical / economic bloc (curator-assigned) | — | — | 0 | `OECD_West`, `Non_Aligned_Socialist`, `CMEA` |
 | 5 | `year` | integer | `scale` | `structural_key` | 1960; 1965; 1970; 1975; ... | — | Year | — | — | 0 | `1960`, `1965`, `1970` |
-| 6 | `pop_mid_ths` | integer | `scale` | `printed_primary` | Население към средата на годината (Милиони) | — | Mid-year population (thousands, scaled from printed millions) | — | — | 9 | `10280`, `11390`, `12510` |
+| 6 | `pop_mid_ths` | integer | `scale` | `curator_derived` | Население към средата на годината (Милиони) | — | Mid-year population (thousands, scaled from printed millions) | **D3:** All rows (SG 1980 p.595, SG 1991-1992 p.373): printed mid-year population in millions (Милиони) * 1,000 | — | 9 | `10280`, `11390`, `12510` |
 | 7 | `birth_rate_per_1000` | numeric | `scale` | `printed_agg_rate` | Живородени на 1 000 души от населението | — | Live births per 1,000 population | — | — | 16 | `22.4`, `19.7`, `20.6` |
 | 8 | `death_rate_per_1000` | numeric | `scale` | `printed_agg_rate` | Умрели на 1 000 души от населението | — | Deaths per 1,000 population | — | — | 17 | `8.6`, `8.8`, `9.0` |
 | 9 | `natural_increase_per_1000` | numeric | `scale` | `curator_derived` | — | — | Natural increase per 1,000 population (birth rate minus death rate) | **D2:** birth_rate_per_1000 - death_rate_per_1000 | — | 22 | `13.8`, `10.9`, `11.6` |
@@ -33,4 +33,5 @@
 
 The following variables are computed deterministically by the curator rather than transcribed verbatim from a printed cell, and are automatically excluded from `datasets/audit/sample_blind_audit.py`:
 
+- **`pop_mid_ths` (`D3`):** All rows (SG 1980 p.595, SG 1991-1992 p.373): printed mid-year population in millions (Милиони) * 1,000
 - **`natural_increase_per_1000` (`D2`):** birth_rate_per_1000 - death_rate_per_1000

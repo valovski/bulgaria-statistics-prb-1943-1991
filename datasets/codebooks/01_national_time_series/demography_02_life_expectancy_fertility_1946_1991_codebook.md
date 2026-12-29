@@ -11,10 +11,10 @@
 
 | # | Column | Type | SPSS Measure | Origin | Verbatim BG Header | Verbatim FR Header | Literal EN Label | Derivation (D1–D4) & Formula | Official Source Definition | Missing | Sample Values |
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
-| 1 | `record_type` | string | `nominal` | `structural_key` | [not in printed source — curator record discriminator] | — | Record type | — | — | 0 | `period_life_table`, `annual_fertility`, `period_asfr_residence` |
+| 1 | `record_type` | string | `nominal` | `structural_key` | — | — | Record type | — | — | 0 | `period_life_table`, `annual_fertility`, `period_asfr_residence` |
 | 2 | `period_label` | string | `nominal` | `structural_key` | Периоди [Table 18 p.66 / Table 26 p.56] | — | Period label | — | — | 0 | `1956-1957`, `1960-1962`, `1965-1967` |
-| 3 | `period_midyear` | numeric | `scale` | `structural_key` | [not in printed source — derived midpoint of period_label] | — | Period midpoint year | — | — | 0 | `1956.5`, `1961`, `1966` |
-| 4 | `residence` | string | `nominal` | `structural_key` | [not on inspected crops; urban/rural from fertility/life tables] | — | Place of residence (total / urban / rural) | — | — | 0 | `total`, `urban`, `rural` |
+| 3 | `period_midyear` | numeric | `scale` | `structural_key` | — | — | Period midpoint year | — | — | 0 | `1956.5`, `1961`, `1966` |
+| 4 | `residence` | string | `nominal` | `structural_key` | — | — | Place of residence (total / urban / rural) | — | — | 0 | `total`, `urban`, `rural` |
 | 5 | `e0_total` | numeric | `scale` | `printed_agg_rate` | Средна продължителност на живота на населението през отделните периоди — Общо (Години) [p.66, p.56] | — | Average life expectancy at birth, total, years | — | SG 1962 p.66 fn.1 / SG 1965 p.56 fn.1: 'Изчисленията са направени от БАН.' (Calculations made by the Bulgarian Academy of Sciences.) | 55 | `65.89`, `69.59`, `70.66` |
 | 6 | `e0_male` | numeric | `scale` | `printed_agg_rate` | Мъже — средна продължителност на предстоящия живот в години (e°x) [age 0, p.66, p.56] / Общо-Мъже [Table 18/26] | — | Average life expectancy of remaining life at age 0, males, years | — | — | 55 | `64.17`, `67.82`, `68.81` |
 | 7 | `e0_female` | numeric | `scale` | `printed_agg_rate` | Жени — средна продължителност на предстоящия живот в години (e°x) [age 0, p.66, p.56] / Общо-Жени [Table 18/26] | — | Average life expectancy of remaining life at age 0, females, years | — | — | 55 | `67.65`, `71.35`, `72.67` |
@@ -43,5 +43,5 @@
 | 30 | `abortion_rate_per1000` | numeric | `scale` | `printed_agg_rate` | 2. Плодовитост  /  Коефициент на абортност — ‰ | — | Abortion rate, per 1,000 women | — | — | 60 | `36.9`, `64.5`, `72.9` |
 | 31 | `sex_ratio_births_m_per_1000f` | integer | `scale` | `printed_agg_rate` | 13. Коефициенти за естествено движение на населението  /  Живородени момчета на 1000 живородени момичета | — | Sex ratio of births, males per 1,000 females | — | — | 19 | `1066`, `1065`, `1071` |
 | 32 | `sex_ratio_deaths_m_per_1000f` | integer | `scale` | `printed_agg_rate` | 13. Коефициенти за естествено движение на населението  /  Умрели мъже на 1000 умрели жени | — | Sex ratio of deaths, males per 1,000 females | — | — | 19 | `1144`, `1137`, `1124` |
-| 33 | `source_ref` | string | `nominal` | `structural_key` | [not in printed source — provenance metadata] | — | Source reference identifier and pages | — | — | 0 | `NSI010002039_p66-67_pdf082-0...`, `NSI010002202_p56-57_pdf072-0...`, `NSI010002657_p58-59_pdf072-0...` |
-| 34 | `source_note` | string | `nominal` | `structural_key` | [not in printed source — curator note] | — | Curator source note | — | — | 0 | `First postwar official PRB l...`, `Full age schedule from SG 19...`, `Rolling 3-year official life...` |
+| 33 | `source_ref` | string | `nominal` | `structural_key` | — | — | Source reference identifier and pages | — | — | 0 | `NSI010002039_p66-67_pdf082-0...`, `NSI010002202_p56-57_pdf072-0...`, `NSI010002657_p58-59_pdf072-0...` |
+| 34 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator source note | — | — | 0 | `First postwar official PRB l...`, `Full age schedule from SG 19...`, `Rolling 3-year official life...` |
