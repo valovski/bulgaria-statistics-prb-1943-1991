@@ -58,14 +58,14 @@ Following the **ICPSR / IPUMS / Clio Infra Verbatim Transcription Standard**, al
 
 `0` always denotes a verified zero count; empty cells denote uncollected, structurally inapplicable, or state-suppressed series (such as `1975` and `1985` census ethnicity breakdowns) and must never be imputed as zero. No literal placeholder strings (`"NA"`, `"N/A"`, `"null"`, `"-"`, `"..."`) are permitted in primary CSVs.
 
-### 3.3. Transliteration standard (Bulgarian cyrillic to latin)
+### 3.3. Transliteration standard (Bulgarian Cyrillic to Latin)
 All English-language geographic, administrative, and institutional transliterations (`*_en` columns, variable names, and documentation) follow the official **Bulgarian Law on Transliteration (2009); Standardized System (*Обтекаема система*)**, endorsed internationally by **UNGEGN Resolution X/6 (2012)** and **BGN/PCGN (2013)** (e.g., *Vratsa*, *Veliko Tarnovo*, *Shumen*, *Kyustendil*, *Kardzhali*, *Pazardzhik*, *Mihaylovgrad*, *Targovishte*, *okrug*, *oblast*, *chitalishta*). Original Bulgarian Cyrillic strings (`*_bg`) are preserved intact alongside the standardized English columns.
 
 ---
 
-## 4. Verbatim codebook standard, semantic-drift audit and 4-Class derivation policy (D1–D4)
+## 4. Verbatim codebook standard, semantic-drift audit and 4-class derivation policy (D1–D4)
 
-### 4.1. Zero-Semantic-Imputation standard and pre-fix drift audit
+### 4.1. Zero-semantic-imputation standard and pre-fix drift audit
 To guarantee strict terminology fidelity between original NSI printed headers and machine-readable schemas, all `135` primary source tables across the 3-DOI collection (`81` in DOI #1, `27` in DOI #2, `27` in DOI #3; `2,768` source columns total) underwent a `100%` visual header-crop audit against original archival scans (assisted by **Google Gemini Hydrogen**, December 2026, complementing primary visual transcription and engineering performed with **Google Gemini Neon**, `High` thinking level; initially designated `Gemini 4 Neon`, December 2026).
 
 Under the **Zero-Semantic-Imputation Standard**, every `snake_case` variable name and `Literal EN Label` translates the verbatim printed Bulgarian (`Verbatim BG Header`) heading without injecting modern editorial glosses or unprinted operational definitions. The `Official Source Definition` field records a definition **only** where printed explicitly in the NSI volume preface, table header, or footnote (`—` otherwise).
@@ -77,7 +77,7 @@ Under the **Zero-Semantic-Imputation Standard**, every `snake_case` variable nam
 | **DOI #3 (`1943–1991`)** | `27` | `10` (`37.0%`) | `50 / 590` (`8.47%`) | `46` literal renames (incl. `cons_bread_bakery_kg`; `*_mln_valuta_leva` guarded) |
 | **Pooled 3-DOI Archive** | **`135`** | **`37` (`27.4%`)** | **`151 / 2,768` (`5.46%`)** | **`145` literal column renames + `413` `*_en` fixes + `100.0%` (`2,073/2,073`) verbatim BG/FR headers** |
 
-### 4.2. Complete 4-Class derivation policy (D1–D4) and CI enforcement
+### 4.2. Complete 4-class derivation policy (D1–D4) and CI enforcement
 No variable is derived ad hoc. Every `curator_derived` variable across all three DOIs belongs to one of four complete classes, carries its exact mathematical formula in [`codebook_master.csv`](codebook_master.csv) and its standalone per-table codebook (`codebooks/<layer>/<table_stem>_codebook.md`), never overwrites a printed NSI cell, and is **100% excluded** from [`audit/sample_blind_audit.py`](audit/sample_blind_audit.py):
 
 - **Class D1; Exact Archival Margin Reconstruction (`A + B` or `Total − Subset`):** Complete complement or sub-sector sum reconstructed solely from printed cells on the same scan (e.g., `literate_female = total − male`, `urban = kingdom − rural`, `hospital_beds + sanatoria_beds`).
@@ -93,7 +93,7 @@ No variable is derived ad hoc. Every `curator_derived` variable across all three
 
 ## 5. Primary source methodological definitions, prefaces and verbatim sampling designs
 
-### 5.1. Verified primary-volume methodological Rules and chapter notes
+### 5.1. Verified primary-volume methodological rules and chapter notes
 Front-to-back audit of the unindexed chapter-opening methodological pages and table footnotes across `SG 1947–1948`, `SG 1963–1980`, `SG 1991–1992`, and standalone thematic publications surfaced the following official definitions and structural breaks:
 
 - **`1964 → 1965` Population Concept Break (`demography_01`, `prb_master_panel`, `SG 1980 p. 49`, `SG 1992 p. 35`):** **Through `1964`, population figures refer to PRESENT (*de facto* / *налично*) population; from `1965` onward, they refer to PERMANENT (*de jure* / *постоянно*) population** (including residents temporarily abroad `<1` year). Intercensal `1947–1956` estimates were interpolated using vital/migration balances with a census-reconciliation correction factor. Visually verified superscript attachment on life-expectancy tables (`demography_02`, `NSI010002039` p. 66, `NSI010004437` p. 25): the footnote *`Изчисленията са направени от БАН`* applies **only to the pre-war life tables (`1921–1926`, `1927–1934`, `1935–1939`)**, not to postwar `1956–1991` life tables.
@@ -127,7 +127,7 @@ Front-to-back audit of the unindexed chapter-opening methodological pages and ta
 ### 6.1. Complete table- and cell-level footnote registry
 Every unique cited PDF page across all `28/28` primary CSVs (`583/583` unique pages across `83` volumes: `33` image-only contact sheets + `71` OCR-page contact sheets) was visually audited for table- and cell-level footnotes, source quirks, and scope exceptions. The complete verbatim registry—grouped by CSV filename for rapid lookup—is maintained separately in **[`ARCHIVAL_FOOTNOTES.md`](ARCHIVAL_FOOTNOTES.md)**.
 
-### 6.2. Cross-Edition seam harmonization and denominator guards
+### 6.2. Cross-edition seam harmonization and denominator guards
 All major year-over-year jumps across edition boundaries were visually audited at 200 DPI against NSI PDFs and reconciled cleanly:
 - **`trade_01_foreign_trade_cmea_west_1944_1991.csv` (`1955`, `1957–1959` Valuta-Lev Currency Seam Fixed):** Replaced the four pre-1962 valuta-lev rows originally taken from `SG 1960` (`~5.816:1` BNB trade revaluation scale, NOT `10:1` domestic redenomination) with exact **post-1962 valuta-lev** figures visually verified in `NSI010002042` (*Foreign Trade 1955–1961*, 1962, pp. 7, 9, 15–17), `NSI010002086` (*1956–1962*, 1963, pp. 9, 15–17, resolving a `0.1 mln` 1958 rounding quirk), and `NSI010002204` (*1939, 1945–1964*, 1965, pp. 9, 20–22, adding `1955` CMEA/developed/developing shares). Overlap years `1956` and `1960` match `SG 1970`/`1980` to the exact `0.1 mln lv`. All `3` Foreign Trade volumes were added to `catalog.csv` (`80 → 83` volumes).
 - **`labor_01` and `labor_02` (`1950`, `1955`, `1958`, `1959` Pre-/Post-1961 Branch Taxonomy Seam Fixed):** `SG 1960` used NSI's pre-1961 classification (placing *Пренос-превоз* cartage cooperatives in *Other* and road capital repair in *Construction*, causing a `-40%/+80%` zig-zag in Transport). Replaced `1950`, `1955`, and `1959` with exact post-1961 harmonized branch counts, post-1962 wages, and `1959` female branch shares from `NSI010002039` (`SG 1962` pp. 79, 81, 83–84), `NSI010002084` (`SG 1963` pp. 83, 85–86), and `NSI010002202` (`SG 1965` pp. 69, 71), matching `SG 1970` to the single person on all overlap years. Because NSI never republished **`1958`** on the post-1961 taxonomy, incompatible pre-1961 `1958` sectoral counts, sectoral wages, and female branch shares are left blank while preserving harmonized `1958` totals (`1,413,889` workers, `30.5%` female, `835.0 lv` avg wage, real wage index `174`).
@@ -205,16 +205,16 @@ In accordance with 2026 COPE, ICMJE, and *Scientific Data* AI transparency guide
 
 **Human Accountability:** The named curator; Vladimir Valovski, Sofia University "St. Kliment Ohridski" (ORCID: `0009-0000-6215-0707`; ROR: `https://ror.org/02jv3hz03`); defined the corpus scope, resolved all historical and methodological breaks, performs the independent blind visual audit, and accepts sole scholarly responsibility for all datasets and documentation; AI tools are not credited as co-authors.
 
-### 10.2. Maintenance, versioning and errata policy (datasheets for datasets, section 7)
+### 10.2. Maintenance, versioning and errata policy (Datasheets for Datasets, Section 7)
 This repository is maintained by Vladimir Valovski (`valovski`); transcription discrepancies, newly verified NSI errata, or schema issues can be reported via GitHub Issues. Releases follow `MAJOR.MINOR.PATCH` semantic versioning (`-alpha` suffix prior to curator manual audit and prose rewrite), and every Zenodo version DOI is immutable and permanently resolvable—corrections are published as new numbered versions documented in [`../CHANGELOG.md`](../CHANGELOG.md) rather than silently overwriting prior releases. Under the verbatim errata rule, original NSI printed arithmetic quirks and official *Печатни грешки / Поправки* slips are visually audited against source PDFs and documented transparently via `[QUIRK]` flags and `source_note`.
 
 ---
 
-## 11. Standardized digitization, derivation, and encoding Rules
+## 11. Standardized digitization, derivation, and encoding rules
 
 To ensure full reproducibility and eliminate undocumented editorial choices across all three companion collections (DOI #1 `1880–1942`, DOI #2 `1880–1944`, DOI #3 `1943–1991`), every table follows eight explicit rules enforced by automated CI checks (`datasets/audit_integrity.py` and `datasets/verify_all.py`):
 
-### 11.1 Four-Rule derivation charter and exact cell-level manifest (`cell_derivation_manifest.csv`)
+### 11.1. Four-rule derivation charter and exact cell-level manifest (`cell_derivation_manifest.csv`)
 
 The default rule for all substantive data columns is **no derivation**: estimation, interpolation, imputation, unweighted proxy averaging, and interpretive coding are forbidden. Any column containing even a single transformed or computed row is tagged `origin = curator_derived` at the column level (**One-Row-Contamination Rule**) so that blind printed-cell audits never sample a derived figure. At the cell level, [`datasets/cell_derivation_manifest.csv`](cell_derivation_manifest.csv) indexes every individually derived cell by exact coordinate (`csv_rel`, `csv_line`, `row_key`, `column_name`, `value`, `cell_origin`, `rule_id`, `derivation_class`, `exact_formula`, `source_citation`), preserving explicit printed-verbatim provenance for unchanged rows on hybrid columns:
 
@@ -227,7 +227,7 @@ The default rule for all substantive data columns is **no derivation**: estimati
 
 **Exact cell-level provenance for this collection (DOI #3, 1943–1991):** Out of **31,073** substantive non-key data cells across **28** tables, **26,859 (86.438%)** are transcribed verbatim from printed archival tables (including **3,586** verbatim printed cells within hybrid columns) and **4,214 (13.562%)** are logged individually in `datasets/cell_derivation_manifest.csv` (Rule 1: 2,541, Rule 2: 213, Rule 4: 1,460).
 
-### 11.2 Eight explicit digitization and formatting standards
+### 11.2. Eight explicit digitization and formatting standards
 
 | Standard | Binding Rule Across All Three Companion DOIs |
 | :--- | :--- |
