@@ -652,7 +652,7 @@
           {
             "name": "crimes_against_republic",
             "type": "number",
-            "description": "Crimes against the People's Republic, convicted"
+            "description": "Crimes against the Republic, convicted"
           },
           {
             "name": "prison_sentences",
@@ -1411,12 +1411,12 @@
           {
             "name": "special_schools_n",
             "type": "number",
-            "description": "Schools for mentally handicapped, hard-to-educate, deaf-mute, blind, and speech-impaired children, establishments"
+            "description": "Schools for slow-developing, hard-to-educate, deaf-mute, blind, and children with speech defects, establishments"
           },
           {
             "name": "special_students_n",
             "type": "number",
-            "description": "Schools for mentally handicapped, hard-to-educate, deaf-mute, blind, and speech-impaired children, students"
+            "description": "Schools for slow-developing, hard-to-educate, deaf-mute, blind, and children with speech defects, students"
           },
           {
             "name": "vocational_tech_schools_n",
@@ -1937,7 +1937,7 @@
           {
             "name": "crimes_against_republic",
             "type": "number",
-            "description": "Crimes against the People's Republic, convicted"
+            "description": "Crimes against the Republic, convicted"
           },
           {
             "name": "crimes_against_person",
