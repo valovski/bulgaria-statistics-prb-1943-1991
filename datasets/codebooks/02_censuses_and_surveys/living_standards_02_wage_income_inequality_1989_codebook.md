@@ -24,3 +24,32 @@
 | 11 | `source_nsi_id` | string | `nominal` | `structural_key` | — | — | NSI source publication identifier | — | — | 0 | `NSI010004298` |
 | 12 | `source_pages` | string | `nominal` | `structural_key` | — | — | Source page numbers | — | — | 0 | `p. 81 (PDF p. 103)`, `p. 84 (PDF p. 106)`, `p. 85 (PDF p. 109)` |
 | 13 | `source_note` | string | `nominal` | `structural_key` | — | — | Source note | — | — | 0 | `SG 1990 Ch. IV Table 6 (p. 8...`, `SG 1990 Ch. IV Table 8 (p. 8...`, `SG 1990 Ch. IV Table 13 (p. ...` |
+
+
+## Category Value Dictionary (Verbatim Archival BG / FR -> EN)
+
+Every English-only category slug in this table maps 1:1 to its visually verified printed archival label in [`category_value_dictionary.csv`](../../category_value_dictionary.csv):
+
+| Column | Dimension | CSV Value | Verbatim Printed BG | Verbatim Printed FR | Literal EN Translation | Source Page | Archival Note |
+|---|---|---|---|---|---|---|---|
+| `subgroup_en` | — | `agricultural_workers` | Селскостопански труженици | — | Agricultural workers / agricultural toilers | NSI010004298 p. 85 (PDF p. 109) | — |
+| `subgroup_en` | — | `all_pensions` | 13. Пенсии според месечния размер на една пенсия | — | Pensions by monthly amount of one pension (all pensions) | NSI010004298 p. 84 (PDF p. 106) | — |
+| `subgroup_en` | — | `auxiliary_personnel` | помощен персонал | — | auxiliary personnel | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `by_children_under_16_per_capita` | По брой на децата до 16 г. / На човек | — | By number of children up to 16 years / Per person | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `by_children_under_16_per_household` | По брой на децата до 16 г. / На домакинство | — | By number of children up to 16 years / Per household | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `by_household_size_per_capita` | По брой на членовете / На човек | — | By number of members / Per person | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `by_household_size_per_household` | По брой на членовете / На домакинство | — | By number of members / Per household | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `by_social_group_per_capita` | По обществени групи / На човек | — | By social groups / Per person | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `by_social_group_per_household` | По обществени групи / На домакинство | — | By social groups / Per household | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `housing_savings_deposits` | 21. Разпределение на жилищно-спестовните влогове по размер на влога | — | Distribution of housing-savings deposits by size of deposit | NSI010004298 p. 87 (PDF p. 111) | — |
+| `subgroup_en` | — | `intelligentsia_employees` | Интелигенция и служещи | — | Intelligentsia and employees | NSI010004298 p. 85 (PDF p. 109) | — |
+| `subgroup_en` | — | `management` | ръководни кадри | — | leading/managerial cadres | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `poverty_headcount_rate` | Относителен дял на населението с доходи под социалния минимум — % | — | Relative share of the population with incomes below the social minimum — % | NSI010004298 p. 81 (PDF p. 103) | Printed row literally reads 'Relative share of the population with incomes below the social minimum — %'; 'poverty_headcount_rate' is a modern analytical label not printed on the scan. |
+| `subgroup_en` | — | `regular_savings_deposits` | 20. Разпределение на спестовните влогове по размер на влога | — | Distribution of savings deposits by size of deposit | NSI010004298 p. 87 (PDF p. 111) | — |
+| `subgroup_en` | — | `security_guards` | охрана | — | security / guards | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `specialists` | специалисти | — | specialists | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `total_households` | Общо | — | Total | NSI010004298 p. 85 (PDF p. 109) | — |
+| `subgroup_en` | — | `total_per_capita` | Общо — левове / На човек | — | Total — leva / Per person | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `total_per_household` | Общо — левове / На домакинство | — | Total — leva / Per household | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `total_personnel` | общо | — | total | NSI010004298 p. 81 (PDF p. 103) | — |
+| `subgroup_en` | — | `workers` | работници (p. 81) / Работници (p. 85) | — | workers | NSI010004298 pp. 81, 85 (PDF pp. 103, 109) | — |

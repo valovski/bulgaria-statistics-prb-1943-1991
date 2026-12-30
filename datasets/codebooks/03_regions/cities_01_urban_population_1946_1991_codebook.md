@@ -23,3 +23,20 @@
 | 10 | `pop_1991` | integer | `scale` | `printed_primary` | Население на 31.12.1991 г.: 1991 (общо) | — | Population as of 31.12.1991 (total) | — | — | 0 | `1140795`, `379112`, `316231` |
 | 11 | `source_ref` | string | `nominal` | `structural_key` | — | — | Source reference identifier | — | — | 0 | `NSI010001872_p24_pdf038;NSI0...`, `NSI010001872_p23_pdf037;NSI0...` |
 | 12 | `source_note` | string | `nominal` | `structural_key` | — | — | Source note | — | — | 0 | `All cities with end-of-year ...` |
+
+
+## Category Value Dictionary (Verbatim Archival BG / FR -> EN)
+
+Every English-only category slug in this table maps 1:1 to its visually verified printed archival label in [`category_value_dictionary.csv`](../../category_value_dictionary.csv):
+
+| Column | Dimension | CSV Value | Verbatim Printed BG | Verbatim Printed FR | Literal EN Translation | Source Page | Archival Note |
+|---|---|---|---|---|---|---|---|
+| `oblast_1987_en` | — | `Burgas` | БУРГАСКА ОБЛАСТ | — | Burgas Oblast | NSI010004445 p. 189 (PDF p. 195) | — |
+| `oblast_1987_en` | — | `Haskovo` | ХАСКОВСКА ОБЛАСТ | — | Haskovo Oblast | NSI010004445 p. 198 (PDF p. 204) | — |
+| `oblast_1987_en` | — | `Lovech` | ЛОВЕШКА ОБЛАСТ | — | Lovech Oblast | NSI010004445 p. 191 (PDF p. 197) | — |
+| `oblast_1987_en` | — | `Mihaylovgrad` | МИХАЙЛОВГРАДСКА ОБЛАСТ | — | Mihaylovgrad Oblast | NSI010004445 p. 193 (PDF p. 199) | — |
+| `oblast_1987_en` | — | `Plovdiv` | ПЛОВДИВСКА ОБЛАСТ | — | Plovdiv Oblast | NSI010004445 p. 194 (PDF p. 200) | — |
+| `oblast_1987_en` | — | `Razgrad` | РАЗГРАДСКА ОБЛАСТ | — | Razgrad Oblast | NSI010004445 p. 195 (PDF p. 201) | — |
+| `oblast_1987_en` | — | `Sofia City` | ОБЛАСТ ГРАД СОФИЯ | — | City of Sofia Oblast | NSI010004445 p. 189 (PDF p. 195) | — |
+| `oblast_1987_en` | — | `Sofia Oblast` | СОФИЙСКА ОБЛАСТ | — | Sofia Oblast | NSI010004445 p. 196 (PDF p. 202) | — |
+| `oblast_1987_en` | — | `Varna` | ВАРНЕНСКА ОБЛАСТ | — | Varna Oblast | NSI010004445 p. 190 (PDF p. 196) | — |
