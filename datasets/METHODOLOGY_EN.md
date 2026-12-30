@@ -29,7 +29,7 @@ The package adheres to **Frictionless Data Package 1.0** (`../datapackage.json`)
 
 ---
 
-## 2. Digitization, verification and blind visual audit protocol (0% raw OCR for numbers)
+## 2. Digitization, verification and blind visual audit protocol (0% raw OCR for data, headers and labels)
 
 ### 2.1. Visual transcription and deterministic verification pipeline
 Dense Cold War print grids, small-point tabular fonts, and faded microfilm-era NSI scans produce systematic digit-substitution and column-alignment errors under automated OCR. Accordingly, **zero raw OCR output was used for numeric transcription**:
@@ -61,6 +61,8 @@ Following the **ICPSR / IPUMS / Clio Infra Verbatim Transcription Standard**, al
 ### 3.3. Transliteration standard (Bulgarian Cyrillic to Latin)
 All English-language geographic, administrative, and institutional transliterations (`*_en` columns, variable names, and documentation) follow the official **Bulgarian Law on Transliteration (2009); Standardized System (*Обтекаема система*)**, endorsed internationally by **UNGEGN Resolution X/6 (2012)** and **BGN/PCGN (2013)** (e.g., *Vratsa*, *Veliko Tarnovo*, *Shumen*, *Kyustendil*, *Kardzhali*, *Pazardzhik*, *Mihaylovgrad*, *Targovishte*, *okrug*, *oblast*, *chitalishta*). Original Bulgarian Cyrillic strings (`*_bg`) are preserved intact alongside the standardized English columns.
 
+
+**English translation standard for category labels and variable descriptions (`*_en`, `literal_label_en`):** All Bulgarian row categories (`*_bg`), table titles, column hierarchies (`verbatim_header_bg`), and archival footnotes were visually transcribed directly from rendered `200–400 DPI` archival scans (not raw OCR) alongside official printed French equivalents (`*_fr`, `verbatim_header_fr`) wherever published in bilingual Kingdom volumes. English translations (`*_en`, `literal_label_en`) follow a strict **Zero-Semantic-Imputation literal standard**, cross-anchored against both the Bulgarian text and the contemporary official French translation where available: domain-specific historical and institutional terms (*okrug*, *okoliya*, *oblast*, *chitalishta*, *feldsher*, *patente* tax, *TKZS*, *DZS*, *valuta leva*) are preserved rather than anachronistically modernized (while non-derogatory English equivalents such as *Romani* are used in `*_en` under CARE principles alongside verbatim archival Bulgarian strings in `*_bg`). Where machine-readable CSV headers use compact `snake_case` identifiers, the complete, untruncated multi-level Bulgarian and French printed wording and literal English description are stored 1:1 in [`codebook_master.csv`](codebook_master.csv), standalone per-table codebooks (`codebooks/`), [`CODEBOOK.md`](CODEBOOK.md), root `datapackage.json`, and SPSS `.sav` DDI variable labels.
 
 ### 3.4. Eight explicit digitization and formatting standards
 
