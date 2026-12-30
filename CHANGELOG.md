@@ -7,7 +7,7 @@ All notable methodological revisions, archival discoveries, verification milesto
 ## [v0.9.1-alpha] (2026-12-28)
 
 ### Blind-Audit Expansion (`n = 370 / DOI`), Exact Sampling Frame Publication and Metadata Purge (2026-12-30)
-- **Stratified Blind-Audit Upgrade to `n = 370` (`1,110` pooled; `< 1%` two-sided 95% CI) and Exact Sampling Frame (`2026-12-30`):** Upgraded `datasets/audit/sample_blind_audit.py` to `n = 370` (`[99.01%, 100.00%]` two-sided 95% Clopper–Pearson CI per DOI, `[99.67%, 100.00%]` pooled at 0 errors) and published exact sampling-frame counts (`N_frame = 13,580` eligible printed cells across `26/26` primary tables; `59,718` pooled across `130` tables).
+- **Stratified Blind-Audit Upgrade to `n = 370` (`1,110` pooled; `< 1%` two-sided 95% CI) and Exact Sampling Frame (`2026-12-30`):** Upgraded `datasets/audit/sample_blind_audit.py` to `n = 370` (`[99.01%, 100.00%]` two-sided 95% Clopper–Pearson CI per DOI, `[99.67%, 100.00%]` pooled at 0 errors) and published exact sampling-frame counts (`N_frame = 12,972` eligible printed cells across `26/26` primary tables; `57,291` pooled across `130` tables).
 - **Codebook Crop-Note Purge + Gate A Hardening (`2026-12-30`):** Cleaned `122` remaining internal crop/off-page notes in `codebook_master.csv` (adding verbatim `SG 1990 p. 81` and official CSO/NSI section titles), tightened Gate A in `datasets/audit_integrity.py`, fixed broken `LF` table row plus stripped thousands-separator rule in `METHODOLOGY_EN/BG.md`, and updated `verify_all.py` header table count (`26 -> 28 CSVs`).
 
 ### Complete Column-Origin PDF Verification, Cell-Level Manifest, 4-Rule Derivation Charter and 3-Decimal Ratio Standardization (2026-12-29)
