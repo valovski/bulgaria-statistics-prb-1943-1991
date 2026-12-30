@@ -6,6 +6,10 @@ All notable methodological revisions, archival discoveries, verification milesto
 
 ## [v0.9.1-alpha] (2026-12-28)
 
+### Blind-Audit Expansion (`n = 370 / DOI`), Exact Sampling Frame Publication and Metadata Purge (2026-12-30)
+- **Stratified Blind-Audit Upgrade to `n = 370` (`1,110` pooled; `< 1%` two-sided 95% CI) and Exact Sampling Frame (`2026-12-30`):** Upgraded `datasets/audit/sample_blind_audit.py` to `n = 370` (`[99.01%, 100.00%]` two-sided 95% Clopper–Pearson CI per DOI, `[99.67%, 100.00%]` pooled at 0 errors) and published exact sampling-frame counts (`N_frame = 13,580` eligible printed cells across `26/26` primary tables; `59,718` pooled across `130` tables).
+- **Codebook Crop-Note Purge + Gate A Hardening (`2026-12-30`):** Cleaned `122` remaining internal crop/off-page notes in `codebook_master.csv` (adding verbatim `SG 1990 p. 81` and official CSO/NSI section titles), tightened Gate A in `datasets/audit_integrity.py`, fixed broken `LF` table row plus stripped thousands-separator rule in `METHODOLOGY_EN/BG.md`, and updated `verify_all.py` header table count (`26 -> 28 CSVs`).
+
 ### Complete Column-Origin PDF Verification, Cell-Level Manifest, 4-Rule Derivation Charter and 3-Decimal Ratio Standardization (2026-12-29)
 - **100% Verbatim Footnote and Column-Origin PDF Audit (`26/26` source tables, `352` printed columns):** Verified all archival footnotes against NSI/CSU PDFs (fixing `9` misattributions and adding `7` omitted footnotes) and caught `36` remaining hybrid/scaled/derived columns across `12` tables (`+15` mirrored Master Panel columns; `14/26` tables 100% clean).
 - **Zero Silent Corrections:** Restored verbatim printed `100.4` on `okruzi_01` `1985 Гр. София` (`SG 1986 p. 450` Table 2 missing-digit printer typo for `1,199,405 / 1,194.3 = 1,004.274`; `p. 451` prints `912.7`) with full documentation in `source_note` and `ARCHIVAL_FOOTNOTES.md`.
