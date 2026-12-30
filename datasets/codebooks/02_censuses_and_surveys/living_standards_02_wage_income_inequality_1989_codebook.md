@@ -13,7 +13,7 @@
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `year` | integer | `scale` | `structural_key` | — | — | Year | — | — | 0 | `1989`, `1980`, `1984` |
 | 2 | `panel` | string | `nominal` | `structural_key` | — | — | Panel identifier | — | — | 0 | `A_monthly_wage_brackets_dec1...`, `B_social_minimum_1989`, `C_monthly_pension_brackets_1...` |
-| 3 | `subgroup_en` | string | `nominal` | `structural_key` | — | — | Subgroup label in English | — | — | 0 | `total_personnel`, `workers`, `specialists` |
+| 3 | `subgroup_en` | string | `nominal` | `structural_key` | — | — | Subgroup label in English | — | See datasets/category_value_dictionary.csv and the per-table codebook for the 1:1 verbatim printed BG/FR to EN category dictionary. | 0 | `total_personnel`, `workers`, `specialists` |
 | 4 | `bracket_bg` | string | `nominal` | `structural_key` | — | — | Wage, income, or pension bracket in Bulgarian | — | — | 0 | `Общо`, `До 160`, `161-180` |
 | 5 | `bracket_en` | string | `nominal` | `structural_key` | — | — | Wage, income, or pension bracket in English | — | — | 0 | `Total`, `Up to 160 leva`, `161-180 leva` |
 | 6 | `lower_leva` | integer | `scale` | `structural_key` | — | — | Lower bound of bracket (leva) | — | — | 52 | `0`, `161`, `181` |
@@ -44,7 +44,7 @@ Every English-only category slug in this table maps 1:1 to its visually verified
 | `subgroup_en` | — | `housing_savings_deposits` | 21. Разпределение на жилищно-спестовните влогове по размер на влога | — | Distribution of housing-savings deposits by size of deposit | NSI010004298 p. 87 (PDF p. 111) | — |
 | `subgroup_en` | — | `intelligentsia_employees` | Интелигенция и служещи | — | Intelligentsia and employees | NSI010004298 p. 85 (PDF p. 109) | — |
 | `subgroup_en` | — | `management` | ръководни кадри | — | leading/managerial cadres | NSI010004298 p. 81 (PDF p. 103) | — |
-| `subgroup_en` | — | `poverty_headcount_rate` | Относителен дял на населението с доходи под социалния минимум — % | — | Relative share of the population with incomes below the social minimum — % | NSI010004298 p. 81 (PDF p. 103) | Printed row literally reads 'Relative share of the population with incomes below the social minimum — %'; 'poverty_headcount_rate' is a modern analytical label not printed on the scan. |
+| `subgroup_en` | — | `below_social_minimum_pct` | Относителен дял на населението с доходи под социалния минимум — % | — | Relative share of the population with incomes below the social minimum — % | NSI010004298 p. 81 (PDF p. 103) | — |
 | `subgroup_en` | — | `regular_savings_deposits` | 20. Разпределение на спестовните влогове по размер на влога | — | Distribution of savings deposits by size of deposit | NSI010004298 p. 87 (PDF p. 111) | — |
 | `subgroup_en` | — | `security_guards` | охрана | — | security / guards | NSI010004298 p. 81 (PDF p. 103) | — |
 | `subgroup_en` | — | `specialists` | специалисти | — | specialists | NSI010004298 p. 81 (PDF p. 103) | — |

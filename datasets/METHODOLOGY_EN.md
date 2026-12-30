@@ -116,7 +116,10 @@ The default rule for all substantive data columns is **no derivation**: estimati
 | **Rule 3** | `D3` (`*_calc`) | Arithmetic verification counterpart paired beside an untouched printed figure when NSI/GDS printed an internal sum or index error | Untouched printed value preserved; `*_calc` ratios rounded to `0.001` |
 | **Rule 4** | `D2` | Denominator-safe analytical ratios, shares, per-capita rates, and net balances | Standardized to **3 decimal places (`0.001`)**; excluded from blind printed-cell audits |
 
-**Exact cell-level provenance for this collection (DOI #3, 1943–1991):** Out of **31,073** substantive non-key data cells across **28** tables, **26,859 (86.438%)** are transcribed verbatim from printed archival tables (including **3,586** verbatim printed cells within hybrid columns) and **4,214 (13.562%)** are logged individually in `datasets/cell_derivation_manifest.csv` (Rule 1: 2,541, Rule 2: 213, Rule 4: 1,460).
+**Exact cell-level provenance for this collection (DOI #3, 1943–1991):** Out of **31,091** substantive non-key data cells across **28** tables, **26,859 (86.388%)** are transcribed verbatim from printed archival tables (including **3,891** verbatim printed cells within hybrid columns) and **4,232 (13.612%)** are logged individually in `datasets/cell_derivation_manifest.csv` (Rule 1: 2,559, Rule 2: 213, Rule 4: 1,460).
+
+**Category value dictionary and compact `snake_case` lookup (`category_value_dictionary.csv`, CI Gate D):** For every table whose category column uses English labels or compact `snake_case` slugs without an inline `*_bg` column (3 tables, **80** distinct category values in this collection; **404** across all three companion DOIs), [`datasets/category_value_dictionary.csv`](category_value_dictionary.csv) records the visually verified 1:1 mapping from each CSV value to its verbatim printed Bulgarian and French archival label, literal English translation, and source page. `build_codebooks.py` embeds the corresponding table-specific dictionary directly into each standalone per-table codebook under `datasets/codebooks/`, every affected column in `codebook_master.csv` explicitly cross-references it, and `audit_integrity.py` Gate D verifies 100% live CSV membership on every commit.
+
 ---
 
 ## 5. Primary source methodological definitions, prefaces and verbatim sampling designs

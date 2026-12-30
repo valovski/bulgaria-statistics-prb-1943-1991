@@ -13,7 +13,7 @@
 |---:|---|---|---|---:|---|---|---|---|---|---:|---|
 | 1 | `city_bg` | string | `nominal` | `structural_key` | Градове | — | City name in Bulgarian | — | — | 0 | `София`, `Пловдив`, `Варна` |
 | 2 | `city_en` | string | `nominal` | `structural_key` | — | — | City name in English | — | — | 0 | `Sofia`, `Plovdiv`, `Varna` |
-| 3 | `oblast_1987_en` | string | `nominal` | `structural_key` | ОБЛАСТ ГРАД СОФИЯ; БУРГАСКА ОБЛАСТ | — | 1987 oblast name in English | — | — | 0 | `Sofia City`, `Plovdiv`, `Varna` |
+| 3 | `oblast_1987_en` | string | `nominal` | `structural_key` | ОБЛАСТ ГРАД СОФИЯ; БУРГАСКА ОБЛАСТ | — | 1987 oblast name in English | — | See datasets/category_value_dictionary.csv and the per-table codebook for the 1:1 verbatim printed BG/FR to EN category dictionary. | 0 | `Sofia City`, `Plovdiv`, `Varna` |
 | 4 | `pop_1946` | integer | `scale` | `printed_primary` | Налично население според преброяванията на фактическа територия: 1946 | — | De facto census population on actual territory: 1946 | — | — | 0 | `366801`, `126563`, `76954` |
 | 5 | `pop_1956` | integer | `scale` | `printed_primary` | Население на 31.12.1991 г.: 1956 (общо) | — | Population: 1956 (total) | — | — | 0 | `644727`, `161836`, `120345` |
 | 6 | `pop_1965` | integer | `scale` | `printed_primary` | Население на 31.12.1991 г.: 1965 (общо) | — | Population: 1965 (total) | — | — | 0 | `802388`, `222947`, `180633` |
