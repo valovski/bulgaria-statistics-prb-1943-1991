@@ -437,7 +437,7 @@
           {
             "name": "cons_bread_bakery_kg",
             "type": "number",
-            "description": "Per capita consumption of bread and flour (kg)"
+            "description": "Per-capita consumption: bread and bakery products (kg)"
           },
           {
             "name": "durables_tvs_per100hh",
@@ -582,7 +582,7 @@
           {
             "name": "rpi_prev_yr_pct",
             "type": "number",
-            "description": "Retail price index, previous year = 100 (percent)"
+            "description": "Retail price index (1952-1989) / Consumer price index (1990-1991), previous year = 100 (percent)"
           },
           {
             "name": "rpi_coop_market_total_idx_1960",
@@ -706,12 +706,12 @@
           {
             "name": "socialist_sector_arable_land_pct",
             "type": "number",
-            "description": "Socialist sector share of arable land, percent"
+            "description": "Socialist sector share of arable land (%, summed sub-rows / derived 1991)"
           },
           {
             "name": "personal_private_plots_arable_land_pct",
             "type": "number",
-            "description": "Personal and private farms share of arable land, percent"
+            "description": "Personal and private plots share of arable land (%, summed sub-rows / derived 1991)"
           },
           {
             "name": "arable_land_ths_ha",
@@ -781,7 +781,7 @@
           {
             "name": "chem_fertilizers_active_ths_t",
             "type": "number",
-            "description": "Chemical fertilizers in active substance, thousand tons"
+            "description": "Chemical fertilizers in active substance (thousand tons; scaled /1,000 from printed tons)"
           },
           {
             "name": "source_nsi_id",
@@ -895,7 +895,7 @@
           {
             "name": "radio_subscribers_ths",
             "type": "number",
-            "description": "Radio subscribers, thousands"
+            "description": "Radio subscribers (thousands; scaled /1,000 from printed exact count)"
           },
           {
             "name": "radio_broadcast_hours",
@@ -905,7 +905,7 @@
           {
             "name": "tv_subscribers_ths",
             "type": "number",
-            "description": "Television subscribers, thousands"
+            "description": "Television subscribers (thousands; scaled /1,000 from printed exact count)"
           },
           {
             "name": "tv_broadcast_hours",
@@ -1039,7 +1039,7 @@
           {
             "name": "divorce_rate_per1000",
             "type": "number",
-            "description": "Divorce rate, per 1,000 population"
+            "description": "Crude divorce rate per 1,000 population (scaled /10 from printed per-10,000 rate)"
           },
           {
             "name": "life_exp_male_period",
@@ -1332,7 +1332,7 @@
           {
             "name": "rpi_prev_yr_pct",
             "type": "number",
-            "description": "Retail price index, previous year = 100 (percent)"
+            "description": "Retail price index (1952-1989) / Consumer price index (1990-1991), previous year = 100 (percent)"
           },
           {
             "name": "rpi_coop_market_total_idx_1960",
@@ -1674,7 +1674,7 @@
           {
             "name": "deaths_tb",
             "type": "number",
-            "description": "Deaths from tuberculosis"
+            "description": "Deaths from tuberculosis: total (sum of respiratory and other TB printed rows)"
           },
           {
             "name": "deaths_neoplasms_cancer",
@@ -1709,7 +1709,7 @@
           {
             "name": "deaths_other",
             "type": "integer",
-            "description": "Deaths from all other causes"
+            "description": "Deaths from all other ICD causes (residual sum of remaining printed rows)"
           },
           {
             "name": "rate_total_per100k",
@@ -1848,7 +1848,7 @@
           {
             "name": "tobacco_products_ths_t",
             "type": "number",
-            "description": "Tobacco products, thousand tons"
+            "description": "Tobacco products output (thousand tons; scaled /1,000 from printed tons)"
           },
           {
             "name": "source_nsi_id",
@@ -2071,7 +2071,7 @@
           {
             "name": "employed_total_ths",
             "type": "number",
-            "description": "Total employed persons, thousands"
+            "description": "Total employed persons (thousands; scaled /1,000 from printed exact count)"
           },
           {
             "name": "material_sphere_share_pct",
@@ -2131,7 +2131,7 @@
           {
             "name": "emp_education_persons",
             "type": "number",
-            "description": "Workers and employees in education, culture, and art, persons"
+            "description": "Employed persons: education (1948-1979 incl. culture and art; 1980-1991 education only)"
           },
           {
             "name": "emp_health_persons",
@@ -2146,7 +2146,7 @@
           {
             "name": "emp_other_persons",
             "type": "number",
-            "description": "Workers and employees in other branches, persons"
+            "description": "Employed persons in remaining branches (residual sum of printed rows)"
           },
           {
             "name": "avg_annual_wage_total_leva",
@@ -2221,7 +2221,7 @@
           {
             "name": "unemployment_rate_pct",
             "type": "number",
-            "description": "Registered unemployment rate, percent"
+            "description": "Registered unemployment rate (%, derived from unemployed / labor force)"
           },
           {
             "name": "source_nsi_id",
@@ -2380,7 +2380,7 @@
           {
             "name": "general_work_disability_pensions_ths",
             "type": "number",
-            "description": "General and work disability pensions (thousands)"
+            "description": "General work-accident and disability pensions (thousands; summed 1948-1957)"
           },
           {
             "name": "agricultural_tkzs_pensions_ths",
@@ -2504,7 +2504,7 @@
           {
             "name": "cons_bread_bakery_kg",
             "type": "number",
-            "description": "Per capita consumption of bread and flour (kg)"
+            "description": "Per-capita consumption: bread and bakery products (kg)"
           },
           {
             "name": "cons_vegetables_kg",
@@ -2569,7 +2569,7 @@
           {
             "name": "savings_total_mln_leva",
             "type": "number",
-            "description": "Total savings deposits (million leva)"
+            "description": "Population savings deposits at year-end (million post-1962 leva; excl. housing deposits 1990-1991)"
           },
           {
             "name": "source_nsi_id",
@@ -2663,7 +2663,7 @@
           {
             "name": "nmp_share_transport_comms_pct",
             "type": "number",
-            "description": "Share of transport and communications in national income (%)"
+            "description": "Net Material Product share: transport and communications (%, summed 1953+)"
           },
           {
             "name": "nmp_share_trade_pct",
@@ -2698,7 +2698,7 @@
           {
             "name": "gdp_real_growth_prev_yr_pct",
             "type": "number",
-            "description": "Gross domestic product real change over previous year (%)"
+            "description": "GDP real annual percent change vs. previous year (derived: index - 100)"
           },
           {
             "name": "capital_investments_mln_leva",
@@ -2772,12 +2772,12 @@
           {
             "name": "indicator_label_en",
             "type": "string",
-            "description": "Indicator label in English. See datasets/category_value_dictionary.csv for verbatim BG/FR to EN category mappings."
+            "description": "Indicator label in English"
           },
           {
             "name": "value",
             "type": "integer",
-            "description": "Numeric indicator value (electors, voters, deputies). [Hybrid D1: 305 rows printed_primary; 18 local_peoples_councils rows 1956-1964 summed across tiers — see datasets/cell_derivation_manifest.csv.]",
+            "description": "Numeric indicator value (electors, voters, deputies)",
             "origin": "curator_derived",
             "derivation_class": "D1"
           },
@@ -3194,7 +3194,7 @@
           {
             "name": "subgroup_en",
             "type": "string",
-            "description": "Subgroup label in English. See datasets/category_value_dictionary.csv for verbatim BG/FR to EN category mappings."
+            "description": "Subgroup label in English"
           },
           {
             "name": "bracket_bg",
@@ -3347,7 +3347,7 @@
           {
             "name": "oblast_1987_en",
             "type": "string",
-            "description": "1987 oblast name in English. See datasets/category_value_dictionary.csv for verbatim BG/FR to EN category mappings."
+            "description": "1987 oblast name in English"
           },
           {
             "name": "pop_1946",
@@ -3506,7 +3506,7 @@
           {
             "name": "retail_trade_mln_leva",
             "type": "number",
-            "description": "Retail trade turnover (million leva)"
+            "description": "Retail trade turnover (million leva; scaled /1,000 from printed thousand leva)"
           },
           {
             "name": "hospital_beds_n",
@@ -3635,7 +3635,7 @@
           {
             "name": "retail_trade_mln_leva",
             "type": "number",
-            "description": "Retail trade turnover (million leva)"
+            "description": "Retail trade turnover (million leva; scaled /1,000 from printed thousand leva)"
           },
           {
             "name": "retail_trade_per_capita_leva",
@@ -3843,7 +3843,7 @@
           {
             "name": "wheat_yield_kg_ha",
             "type": "number",
-            "description": "Wheat yield (kg per hectare)"
+            "description": "Wheat average yield (kg/ha; scaled x10 from printed kg/decare)"
           },
           {
             "name": "meat_ths_t",
