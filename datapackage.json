@@ -3001,8 +3001,8 @@
           }
         ]
       },
-      "bytes": 101847,
-      "hash": "89759c913d2f6583ce1bffe8a8b0a2d3deaca870805e45e734e66d3f33ed2c9f"
+      "bytes": 101797,
+      "hash": "9a465852e505e62a9ba5177e74b8f7e1e0a76609922a472eaf0590b8c962e90c"
     },
     {
       "name": "households_01_budgets_social_groups_1965_1990",
@@ -3322,8 +3322,8 @@
           }
         ]
       },
-      "bytes": 282864,
-      "hash": "0bd1fea345fb52fbf6add061a47570b61b44c055ea4a25b368cf089a5ac2d1f4"
+      "bytes": 282830,
+      "hash": "2dee13b0215f1383687cf0b027661b4e605157b8fb88b3502f42535beb847d14"
     },
     {
       "name": "cities_01_urban_population_1946_1991",
@@ -3897,8 +3897,8 @@
           }
         ]
       },
-      "bytes": 139227,
-      "hash": "2bf4719d044b066740741c0273a86bb1d1d68bb8ec463379f3f88d8e02ca3c8e"
+      "bytes": 139219,
+      "hash": "2c60c06cbf1d56cb7565371292e31a9c99968f28d19a1eb937f23d79730a5dc4"
     },
     {
       "name": "intl_02_world_vital_stats_comparative_1960_1990",
@@ -3996,8 +3996,8 @@
           }
         ]
       },
-      "bytes": 143520,
-      "hash": "8769eacfc336d8bcb1e1e5556fc657d77a7972cb6f4471e9084a0fce18a0eb20"
+      "bytes": 143511,
+      "hash": "8a11b9fa220b01b7dbb4ebc965893110c36000e51aaf4c199e40f903e70228c9"
     }
   ],
   "id": "https://doi.org/10.5281/zenodo.25501525",
