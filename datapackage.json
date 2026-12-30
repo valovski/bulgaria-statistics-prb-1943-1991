@@ -800,8 +800,8 @@
           }
         ]
       },
-      "bytes": 9796,
-      "hash": "aedd9ea0cadb69d46a07d5cdb427ff29359597306890bb853606b39ff1882172"
+      "bytes": 9816,
+      "hash": "173350f23e2158587f8a64582d128c46b24646d08a6ec157a110055bfce7cfd7"
     },
     {
       "name": "culture_01_press_books_cinemas_chitalishta_tv_1944_1991",
@@ -1356,8 +1356,8 @@
           }
         ]
       },
-      "bytes": 11535,
-      "hash": "85967f31ec8f3bc7556d843ccc4946e050a18628b4907c5fd73ae1dbd22aceb3"
+      "bytes": 11539,
+      "hash": "6bf09cd7c4edb91b7bb6e085bb5139dcd86679b97816d90598e9662a8b233093"
     },
     {
       "name": "education_01_schools_universities_1944_1991",
@@ -1500,8 +1500,8 @@
           }
         ]
       },
-      "bytes": 19164,
-      "hash": "d43f651331810c6925286b607902c3c11b8de90f7422eacae2089b737be0b4fa"
+      "bytes": 19168,
+      "hash": "96bccc1984f7fdb43897481b45a7f54311a2ffdd6c5f937952fd24e96a881dbd"
     },
     {
       "name": "health_01_hospitals_doctors_morbidity_1944_1991",
@@ -1639,8 +1639,8 @@
           }
         ]
       },
-      "bytes": 13992,
-      "hash": "1cfbe02eeba908db2f964e9caa91924c86d3635d9864c096b3cc274f7f4fee13"
+      "bytes": 13998,
+      "hash": "f3d03a8eeb4118ee11b6a68fddcccf21ea25b38612f75ff4927ba9230db679ca"
     },
     {
       "name": "health_02_causes_of_death_1960_1991",
@@ -1867,8 +1867,8 @@
           }
         ]
       },
-      "bytes": 8493,
-      "hash": "f194a143c5ae5eaa3a2e062d0e1f3ee54521595cddb564a24fa450e7cbbf9377"
+      "bytes": 8553,
+      "hash": "ee60dbd35c54ff968ab9a6098eda2eb9633faba0e0cd685708b034fcbdd00457"
     },
     {
       "name": "justice_01_crime_convictions_juveniles_1944_1991",
@@ -2046,8 +2046,8 @@
           }
         ]
       },
-      "bytes": 14457,
-      "hash": "13217434dd53f9d13578f59bba5dbc5bee18c9587186cd043d232dff0f49a133"
+      "bytes": 14461,
+      "hash": "650e6262222b23e6d44133c029273507f71a4aa49b9638597055a53643f801bf"
     },
     {
       "name": "labor_01_employment_wages_sectors_1948_1991",
@@ -2240,8 +2240,8 @@
           }
         ]
       },
-      "bytes": 16081,
-      "hash": "33080c4476547f0fb36e28f6d6afd719147a1b98b3712aef1d4421a8465fdd4f"
+      "bytes": 16149,
+      "hash": "791756e42305c8e9474340212aee4ee16948cbf4fcb2f55a8407270325af1b2c"
     },
     {
       "name": "labor_02_female_employment_pensions_1948_1991",
@@ -2449,8 +2449,8 @@
           }
         ]
       },
-      "bytes": 17502,
-      "hash": "98aacda65cb2f792eae459a5cefa4a66c1d77a3b7033c1f125b77aa9be89727b"
+      "bytes": 17528,
+      "hash": "a664948dad1a26fdfbe047fb3888129911ff4594d0936ea61ccc861380075d05"
     },
     {
       "name": "living_standards_01_consumption_durables_savings_1952_1991",
@@ -2722,8 +2722,8 @@
           }
         ]
       },
-      "bytes": 11671,
-      "hash": "07b539e3a50ac7e93c5c955553f21d2ba0ab670b31610b4754f93c5bb7ec370a"
+      "bytes": 11673,
+      "hash": "d70b8b6cf2739002db2804135f3059ea419dd424f49c4073f54d9506f7585279"
     },
     {
       "name": "politics_01_elections_bkp_mass_orgs_1945_1991",
@@ -2803,8 +2803,8 @@
           }
         ]
       },
-      "bytes": 76800,
-      "hash": "39b7197ea675fd70695e1fe861fa364a4da2f24fd128a1245f7d67a545cf77d7"
+      "bytes": 76806,
+      "hash": "bf9743253877f4c7cd80b5c78b860b7262b23a7ca95df76debd156f6d1a7b498"
     },
     {
       "name": "trade_01_foreign_trade_cmea_west_1944_1991",
@@ -2922,8 +2922,8 @@
           }
         ]
       },
-      "bytes": 10311,
-      "hash": "7361020ea87d9c49d71543d039491afeec5ec800af461a42aae916d939bb5517"
+      "bytes": 10335,
+      "hash": "543c90e5f26ca75827cad5d6304f61987ad823097119a1f51dcde34698204212"
     },
     {
       "name": "census_01_population_ethnicity_education_1946_1985",
