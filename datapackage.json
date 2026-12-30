@@ -240,9 +240,9 @@
             "description": "Number of TKZS (collective farms)"
           },
           {
-            "name": "tkzs_collectivization_degree_pct",
+            "name": "tkzs_cooperativization_land_pct",
             "type": "number",
-            "description": "Degree of collectivization in TKZS, percent"
+            "description": "Degree of cooperativization of land in TKZS, percent"
           },
           {
             "name": "socialist_sector_arable_land_pct",
@@ -305,7 +305,7 @@
             "description": "Balance of trade (million leva / valuta leva)"
           },
           {
-            "name": "share_socialist_bloc_pct",
+            "name": "share_socialist_countries_pct",
             "type": "number",
             "description": "Share of socialist countries in total trade turnover (%)"
           },
@@ -666,8 +666,8 @@
           }
         ]
       },
-      "bytes": 30486,
-      "hash": "53f62bcda90002eb6490dea00de6090ae5976b9d7f99e4eaec48acf9e777b155"
+      "bytes": 30490,
+      "hash": "d54d6ffc18eb764eac0d615c35f67c252e7b2c24466f648b963ce3b62744adfd"
     },
     {
       "name": "agriculture_01_collectivization_yields_1944_1991",
@@ -694,9 +694,9 @@
             "description": "TKZS member households, thousands"
           },
           {
-            "name": "tkzs_collectivization_degree_pct",
+            "name": "tkzs_cooperativization_land_pct",
             "type": "number",
-            "description": "Degree of collectivization in TKZS, percent"
+            "description": "Degree of cooperativization of land in TKZS, percent"
           },
           {
             "name": "tkzs_share_arable_land_pct",
@@ -800,8 +800,8 @@
           }
         ]
       },
-      "bytes": 9797,
-      "hash": "296c43380606d7b22a5a48854240cfc1abf0831d16e821c019410735ed6e2558"
+      "bytes": 9796,
+      "hash": "aedd9ea0cadb69d46a07d5cdb427ff29359597306890bb853606b39ff1882172"
     },
     {
       "name": "culture_01_press_books_cinemas_chitalishta_tv_1944_1991",
@@ -1945,9 +1945,9 @@
             "description": "Crimes against the person, convicted"
           },
           {
-            "name": "crimes_against_socialist_property",
+            "name": "crimes_against_public_property",
             "type": "number",
-            "description": "Crimes against socialist property, convicted"
+            "description": "Crimes against public property, convicted"
           },
           {
             "name": "crimes_against_personal_property",
@@ -1970,9 +1970,9 @@
             "description": "Crimes ending in conviction: rape"
           },
           {
-            "name": "theft_socialist_property_convicted",
+            "name": "theft_public_property_convicted",
             "type": "number",
-            "description": "Theft of socialist property, convicted"
+            "description": "Theft of public property, convicted"
           },
           {
             "name": "theft_personal_property_convicted",
@@ -2046,8 +2046,8 @@
           }
         ]
       },
-      "bytes": 14463,
-      "hash": "004afdfca707bc9ffbcf079e5a3844b6484358dd74e057671937382a5213ce60"
+      "bytes": 14457,
+      "hash": "13217434dd53f9d13578f59bba5dbc5bee18c9587186cd043d232dff0f49a133"
     },
     {
       "name": "labor_01_employment_wages_sectors_1948_1991",
@@ -2851,7 +2851,7 @@
             "description": "Denominator basis for country/bloc shares"
           },
           {
-            "name": "share_socialist_bloc_pct",
+            "name": "share_socialist_countries_pct",
             "type": "number",
             "description": "Share of socialist countries in total trade turnover (%)"
           },
@@ -2922,8 +2922,8 @@
           }
         ]
       },
-      "bytes": 10306,
-      "hash": "79fd9d1eba83f5f2340023d3ad165efaa46fbcab088b0fbf9418073394705571"
+      "bytes": 10311,
+      "hash": "7361020ea87d9c49d71543d039491afeec5ec800af461a42aae916d939bb5517"
     },
     {
       "name": "census_01_population_ethnicity_education_1946_1985",
@@ -3001,8 +3001,8 @@
           }
         ]
       },
-      "bytes": 101797,
-      "hash": "9a465852e505e62a9ba5177e74b8f7e1e0a76609922a472eaf0590b8c962e90c"
+      "bytes": 101798,
+      "hash": "9b45bc97c73f44f303b26e378ab45dce34919cc9710b05cbe6dd9e56c3c04af8"
     },
     {
       "name": "households_01_budgets_social_groups_1965_1990",
@@ -3322,8 +3322,8 @@
           }
         ]
       },
-      "bytes": 282830,
-      "hash": "2dee13b0215f1383687cf0b027661b4e605157b8fb88b3502f42535beb847d14"
+      "bytes": 282824,
+      "hash": "407a80425e41a9f259de9a97d23556df49a343628b8407726573b06ed61acad3"
     },
     {
       "name": "cities_01_urban_population_1946_1991",

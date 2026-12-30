@@ -143,7 +143,7 @@ for r in tr1:
         assert_true(abs((exp_ + imp_) - turn) <= 1.0, f"trade_01 {yr}: exp+imp != turnover")
     if None not in (exp_, imp_, bal):
         assert_true(abs((exp_ - imp_) - bal) <= 1.0, f"trade_01 {yr}: exp-imp != balance")
-    s_soc, s_cap, s_dev = num(r, "share_socialist_bloc_pct"), num(r, "share_developed_capitalist_pct"), num(r, "share_developing_countries_pct")
+    s_soc, s_cap, s_dev = num(r, "share_socialist_countries_pct"), num(r, "share_developed_capitalist_pct"), num(r, "share_developing_countries_pct")
     if None not in (s_soc, s_cap, s_dev):
         assert_true(abs((s_soc + s_cap + s_dev) - 100.0) <= 0.5, f"trade_01 {yr}: bloc shares sum={s_soc+s_cap+s_dev:.2f}")
 
@@ -203,7 +203,7 @@ for r in ju1:
             quirk("L01.13 Justice 01 1978: ks1980 Tables 5/6/10 sum to 29,397 vs Table 1/ks1992 total 29,297 (+100 archival discrepancy)")
         else:
             assert_true(m + f_ == tot, f"justice_01 {yr}: male+female != total ({m}+{f_} vs {tot})")
-    ts, tp, tt = ival(r, "theft_socialist_property_convicted"), ival(r, "theft_personal_property_convicted"), ival(r, "theft_convicted")
+    ts, tp, tt = ival(r, "theft_public_property_convicted"), ival(r, "theft_personal_property_convicted"), ival(r, "theft_convicted")
     if None not in (ts, tp, tt):
         assert_true(ts + tp == tt, f"justice_01 {yr}: theft soc+pers != total")
 
