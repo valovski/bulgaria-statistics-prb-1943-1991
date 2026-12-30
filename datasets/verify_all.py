@@ -5,7 +5,7 @@ People's Republic of Bulgaria Statistical Dataset Collection (1943-1991)
 Zero external dependencies (Python 3 stdlib only).
 
 Executes structural, arithmetic, horizontal/vertical checksum, cross-layer,
-regional-sum, census-total, and Master Panel parity checks across all 26 CSVs.
+regional-sum, census-total, and Master Panel parity checks across all 28 CSVs.
 """
 
 import csv
