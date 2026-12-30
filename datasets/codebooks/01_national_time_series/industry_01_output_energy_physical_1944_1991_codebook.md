@@ -29,7 +29,7 @@
 | 16 | `tobacco_products_ths_t` | numeric | `scale` | `curator_derived` | 32. Производство на основни промишлени изделия по отрасли  /  Хранително-вкусова промишленост  /  Тютюневи изделия — т | — | Tobacco products output (thousand tons; scaled /1,000 from printed tons) | **D3:** Printed tobacco products output in metric tons (тона / т) divided by 1,000 to thousand metric tons | — | 1 | `7.3`, `9.2`, `10.0` |
 | 17 | `source_nsi_id` | string | `nominal` | `structural_key` | — | — | NSI digital archive identifier | — | — | 0 | `NSI010001934;NSI010004298`, `NSI010001934`, `NSI010004298;NSI010002657` |
 | 18 | `source_pages` | string | `nominal` | `structural_key` | — | — | Source page numbers | — | — | 0 | `SG_1960:93,96-98;SG_1990:163`, `SG_1960:93,96-98`, `SG_1990:16,18,163;SG_1970:11...` |
-| 19 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator source note | — | — | 0 | `Physical series from SG_1960...`, `SG_1960 Tables 3 & 8; coal=g...`, `SG_1960 Tables 3 & 8; idx_19...` |
+| 19 | `source_note` | string | `nominal` | `structural_key` | — | — | Curator source note | — | — | 0 | `Physical series from SG_1960...`, `SG_1960 Tables 3 and 8; coal=g...`, `SG_1960 Tables 3 and 8; idx_19...` |
 
 ## Curator-Derived Variables in This Table (4-Class Policy D1–D4)
 

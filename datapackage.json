@@ -23,7 +23,7 @@
     {
       "name": "prb_master_panel_1943_1991",
       "path": "datasets/01_national_time_series/prb_master_panel_1943_1991.csv",
-      "title": "PRB Master National Panel: Macro, Demography, Living Standards & Society (1943-1991)",
+      "title": "PRB Master National Panel: Macro, Demography, Living Standards and Society (1943-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 49,
@@ -672,7 +672,7 @@
     {
       "name": "agriculture_01_collectivization_yields_1944_1991",
       "path": "datasets/01_national_time_series/tables/agriculture_01_collectivization_yields_1944_1991.csv",
-      "title": "PRB Agriculture: Collectivization (TKZS), Land Use, Yields & Mechanization (1944-1991)",
+      "title": "PRB Agriculture: Cooperativization (TKZS), Land Use, Yields and Mechanization (1944-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 39,
@@ -806,7 +806,7 @@
     {
       "name": "culture_01_press_books_cinemas_chitalishta_tv_1944_1991",
       "path": "datasets/01_national_time_series/tables/culture_01_press_books_cinemas_chitalishta_tv_1944_1991.csv",
-      "title": "PRB Culture & Media: Press, Books, Cinemas, Chitalishta, Radio & TV (1944-1991)",
+      "title": "PRB Culture and Media: Press, Books, Cinemas, Chitalishta, Radio and TV (1944-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 45,
@@ -940,7 +940,7 @@
     {
       "name": "demography_01_population_vital_1943_1991",
       "path": "datasets/01_national_time_series/tables/demography_01_population_vital_1943_1991.csv",
-      "title": "PRB National Population & Vital Statistics (1943-1991)",
+      "title": "PRB National Population and Vital Statistics (1943-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 49,
@@ -1074,7 +1074,7 @@
     {
       "name": "demography_02_life_expectancy_fertility_1946_1991",
       "path": "datasets/01_national_time_series/tables/demography_02_life_expectancy_fertility_1946_1991.csv",
-      "title": "PRB Life Tables, Total Fertility Rate (TFR), NRR & ASFR Schedules (1946-1991)",
+      "title": "PRB Life Tables, Total Fertility Rate (TFR), NRR and ASFR Schedules (1946-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 65,
@@ -1258,7 +1258,7 @@
     {
       "name": "economy_01_prices_retail_trade_1952_1991",
       "path": "datasets/01_national_time_series/tables/economy_01_prices_retail_trade_1952_1991.csv",
-      "title": "PRB Prices & Retail Trade: Turnover, State RPI, Farmers' Market Prices & 1991 CPI Shock (1952-1991)",
+      "title": "PRB Prices and Retail Trade: Turnover, State RPI, Farmers' Market Prices and 1991 CPI Shock (1952-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 40,
@@ -1362,7 +1362,7 @@
     {
       "name": "education_01_schools_universities_1944_1991",
       "path": "datasets/01_national_time_series/tables/education_01_schools_universities_1944_1991.csv",
-      "title": "PRB Education: Kindergartens, Schools, Vocational & Higher Education (1944-1991)",
+      "title": "PRB Education: Kindergartens, Schools, Vocational and Higher Education (1944-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 47,
@@ -1506,7 +1506,7 @@
     {
       "name": "health_01_hospitals_doctors_morbidity_1944_1991",
       "path": "datasets/01_national_time_series/tables/health_01_hospitals_doctors_morbidity_1944_1991.csv",
-      "title": "PRB Healthcare: Hospitals, Beds, Physicians, Creches & Infectious Morbidity (1944-1991)",
+      "title": "PRB Healthcare: Hospitals, Beds, Physicians, Creches and Infectious Morbidity (1944-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 47,
@@ -1645,7 +1645,7 @@
     {
       "name": "health_02_causes_of_death_1960_1991",
       "path": "datasets/01_national_time_series/tables/health_02_causes_of_death_1960_1991.csv",
-      "title": "PRB Causes of Death: Cardiovascular, Cancer, Respiratory, External & Suicides (1960-1991)",
+      "title": "PRB Causes of Death: Cardiovascular, Cancer, Respiratory, External and Suicides (1960-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 32,
@@ -1764,7 +1764,7 @@
     {
       "name": "industry_01_output_energy_physical_1944_1991",
       "path": "datasets/01_national_time_series/tables/industry_01_output_energy_physical_1944_1991.csv",
-      "title": "PRB Industry & Energy: Output Indices, Group A/B Shares & Physical Production (1944-1991)",
+      "title": "PRB Industry and Energy: Output Indices, Group A/B Shares and Physical Production (1944-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 40,
@@ -1873,7 +1873,7 @@
     {
       "name": "justice_01_crime_convictions_juveniles_1944_1991",
       "path": "datasets/01_national_time_series/tables/justice_01_crime_convictions_juveniles_1944_1991.csv",
-      "title": "PRB Criminal Justice: Convictions, Political Offenses, Juveniles & Sentences (1944-1991)",
+      "title": "PRB Criminal Justice: Convictions, Political Offenses, Juveniles and Sentences (1944-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 48,
@@ -2052,7 +2052,7 @@
     {
       "name": "labor_01_employment_wages_sectors_1948_1991",
       "path": "datasets/01_national_time_series/tables/labor_01_employment_wages_sectors_1948_1991.csv",
-      "title": "PRB Labor Force: Sectoral Employment, Nominal/Real Wages & 1990-91 Unemployment (1948-1991)",
+      "title": "PRB Labor Force: Sectoral Employment, Nominal/Real Wages and 1990-91 Unemployment (1948-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 42,
@@ -2246,7 +2246,7 @@
     {
       "name": "labor_02_female_employment_pensions_1948_1991",
       "path": "datasets/01_national_time_series/tables/labor_02_female_employment_pensions_1948_1991.csv",
-      "title": "PRB Female Sectoral Employment & Pension System (1948-1991)",
+      "title": "PRB Female Sectoral Employment and Pension System (1948-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 44,
@@ -2455,7 +2455,7 @@
     {
       "name": "living_standards_01_consumption_durables_savings_1952_1991",
       "path": "datasets/01_national_time_series/tables/living_standards_01_consumption_durables_savings_1952_1991.csv",
-      "title": "PRB Living Standards: Real Income, Food Consumption, Durables & Savings (1952-1991)",
+      "title": "PRB Living Standards: Real Income, Food Consumption, Durables and Savings (1952-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 40,
@@ -2594,7 +2594,7 @@
     {
       "name": "macro_01_nmp_gdp_accumulation_1948_1991",
       "path": "datasets/01_national_time_series/tables/macro_01_nmp_gdp_accumulation_1948_1991.csv",
-      "title": "PRB Macroeconomic Accounts: GSP, NMP, Accumulation & 1980-91 SNA GDP Bridge (1948-1991)",
+      "title": "PRB Macroeconomic Accounts: GSP, NMP, Accumulation and 1980-91 SNA GDP Bridge (1948-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 44,
@@ -2728,7 +2728,7 @@
     {
       "name": "politics_01_elections_bkp_mass_orgs_1945_1991",
       "path": "datasets/01_national_time_series/tables/politics_01_elections_bkp_mass_orgs_1945_1991.csv",
-      "title": "PRB Politics & State Institutions: Elections, People's Councils & Mass Organizations (1945-1991)",
+      "title": "PRB Politics and State Institutions: Elections, People's Councils and Mass Organizations (1945-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 323,
@@ -2809,7 +2809,7 @@
     {
       "name": "trade_01_foreign_trade_cmea_west_1944_1991",
       "path": "datasets/01_national_time_series/tables/trade_01_foreign_trade_cmea_west_1944_1991.csv",
-      "title": "PRB Foreign Trade: Turnover, Balance & CMEA/USSR/OECD Bloc Shares (1944-1991)",
+      "title": "PRB Foreign Trade: Turnover, Balance and CMEA/USSR/OECD Bloc Shares (1944-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 39,
@@ -2928,7 +2928,7 @@
     {
       "name": "census_01_population_ethnicity_education_1946_1985",
       "path": "datasets/02_censuses_and_surveys/tables/census_01_population_ethnicity_education_1946_1985.csv",
-      "title": "PRB Population Censuses: Age, Education, Social Group, Ethnicity & Religion (1946-1985)",
+      "title": "PRB Population Censuses: Age, Education, Social Group, Ethnicity and Religion (1946-1985)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 286,
@@ -3001,13 +3001,13 @@
           }
         ]
       },
-      "bytes": 101798,
-      "hash": "9b45bc97c73f44f303b26e378ab45dce34919cc9710b05cbe6dd9e56c3c04af8"
+      "bytes": 101748,
+      "hash": "68b555d323b0918beb3e5dec61b77a3885734960c065974ff8fe0c81f699d53b"
     },
     {
       "name": "households_01_budgets_social_groups_1965_1990",
       "path": "datasets/02_censuses_and_surveys/tables/households_01_budgets_social_groups_1965_1990.csv",
-      "title": "PRB Household Budgets by Social Group: Workers, Employees & Collective Farmers (1965-1990)",
+      "title": "PRB Household Budgets by Social Group: Workers, Employees and Cooperative Farmers (1965-1990)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 942,
@@ -3086,7 +3086,7 @@
     {
       "name": "housing_01_dwellings_utilities_censuses_1956_1985",
       "path": "datasets/02_censuses_and_surveys/tables/housing_01_dwellings_utilities_censuses_1956_1985.csv",
-      "title": "PRB Housing Stock, Construction Materials, Utilities & Tenure Censuses (1956-1985)",
+      "title": "PRB Housing Stock, Construction Materials, Utilities and Tenure Censuses (1956-1985)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 438,
@@ -3175,7 +3175,7 @@
     {
       "name": "living_standards_02_wage_income_inequality_1989",
       "path": "datasets/02_censuses_and_surveys/tables/living_standards_02_wage_income_inequality_1989.csv",
-      "title": "PRB Late-Socialist Wage & Household Income Distribution Inequality (1989)",
+      "title": "PRB Late-Socialist Wage and Household Income Distribution Inequality (1989)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 223,
@@ -3254,7 +3254,7 @@
     {
       "name": "sociology_01_town_and_village_1986",
       "path": "datasets/02_censuses_and_surveys/tables/sociology_01_town_and_village_1986.csv",
-      "title": "PRB Sociological Survey 'Town and Village - 86': Class, Religiosity, BKP & Culture (1986)",
+      "title": "PRB Sociological Survey 'Town and Village - 86': Class, Religiosity, BKP and Culture (1986)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 625,
@@ -3402,7 +3402,7 @@
     {
       "name": "oblasti_01_9_oblasti_panel_1987_1991",
       "path": "datasets/03_regions/tables/oblasti_01_9_oblasti_panel_1987_1991.csv",
-      "title": "PRB Regional Panel: 9 Oblasti Socioeconomic & Demographic Series (1987-1991)",
+      "title": "PRB Regional Panel: 9 Oblasti Socioeconomic and Demographic Series (1987-1991)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 45,
@@ -3541,7 +3541,7 @@
     {
       "name": "okruzi_01_28_okruzi_panel_1960_1986",
       "path": "datasets/03_regions/tables/okruzi_01_28_okruzi_panel_1960_1986.csv",
-      "title": "PRB Regional Panel: 28 Okruzi Socioeconomic & Demographic Series (1960-1986)",
+      "title": "PRB Regional Panel: 28 Okruzi Socioeconomic and Demographic Series (1960-1986)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 196,
@@ -3774,7 +3774,7 @@
     {
       "name": "intl_01_cmea_oecd_macro_living_standards_1960_1990",
       "path": "datasets/04_international/tables/intl_01_cmea_oecd_macro_living_standards_1960_1990.csv",
-      "title": "International Comparative Review: CMEA & OECD Output, Energy & Nutrition (1960-1990)",
+      "title": "International Comparative Review: CMEA and OECD Output, Energy and Nutrition (1960-1990)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 240,
@@ -3903,7 +3903,7 @@
     {
       "name": "intl_02_world_vital_stats_comparative_1960_1990",
       "path": "datasets/04_international/tables/intl_02_world_vital_stats_comparative_1960_1990.csv",
-      "title": "International Comparative Review: World Vital Statistics & Life Expectancy (1960-1990)",
+      "title": "International Comparative Review: World Vital Statistics and Life Expectancy (1960-1990)",
       "format": "csv",
       "encoding": "utf-8",
       "rows": 396,
